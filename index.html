@@ -159,7 +159,7 @@ function save() {
     store.set("draft:" + cur.path, d);
     const ok = JSON.stringify(store.get("draft:" + cur.path)) === JSON.stringify(d);   // riletta, non presunta
     $("#msg").className = ok ? "" : "err";
-    $("#msg").textContent = ok ? "Bozza salvata alle " + new Date().toLocaleTimeString().slice(0, 5) + ", solo in questo browser (non su GitHub)."
+    $("#msg").textContent = ok ? "Bozza salvata alle " + new Date().toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit" }) + ", solo in questo browser (non su GitHub)."
                                : "Bozza NON salvata: il browser blocca la memoria locale. Copia il testo prima di chiudere.";
   } else store.del("draft:" + cur.path);
   marks(cur.el);
