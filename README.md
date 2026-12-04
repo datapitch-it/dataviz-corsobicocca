@@ -119,6 +119,7 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | Item | Open | Feedback |
 |---|---|---|
 | M6 (whole module) | [slides](Moduli/M6/M6-DRAFT.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM6%20%28whole%20module%29%5D%20) |
+| 01-stories-videos-and-help-pages | [reading](Moduli/M6/Approfondimenti/01-stories-videos-and-help-pages.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-stories-videos-and-help-pages%5D%20) |
 | M6-01-analysis-for-a-story | [video](Moduli/M6/Pillole/M6-01-analysis-for-a-story-DRAFT.mp4) · [subtitles](Moduli/M6/Pillole/Sottotitoli/M6-01-analysis-for-a-story-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM6-01-analysis-for-a-story%5D%20) |
 | M6-02-distributions | [video](Moduli/M6/Pillole/M6-02-distributions-DRAFT.mp4) · [subtitles](Moduli/M6/Pillole/Sottotitoli/M6-02-distributions-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM6-02-distributions%5D%20) |
 | M6-03-mean-median-mode-range | [video](Moduli/M6/Pillole/M6-03-mean-median-mode-range-DRAFT.mp4) · [subtitles](Moduli/M6/Pillole/Sottotitoli/M6-03-mean-median-mode-range-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM6-03-mean-median-mode-range%5D%20) |
