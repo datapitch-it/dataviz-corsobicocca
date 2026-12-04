@@ -1,0 +1,187 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:11.220
+First, what are data? In the course
+materials, data are information coded and
+
+2
+00:00:11.220 --> 00:00:16.560
+represented in a specific form, by a
+machine, by a human, or by both.
+
+3
+00:00:17.200 --> 00:00:21.500
+Data are a convention through which the
+world and its phenomena are measured and
+
+4
+00:00:21.500 --> 00:00:22.500
+described.
+
+5
+00:00:22.560 --> 00:00:29.440
+So data are not the Truth. They are a measurement
+made by something or someone, with
+
+6
+00:00:29.440 --> 00:00:33.140
+some subjectivity that depends on the
+circumstances and the methodology.
+
+7
+00:00:35.320 --> 00:00:39.120
+In this course, data means data in a
+machine-readable format:
+
+8
+00:00:39.640 --> 00:00:43.980
+data that a machine, like your computer,
+can read and process correctly.
+
+9
+00:00:44.930 --> 00:00:46.882
+The course materials give three examples:
+
+10
+00:00:47.630 --> 00:00:53.870
+a spreadsheet, an XLS file; a text document of
+comma-separated values, a CSV file;
+
+11
+00:00:54.490 --> 00:00:58.570
+and an array of attribute-value pairs, a
+JSON file.
+
+12
+00:00:59.320 --> 00:01:04.180
+With these formats, the computer detects the rows,
+the columns and the value in each
+
+13
+00:01:04.180 --> 00:01:08.760
+cell. Only then can you analyse the data
+and feed them to visualization software.
+
+14
+00:01:10.710 --> 00:01:15.370
+Back to our imaginary town. Its open data
+portal has a CSV file:
+
+15
+00:01:15.730 --> 00:01:19.350
+the days with poor air in 2025, at four
+stations.
+
+16
+00:01:20.210 --> 00:01:24.330
+Open it in a spreadsheet and the computer
+knows the rows, the columns and the
+
+17
+00:01:24.330 --> 00:01:28.110
+values: for example, fifty-five days at
+the Ring road station.
+
+18
+00:01:30.060 --> 00:01:31.600
+The course materials warn you:
+
+19
+00:01:32.160 --> 00:01:34.500
+the format of a file is not its looks.
+
+20
+00:01:35.180 --> 00:01:40.400
+A CSV file and an XLS file are very different,
+but in a spreadsheet they look the
+
+21
+00:01:40.400 --> 00:01:43.930
+same. From the file, the computer can add
+the four stations:
+
+22
+00:01:43.930 --> 00:01:46.570
+one hundred and thirty-eight days in
+total.
+
+23
+00:01:47.170 --> 00:01:51.930
+Now take a screenshot of the same table,
+like the table you just saw in this video.
+
+24
+00:01:52.430 --> 00:01:55.470
+It looks identical, but it is an image:
+
+25
+00:01:55.950 --> 00:01:59.770
+you cannot analyse it, unless you convert
+it back to a spreadsheet.
+
+26
+00:02:00.580 --> 00:02:05.020
+So, before you use a table, check the
+file, not the screen.
+
+27
+00:02:06.840 --> 00:02:11.140
+When data are not in a machine-readable
+format, the course materials say that they
+
+28
+00:02:11.140 --> 00:02:14.460
+are trapped: you will likely not be able
+to reuse them directly.
+
+29
+00:02:15.190 --> 00:02:17.390
+A common case is a table inside a PDF:
+
+30
+00:02:18.150 --> 00:02:21.550
+you first have to get it out, and a later
+pill shows how.
+
+31
+00:02:22.120 --> 00:02:25.160
+One simplification: it depends on your
+data.
+
+32
+00:02:25.820 --> 00:02:31.300
+If the goal of your analysis is to study images,
+then images can be machine-readable
+
+33
+00:02:31.300 --> 00:02:32.300
+data too.
+
+34
+00:02:33.850 --> 00:02:39.690
+To sum up: when you search, look for a dataset
+that a computer can open and process:
+
+35
+00:02:40.470 --> 00:02:46.450
+a file in a machine-readable format, such
+as CSV, XLS or JSON.
+
+36
+00:02:47.230 --> 00:02:49.170
+Check the file, not the screen.
+
+37
+00:02:49.710 --> 00:02:55.430
+And if the data are trapped in an image or
+in a PDF, convert them before you start.
+
+38
+00:02:56.020 --> 00:03:00.720
+Next, the information that comes with a
+dataset and tells you what it is:
+
+39
+00:03:01.240 --> 00:03:02.240
+the metadata.

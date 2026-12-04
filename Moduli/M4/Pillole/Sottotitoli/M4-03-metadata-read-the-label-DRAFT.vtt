@@ -1,0 +1,197 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:06.640
+A dataset should come with a label.
+
+2
+00:00:07.360 --> 00:00:09.170
+The course materials call it metadata:
+
+3
+00:00:10.080 --> 00:00:11.680
+data about the data.
+
+4
+00:00:12.320 --> 00:00:17.640
+Examples of metadata are the author of the
+dataset, the organisation that publishes
+
+5
+00:00:17.640 --> 00:00:19.500
+it, and the date of publication.
+
+6
+00:00:20.310 --> 00:00:24.570
+They also include the date of every later
+modification of the dataset.
+
+7
+00:00:24.570 --> 00:00:26.870
+So you know how recent your copy is.
+
+8
+00:00:28.720 --> 00:00:30.434
+Well-written metadata tell you more.
+
+9
+00:00:31.160 --> 00:00:33.660
+First, the methodology used to collect the
+data.
+
+10
+00:00:34.270 --> 00:00:38.890
+Then the data dictionary: the names of the
+variables, or columns, what they stand
+
+11
+00:00:38.890 --> 00:00:40.470
+for, and their data type.
+
+12
+00:00:41.020 --> 00:00:46.860
+Then possible gaps, limitations and NULL
+values, and why the data were collected.
+
+13
+00:00:47.560 --> 00:00:52.860
+Finally, any external sources of data
+used, and the standards and conventions.
+
+14
+00:00:55.050 --> 00:00:57.990
+Why do metadata matter? First, the
+context.
+
+15
+00:00:58.990 --> 00:01:03.310
+Every time you use a dataset, you judge
+whether the source is trustworthy, and
+
+16
+00:01:03.310 --> 00:01:05.430
+whether the data are updated and verified.
+
+17
+00:01:06.250 --> 00:01:10.950
+The metadata also tell you whom to contact
+with questions, and help you think about
+
+18
+00:01:10.950 --> 00:01:17.550
+possible bias. Second, reuse. To reuse
+some data, metadata are often essential:
+
+19
+00:01:18.450 --> 00:01:22.050
+for geospatial data, for example, you need
+to know the coordinate system.
+
+20
+00:01:22.700 --> 00:01:28.640
+Third, your own work. Add metadata to the
+data you modify, so that others can verify
+
+21
+00:01:28.640 --> 00:01:30.880
+them and you can keep track of what you
+did.
+
+22
+00:01:32.730 --> 00:01:38.050
+Here is the label of the dataset of our
+imaginary town, invented for this example.
+
+23
+00:01:38.930 --> 00:01:43.910
+The title: days with poor air, from 2015
+to 2025.
+
+24
+00:01:44.700 --> 00:01:48.860
+It is published by the environment office
+of the town, and it was updated on the
+
+25
+00:01:48.860 --> 00:01:50.380
+twelfth of March 2026.
+
+26
+00:01:51.160 --> 00:01:53.040
+The method: four fixed stations.
+
+27
+00:01:54.000 --> 00:01:58.000
+The dictionary: three columns, the
+station, the year, and the number of days.
+
+28
+00:01:58.650 --> 00:02:04.770
+And the gaps: for the Park station, the
+value of 2019 is empty, a NULL value.
+
+29
+00:02:06.550 --> 00:02:08.074
+Read the label against the list.
+
+30
+00:02:08.330 --> 00:02:13.270
+It tells you who published the dataset and
+when, the method, the dictionary, and the
+
+31
+00:02:13.270 --> 00:02:15.050
+gap at Park in 2019.
+
+32
+00:02:15.740 --> 00:02:17.835
+It does not say why the data were
+collected.
+
+33
+00:02:18.100 --> 00:02:21.148
+And it does not say how the office decides
+that the air is poor:
+
+34
+00:02:21.320 --> 00:02:23.606
+a convention you need before you count the
+days.
+
+35
+00:02:24.100 --> 00:02:26.060
+What is missing, you can ask:
+
+36
+00:02:27.020 --> 00:02:32.540
+the course materials remind you that the metadata
+also tell you whom to contact with
+
+37
+00:02:32.540 --> 00:02:33.540
+your questions.
+
+38
+00:02:35.040 --> 00:02:39.160
+To sum up: before you use a dataset, read
+its label.
+
+39
+00:02:39.720 --> 00:02:45.520
+Find the author and the dates, the method,
+the dictionary and the gaps.
+
+40
+00:02:46.440 --> 00:02:50.940
+And when you modify the data for your own
+work, add metadata to them too.
+
+41
+00:02:51.520 --> 00:02:55.320
+The metadata are also where verification
+starts:
+
+42
+00:02:56.240 --> 00:02:59.640
+in a later pill, you will question this
+same label.

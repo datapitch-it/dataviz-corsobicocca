@@ -1,0 +1,290 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:06.640
+Many datasets are about people.
+
+2
+00:00:07.420 --> 00:00:09.560
+The course materials give a clear rule:
+
+3
+00:00:10.200 --> 00:00:15.300
+always consider whether you are exposing
+sensitive or private data when you make a
+
+4
+00:00:15.300 --> 00:00:17.440
+visualization and publish the data.
+
+5
+00:00:18.630 --> 00:00:22.650
+It is not always easy. So this pill
+answers three questions.
+
+6
+00:00:23.430 --> 00:00:27.050
+What are personal data? Which data need
+the most care?
+
+7
+00:00:27.990 --> 00:00:30.870
+And can someone be identified, even
+without a name?
+
+8
+00:00:32.740 --> 00:00:38.500
+Start from the law. The GDPR, the European
+regulation on data protection, defines
+
+9
+00:00:38.500 --> 00:00:44.800
+personal data as any information relating
+to an identified or identifiable natural
+
+10
+00:00:44.800 --> 00:00:45.800
+person.
+
+11
+00:00:45.950 --> 00:00:50.850
+A person can be identified through an identifier,
+such as a name, an identification
+
+12
+00:00:50.850 --> 00:00:54.470
+number, location data, or an online
+identifier.
+
+13
+00:00:55.280 --> 00:00:57.880
+So personal data are not only names.
+
+14
+00:00:58.420 --> 00:01:00.100
+A precise location can be enough.
+
+15
+00:01:02.020 --> 00:01:04.080
+Some personal data need the most care.
+
+16
+00:01:05.380 --> 00:01:10.780
+Article 9 of the GDPR lists data revealing
+racial or ethnic origin, political
+
+17
+00:01:10.780 --> 00:01:15.740
+opinions, religious or philosophical
+beliefs, or trade union membership.
+
+18
+00:01:16.480 --> 00:01:22.000
+And genetic data, biometric data used to
+identify a person, data concerning health,
+
+19
+00:01:22.720 --> 00:01:26.180
+and data concerning a person's sex life or
+sexual orientation.
+
+20
+00:01:27.010 --> 00:01:30.950
+The article says that processing these
+data shall be prohibited.
+
+21
+00:01:31.870 --> 00:01:33.680
+The full rules are beyond this course:
+
+22
+00:01:34.110 --> 00:01:38.650
+if your data include them, do not publish
+them unless you are sure that you may.
+
+23
+00:01:40.440 --> 00:01:43.000
+Removing the names is not enough.
+
+24
+00:01:43.720 --> 00:01:48.880
+The course materials warn that even
+anonymised data can be de-anonymised:
+
+25
+00:01:48.880 --> 00:01:50.400
+that is, re-identified.
+
+26
+00:01:50.750 --> 00:01:52.630
+The GDPR says how to judge it:
+
+27
+00:01:52.630 --> 00:01:57.890
+take into account all the means reasonably
+likely to be used to identify a person,
+
+28
+00:01:58.250 --> 00:01:59.670
+such as singling out.
+
+29
+00:02:00.260 --> 00:02:04.300
+In our words, singling out means picking
+out one person from the others.
+
+30
+00:02:05.240 --> 00:02:09.640
+Only data that are truly anonymous fall
+outside the rules on data protection.
+
+31
+00:02:11.630 --> 00:02:18.310
+An invented example. The imaginary town
+publishes its bike accidents of 2025, by
+
+32
+00:02:18.310 --> 00:02:20.870
+district and age group. There are no
+names.
+
+33
+00:02:21.530 --> 00:02:23.330
+Now look at the West district.
+
+34
+00:02:23.830 --> 00:02:27.170
+Only one person aged eighty or more had an
+accident there.
+
+35
+00:02:28.080 --> 00:02:33.800
+Neighbours, a local newspaper, or a family
+member may be able to tell who it is.
+
+36
+00:02:34.480 --> 00:02:38.460
+A count of one can single out a person,
+even in a table without names.
+
+37
+00:02:39.170 --> 00:02:43.230
+So before you publish a chart, look for
+very small numbers.
+
+38
+00:02:44.170 --> 00:02:47.075
+You can group them with others, or leave
+them out and say so.
+
+39
+00:02:48.740 --> 00:02:52.500
+Here is the same table, with the two older
+groups together.
+
+40
+00:02:53.220 --> 00:02:55.680
+In West, the count is now eight.
+
+41
+00:02:56.030 --> 00:02:59.870
+The total is the same, but no cell points
+to a single person.
+
+42
+00:03:00.930 --> 00:03:02.406
+Say in a note what you grouped.
+
+43
+00:03:03.950 --> 00:03:09.830
+Two moments need care. When you use AI,
+the course rules ask you to share, where
+
+44
+00:03:09.830 --> 00:03:15.210
+possible, only a schema, a few anonymised
+records or synthetic examples.
+
+45
+00:03:16.150 --> 00:03:19.110
+That lowers the risk, but it does not
+remove it:
+
+46
+00:03:19.110 --> 00:03:22.030
+anonymised data can still be re-
+identified.
+
+47
+00:03:22.380 --> 00:03:27.420
+When you publish, group very small counts
+with others, or leave them out, and say
+
+48
+00:03:27.420 --> 00:03:31.330
+what you did in a note. Then check again,
+with the same question:
+
+49
+00:03:32.170 --> 00:03:33.870
+could someone single out a person?
+
+50
+00:03:35.660 --> 00:03:37.660
+Two more points from the course materials.
+
+51
+00:03:38.560 --> 00:03:42.660
+If you are the one who collects data from
+people, for example with your own survey,
+
+52
+00:03:43.080 --> 00:03:44.651
+make sure you have their consent.
+
+53
+00:03:45.300 --> 00:03:50.140
+And it is good practice to be transparent,
+and share back the data you used for your
+
+54
+00:03:50.140 --> 00:03:50.940
+work.
+
+55
+00:03:50.940 --> 00:03:55.520
+The two go together: before you share the
+data back, check them with the questions
+
+56
+00:03:55.520 --> 00:03:56.520
+of this pill.
+
+57
+00:03:58.130 --> 00:04:01.270
+To sum up, ask three questions before you
+publish.
+
+58
+00:04:02.550 --> 00:04:06.730
+First: are there personal data, any information
+about a person you can identify?
+
+59
+00:04:07.450 --> 00:04:12.750
+Second: are there data that need the most
+care, such as health, beliefs or ethnic
+
+60
+00:04:12.750 --> 00:04:13.750
+origin?
+
+61
+00:04:13.780 --> 00:04:19.160
+Third: could someone single out a person,
+for example through a very small count?
+
+62
+00:04:19.880 --> 00:04:23.260
+If the answer is yes, change the data
+before you publish them.

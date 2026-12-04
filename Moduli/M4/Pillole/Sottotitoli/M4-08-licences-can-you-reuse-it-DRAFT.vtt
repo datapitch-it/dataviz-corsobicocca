@@ -1,0 +1,311 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.400
+Just like books, songs or photos, datasets
+belong to someone:
+
+2
+00:00:10.020 --> 00:00:13.740
+the researcher, the institution or the
+business that published them.
+
+3
+00:00:14.270 --> 00:00:19.150
+A licence is the tool authors have to protect
+their work, and to decide how much.
+
+4
+00:00:19.970 --> 00:00:24.070
+When you use someone else's data, you use
+them only in the ways their licence
+
+5
+00:00:24.070 --> 00:00:28.760
+allows. So check the licence of a dataset
+before you start working on it.
+
+6
+00:00:29.360 --> 00:00:33.300
+It would be a shame to spend days on a
+chart that you cannot legally publish.
+
+7
+00:00:35.210 --> 00:00:38.830
+Sometimes the author copyrights the data
+so that others cannot reuse them.
+
+8
+00:00:39.590 --> 00:00:41.733
+Then you are very limited in what you can
+do.
+
+9
+00:00:42.610 --> 00:00:48.010
+Other times the data are in the public
+domain, or released with an open licence.
+
+10
+00:00:48.010 --> 00:00:52.570
+Then you have more freedom to mix, mash,
+visualize and publish your own work.
+
+11
+00:00:53.170 --> 00:00:55.490
+The public domain is not really a licence:
+
+12
+00:00:55.490 --> 00:00:58.830
+its mark tells you explicitly that you are
+free to use the work.
+
+13
+00:00:59.530 --> 00:01:02.350
+Whatever the case, the licence tells you
+where you are.
+
+14
+00:01:04.130 --> 00:01:08.990
+Creative Commons licences are very
+popular, also for datasets.
+
+15
+00:01:08.990 --> 00:01:11.510
+They are built from parts. CC zero:
+
+16
+00:01:11.510 --> 00:01:15.650
+the author gives up the rights, and the work is
+free to use, like the public domain.
+
+17
+00:01:16.330 --> 00:01:22.170
+BY, attribution: you can share and adapt the work,
+if you give appropriate credit to
+
+18
+00:01:22.170 --> 00:01:24.550
+the author. SA, share alike:
+
+19
+00:01:25.230 --> 00:01:27.640
+you share what you derive with the same
+licence.
+
+20
+00:01:27.990 --> 00:01:32.590
+ND, no derivatives: you can share the work, but
+you cannot create derivative works
+
+21
+00:01:32.590 --> 00:01:36.070
+from it. NC: you cannot use it for
+commercial purposes.
+
+22
+00:01:38.070 --> 00:01:39.784
+You usually find the parts combined.
+
+23
+00:01:40.590 --> 00:01:42.830
+CC BY-SA, for example, means:
+
+24
+00:01:42.830 --> 00:01:48.170
+reuse the work, credit the authors, and share your
+own derivative work with the same
+
+25
+00:01:48.170 --> 00:01:50.320
+licence. Why does this matter for you?
+
+26
+00:01:51.020 --> 00:01:55.440
+In this course, a visualization counts as
+a derivative work, as the course materials
+
+27
+00:01:55.440 --> 00:01:59.460
+say. So check that the licence allows
+derivative works.
+
+28
+00:02:00.190 --> 00:02:05.270
+Put the two together: in this course, if
+the data are under a licence with ND, no
+
+29
+00:02:05.270 --> 00:02:08.150
+derivatives, you cannot turn them into
+your chart.
+
+30
+00:02:08.870 --> 00:02:12.251
+As the course rules say, you need a
+written permission from the author.
+
+31
+00:02:14.080 --> 00:02:16.580
+Creative Commons is not the only family.
+
+32
+00:02:17.260 --> 00:02:22.540
+The course materials name Open Data Commons,
+licences made for data and databases.
+
+33
+00:02:23.660 --> 00:02:28.420
+All three let you share the database,
+produce works from it, and adapt it.
+
+34
+00:02:28.940 --> 00:02:32.480
+The first puts the data in the public
+domain, with no restrictions.
+
+35
+00:02:33.420 --> 00:02:35.880
+The second asks you to credit any public
+use.
+
+36
+00:02:36.740 --> 00:02:42.420
+The third also asks that, if you publicly
+use an adapted database, you share it
+
+37
+00:02:42.420 --> 00:02:43.900
+under the same licence.
+
+38
+00:02:44.250 --> 00:02:47.650
+These are the official summaries, which
+have no legal value.
+
+39
+00:02:48.330 --> 00:02:52.830
+The course materials also name other
+licences, such as the Italian Open Data
+
+40
+00:02:52.830 --> 00:02:55.330
+Licence: always read the terms.
+
+41
+00:02:57.550 --> 00:02:59.670
+What does this mean for your project work?
+
+42
+00:03:00.430 --> 00:03:06.090
+The course rules say: find the licence of
+each source, and state it in your PDF.
+
+43
+00:03:06.790 --> 00:03:12.110
+Check also the terms of use of the pages
+where you take the data, and document this
+
+44
+00:03:12.110 --> 00:03:13.020
+check.
+
+45
+00:03:13.020 --> 00:03:18.040
+If a licence does not allow reuse, the
+course materials suggest contacting the
+
+46
+00:03:18.040 --> 00:03:20.300
+author. The course rules agree:
+
+47
+00:03:20.300 --> 00:03:25.300
+you may use those data only with a clear,
+written permission from the author.
+
+48
+00:03:25.940 --> 00:03:30.380
+Then you state the permission in your PDF,
+and you keep it in your repository.
+
+49
+00:03:31.300 --> 00:03:34.014
+The permission must also cover publishing
+the data there.
+
+50
+00:03:34.380 --> 00:03:38.920
+Finally, you apply a Creative Commons
+licence to your own work.
+
+51
+00:03:39.440 --> 00:03:43.480
+You choose which one, but it must be
+compatible with the licence of your data.
+
+52
+00:03:45.350 --> 00:03:47.130
+The course rules give an example.
+
+53
+00:03:47.890 --> 00:03:55.310
+You use data under CC BY-SA, and you apply
+CC BY-ND to your work.
+
+54
+00:03:55.890 --> 00:03:58.830
+That is an error, and it affects the
+grading.
+
+55
+00:03:59.500 --> 00:04:02.600
+Why? Remember the definition of share
+alike:
+
+56
+00:04:03.200 --> 00:04:06.480
+you share what you derive with the same
+licence.
+
+57
+00:04:06.480 --> 00:04:09.740
+CC BY-ND is a different licence.
+
+58
+00:04:10.090 --> 00:04:15.750
+With the same data, CC BY-SA on your work
+keeps the same licence.
+
+59
+00:04:15.750 --> 00:04:19.170
+So read the licence of your data first,
+then choose yours.
+
+60
+00:04:21.470 --> 00:04:23.570
+One more piece of advice from the course
+materials.
+
+61
+00:04:23.570 --> 00:04:28.610
+Cite your data sources, even when the
+licence does not strictly require it.
+
+62
+00:04:29.270 --> 00:04:32.570
+It makes you more transparent, accountable
+and trustworthy.
+
+63
+00:04:33.370 --> 00:04:36.570
+So, for every dataset, ask three
+questions.
+
+64
+00:04:37.370 --> 00:04:41.210
+What is the licence? May I make derivative
+works, such as a chart?
+
+65
+00:04:42.050 --> 00:04:44.730
+And is the licence of my work compatible?

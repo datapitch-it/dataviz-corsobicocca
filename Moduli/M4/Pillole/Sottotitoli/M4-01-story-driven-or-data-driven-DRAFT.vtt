@@ -1,0 +1,220 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.180
+To create a data visualization, you need
+data:
+
+2
+00:00:08.860 --> 00:00:12.500
+the raw material that inspires and shapes
+your work.
+
+3
+00:00:13.220 --> 00:00:15.620
+The course materials describe two ways to
+start.
+
+4
+00:00:16.290 --> 00:00:21.630
+In the story-driven approach, you have a
+story in mind, and you need data to
+
+5
+00:00:21.630 --> 00:00:23.390
+validate and investigate it.
+
+6
+00:00:23.880 --> 00:00:28.780
+In the data-driven approach, you already
+have an interesting dataset, and you look
+
+7
+00:00:28.780 --> 00:00:30.440
+for possible stories to tell.
+
+8
+00:00:30.950 --> 00:00:32.930
+On paper the distinction works well.
+
+9
+00:00:33.690 --> 00:00:36.890
+In real life it is rarely so clear-cut:
+
+10
+00:00:36.890 --> 00:00:41.370
+the data you can get shape your story, and
+a story often needs more data.
+
+11
+00:00:43.210 --> 00:00:46.950
+Whatever the approach, the course
+materials suggest that you start with four
+
+12
+00:00:46.950 --> 00:00:53.790
+questions: the ideal dataset, how close
+you can get to it, what is acceptable, and
+
+13
+00:00:53.790 --> 00:00:55.690
+which variables you need.
+
+14
+00:00:56.340 --> 00:01:01.240
+These questions also make you think about
+where you will get the data from, and what
+
+15
+00:01:01.240 --> 00:01:06.440
+complications might arise. Writing that
+down is the subject of this pill.
+
+16
+00:01:08.190 --> 00:01:09.619
+The course materials warn you:
+
+17
+00:01:09.790 --> 00:01:15.230
+finding the right data takes a lot more
+creative thinking and attention than you
+
+18
+00:01:15.230 --> 00:01:18.250
+might think. It is not merely clicking a
+download button.
+
+19
+00:01:18.780 --> 00:01:23.920
+If the data are not available yet, you need
+problem solving and lateral thinking to
+
+20
+00:01:23.920 --> 00:01:27.570
+get them. And when you get them, you
+anticipate possible issues:
+
+21
+00:01:28.450 --> 00:01:33.190
+their format, their completeness and their
+quality must fit what you want to do.
+
+22
+00:01:35.000 --> 00:01:37.524
+How do you give this phase enough critical
+attention?
+
+23
+00:01:37.920 --> 00:01:40.760
+The course materials say: write down your
+plan.
+
+24
+00:01:41.880 --> 00:01:43.547
+First, where you will get the data.
+
+25
+00:01:43.990 --> 00:01:49.030
+Second, whether there are other options or
+sources, and the completeness, the pros
+
+26
+00:01:49.370 --> 00:01:50.560
+and the cons of each one.
+
+27
+00:01:50.780 --> 00:01:54.940
+Third, how you will get the data, and the
+obstacles you might face.
+
+28
+00:01:56.100 --> 00:02:00.900
+Fourth, the methodology used to produce
+the data, and its possible limits.
+
+29
+00:02:02.870 --> 00:02:04.203
+Here is an invented example.
+
+30
+00:02:04.910 --> 00:02:06.770
+In an imaginary town, you ask:
+
+31
+00:02:07.090 --> 00:02:09.790
+is the air cleaner now than ten years ago?
+
+32
+00:02:10.590 --> 00:02:13.350
+Where do you look? The open data portal of
+the town.
+
+33
+00:02:13.970 --> 00:02:20.230
+Your options: a yearly table, with the
+days of poor air at four stations, or the
+
+34
+00:02:20.230 --> 00:02:23.810
+daily data, which you have to ask the
+environment office for.
+
+35
+00:02:24.410 --> 00:02:27.830
+How? You download the table, and you write
+to the office.
+
+36
+00:02:28.510 --> 00:02:30.270
+You write down the obstacles too:
+
+37
+00:02:31.050 --> 00:02:33.110
+one station has no value for one year.
+
+38
+00:02:33.770 --> 00:02:37.330
+And the method: how does the office decide
+that the air is poor?
+
+39
+00:02:38.010 --> 00:02:42.230
+With this plan, you know what each option
+gives you, and what you still have to
+
+40
+00:02:42.230 --> 00:02:44.390
+check, before you invest your time.
+
+41
+00:02:46.150 --> 00:02:50.530
+To sum up: the choices you make in this
+phase affect the whole process.
+
+42
+00:02:51.310 --> 00:02:54.470
+So ask the four questions, and write down
+your plan.
+
+43
+00:02:55.110 --> 00:02:59.570
+Then give it some extra thought, to make
+sure you are getting the right data for
+
+44
+00:02:59.570 --> 00:03:02.170
+your purpose, in the least painful way.
+
+45
+00:03:02.650 --> 00:03:04.650
+The rest of this module follows your plan:
+
+46
+00:03:04.770 --> 00:03:10.770
+formats, metadata, where to look, how to
+verify, and licences.
+
+47
+00:03:10.770 --> 00:03:13.970
+Before you go on, write down the plan for
+your own question.
