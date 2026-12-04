@@ -1,0 +1,241 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:10.700
+Often the data you need are there, in
+nicely formatted tables, but inside a PDF.
+
+2
+00:00:11.620 --> 00:00:16.640
+As you saw, that makes them unusable for
+new analysis, until you get them out.
+
+3
+00:00:17.210 --> 00:00:19.330
+The course materials reassure you:
+
+4
+00:00:19.650 --> 00:00:21.698
+there are usually ways to get the data
+out.
+
+5
+00:00:22.170 --> 00:00:24.230
+Which one depends on the kind of PDF.
+
+6
+00:00:25.950 --> 00:00:32.990
+Imagine that our imaginary town also publishes its
+yearly table in a PDF report, and
+
+7
+00:00:32.990 --> 00:00:34.790
+that the PDF is all you have.
+
+8
+00:00:36.600 --> 00:00:38.940
+If you are lucky, the PDF contains text.
+
+9
+00:00:39.900 --> 00:00:43.140
+Then a conversion tool like Tabula will do
+the trick.
+
+10
+00:00:43.730 --> 00:00:48.670
+For many files at once, the course materials
+mention a command-line version, or a
+
+11
+00:00:48.670 --> 00:00:51.410
+library to read PDFs in your programming
+language.
+
+12
+00:00:52.010 --> 00:00:53.870
+This course does not go into code.
+
+13
+00:00:54.410 --> 00:00:58.150
+If you are less lucky, the PDF is a
+scanned image.
+
+14
+00:00:58.970 --> 00:01:03.210
+The Tabula website says that it only works
+on text-based PDFs.
+
+15
+00:01:03.710 --> 00:01:07.070
+Then you need OCR engines, with varying
+success.
+
+16
+00:01:07.870 --> 00:01:10.550
+So, first check what kind of PDF you have.
+
+17
+00:01:12.420 --> 00:01:14.280
+The Tabula website gives four steps.
+
+18
+00:01:15.440 --> 00:01:18.580
+First, upload a PDF file that contains a
+data table.
+
+19
+00:01:19.160 --> 00:01:22.420
+Second, go to the page you want, and
+select the table:
+
+20
+00:01:23.280 --> 00:01:25.480
+click and drag to draw a box around it.
+
+21
+00:01:25.990 --> 00:01:29.170
+Third, preview the extracted data, and
+inspect them:
+
+22
+00:01:29.550 --> 00:01:34.310
+for example, does Ring road still show
+fifty-five days in 2025?
+
+23
+00:01:35.390 --> 00:01:38.370
+If some data are missing, go back and
+adjust your selection.
+
+24
+00:01:39.090 --> 00:01:43.110
+Fourth, export the data to a CSV file or
+an Excel spreadsheet.
+
+25
+00:01:44.330 --> 00:01:48.930
+The Tabula project says that, at the moment, its
+authors have no time to work on it
+
+26
+00:01:48.930 --> 00:01:51.870
+actively: so try it first on one file.
+
+27
+00:01:53.690 --> 00:01:55.833
+Now a different source for the data you
+need:
+
+28
+00:01:56.290 --> 00:02:00.510
+the crowd, that is, people. The course
+materials list several ways.
+
+29
+00:02:01.150 --> 00:02:06.250
+You can ask people to fill in a survey, or
+collect user-generated content and social
+
+30
+00:02:06.250 --> 00:02:07.250
+media data.
+
+31
+00:02:07.540 --> 00:02:12.620
+You can use crowdmapping, or platforms where
+people help to source and label data:
+
+32
+00:02:12.620 --> 00:02:14.300
+the human in the loop.
+
+33
+00:02:16.100 --> 00:02:18.500
+The course materials split crowd data in
+two.
+
+34
+00:02:18.500 --> 00:02:23.800
+Active collaboration: you ask people to
+contribute to the dataset you need.
+
+35
+00:02:24.350 --> 00:02:30.050
+For example, a questionnaire in Google Forms, or
+Ushahidi, a platform where people
+
+36
+00:02:30.050 --> 00:02:32.350
+collectively report and map what happens.
+
+37
+00:02:33.050 --> 00:02:38.670
+Passive collaboration: data that people
+produced for other purposes, such as the
+
+38
+00:02:38.670 --> 00:02:41.010
+edits that users and bots make on
+Wikipedia.
+
+39
+00:02:42.030 --> 00:02:45.950
+You usually reach these data through APIs
+or custom scrapers.
+
+40
+00:02:46.560 --> 00:02:51.460
+Know which kind you are using, because the
+questions you ask are different.
+
+41
+00:02:53.290 --> 00:02:58.730
+With crowd data, as with any data, keep in
+mind the limits and the biases of your
+
+42
+00:02:58.730 --> 00:03:02.470
+choice. Who are you asking, and where do
+you post the request?
+
+43
+00:03:03.240 --> 00:03:05.120
+Who is on that social media?
+
+44
+00:03:05.120 --> 00:03:10.560
+And who will be excluded from your sample,
+because of their age, or their access to
+
+45
+00:03:10.560 --> 00:03:15.720
+the internet? For passive data, the course
+materials add two questions:
+
+46
+00:03:16.660 --> 00:03:18.880
+is it your right to reuse these data?
+
+47
+00:03:19.660 --> 00:03:22.520
+And how do you protect the privacy of the
+people involved?
+
+48
+00:03:24.550 --> 00:03:30.290
+To sum up: a table in a text-based PDF can
+come out with a tool like Tabula.
+
+49
+00:03:31.050 --> 00:03:34.650
+A scanned PDF needs OCR, and more checks.
+
+50
+00:03:35.360 --> 00:03:41.060
+With data from the crowd, always ask who
+answers, who is left out, and whether you
+
+51
+00:03:41.060 --> 00:03:47.270
+may reuse the data. The next pill gives
+you the questions to verify any dataset.

@@ -1,0 +1,255 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:07.660
+In the course manifesto, the instructor
+says:
+
+2
+00:00:08.180 --> 00:00:14.220
+easier access to data means that open data
+are central again, maybe more than ever.
+
+3
+00:00:15.000 --> 00:00:17.860
+Many more people can use them, and much
+more easily.
+
+4
+00:00:18.880 --> 00:00:21.860
+But first: what exactly are open data?
+
+5
+00:00:23.770 --> 00:00:28.530
+In the words of the course materials, open
+data are data put in the public domain,
+
+6
+00:00:28.530 --> 00:00:31.300
+or released with an open licence.
+
+7
+00:00:31.650 --> 00:00:33.850
+You met them in the pill on licences:
+
+8
+00:00:33.850 --> 00:00:37.430
+they give you more freedom to reuse the
+data and publish your own work.
+
+9
+00:00:38.040 --> 00:00:40.620
+And you can look specifically for open
+data portals:
+
+10
+00:00:41.220 --> 00:00:43.900
+directories of data that you are free to
+reuse.
+
+11
+00:00:45.890 --> 00:00:52.110
+Why now? In the manifesto, the instructor
+explains that with AI you can skip many of
+
+12
+00:00:52.110 --> 00:00:54.550
+the difficult steps between you and the
+data.
+
+13
+00:00:55.230 --> 00:00:59.090
+You no longer need to write the code that
+collects or reads the data yourself.
+
+14
+00:01:00.000 --> 00:01:04.740
+And there is more: with tools that reach
+open data quickly, you can go beyond a
+
+15
+00:01:04.740 --> 00:01:10.060
+single dataset, and cross two, three or
+even five datasets, much faster.
+
+16
+00:01:10.760 --> 00:01:12.680
+But the manifesto also asks:
+
+17
+00:01:13.160 --> 00:01:17.640
+what did you understand? If you do not
+know the subject, you will not even
+
+18
+00:01:17.640 --> 00:01:19.320
+understand what AI produced.
+
+19
+00:01:20.180 --> 00:01:23.760
+The metadata, the checks and the licence
+still apply.
+
+20
+00:01:25.690 --> 00:01:30.530
+Many open data portals run on the same
+software, called CKAN.
+
+21
+00:01:30.530 --> 00:01:35.810
+According to the documentation of a tool
+that connects AI to these portals, CKAN is
+
+22
+00:01:35.810 --> 00:01:39.710
+the open-source platform behind many
+public open data portals.
+
+23
+00:01:40.380 --> 00:01:45.600
+It names, for example, the national portals of
+Italy, of the United States, and of
+
+24
+00:01:45.600 --> 00:01:46.510
+Canada.
+
+25
+00:01:46.510 --> 00:01:51.410
+So if you learn to search one CKAN portal,
+you can search many of them in a similar
+
+26
+00:01:51.410 --> 00:01:52.410
+way.
+
+27
+00:01:53.710 --> 00:01:56.710
+Here is how you search a CKAN portal, from
+its user guide.
+
+28
+00:01:57.750 --> 00:02:01.890
+First, type some search words in the
+search box, which is on every page.
+
+29
+00:02:02.430 --> 00:02:05.890
+Then narrow the results with the filters
+in the left-hand column.
+
+30
+00:02:06.750 --> 00:02:10.700
+You can filter by tags, the labels that
+describe each dataset.
+
+31
+00:02:11.050 --> 00:02:15.030
+You can filter by data format, for example
+only CSV files.
+
+32
+00:02:15.430 --> 00:02:19.630
+And you can combine filters, adding and
+removing them as you go.
+
+33
+00:02:20.130 --> 00:02:25.341
+To look for the data of one organisation,
+search within that organisation, from its
+
+34
+00:02:25.341 --> 00:02:26.650
+home page in the portal.
+
+35
+00:02:28.510 --> 00:02:31.890
+An invented example, in an imaginary
+regional portal.
+
+36
+00:02:32.670 --> 00:02:37.350
+You type air quality, and you get one
+hundred and twenty datasets.
+
+37
+00:02:37.700 --> 00:02:39.060
+You add the tag air quality:
+
+38
+00:02:39.060 --> 00:02:44.590
+forty-five are left. You add the format
+CSV: eighteen.
+
+39
+00:02:44.940 --> 00:02:50.240
+Then you go to the home page of the environment
+agency in the portal, and search
+
+40
+00:02:50.240 --> 00:02:52.740
+there with the same words and filters:
+
+41
+00:02:53.420 --> 00:03:00.320
+six datasets. Now open them one by one,
+and read their metadata and licence.
+
+42
+00:03:01.920 --> 00:03:08.340
+This is where AI comes in. A tool such as
+the one on screen gives an AI assistant
+
+43
+00:03:08.340 --> 00:03:12.300
+direct access to CKAN portals, through
+natural language.
+
+44
+00:03:12.980 --> 00:03:18.960
+The assistant can search datasets, explore
+organisations, read metadata and query
+
+45
+00:03:18.960 --> 00:03:22.530
+tabular data. These are the same steps you
+just saw.
+
+46
+00:03:23.250 --> 00:03:27.090
+If you understand them, you can direct the
+assistant, and check what it found.
+
+47
+00:03:28.920 --> 00:03:33.080
+To sum up. With AI, open data are easier
+to reach:
+
+48
+00:03:33.640 --> 00:03:35.480
+that is why they are central again.
+
+49
+00:03:36.400 --> 00:03:38.960
+And you can cross several datasets, much
+faster.
+
+50
+00:03:39.630 --> 00:03:45.570
+In a CKAN portal you search with words,
+then narrow with tags, formats and
+
+51
+00:03:45.570 --> 00:03:50.030
+organisations. Then you read the metadata
+and the licence of what you find.
+
+52
+00:03:50.590 --> 00:03:53.970
+This is the end of the module on finding
+data.
+
+53
+00:03:54.670 --> 00:03:58.290
+Go back to the plan you wrote for your own
+question, and look for your data.

@@ -1,0 +1,254 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.800
+Before you invest time in a dataset, make
+sure that it is good and trustworthy.
+
+2
+00:00:10.880 --> 00:00:12.547
+The course materials put it simply:
+
+3
+00:00:13.040 --> 00:00:14.700
+data are a source.
+
+4
+00:00:15.390 --> 00:00:20.250
+And like any source, you first assess whether you
+can trust it, as you would do for
+
+5
+00:00:20.250 --> 00:00:23.810
+a person, a news article or a piece of
+research.
+
+6
+00:00:24.460 --> 00:00:28.490
+Where do you start? From the metadata, the
+label of the dataset.
+
+7
+00:00:30.090 --> 00:00:32.233
+The course materials give you five
+questions.
+
+8
+00:00:32.990 --> 00:00:35.590
+Who collected the data? Why did they
+collect it?
+
+9
+00:00:36.080 --> 00:00:38.200
+Why are they publishing it, and why now?
+
+10
+00:00:39.040 --> 00:00:42.920
+What time period does it cover, and why
+not a longer one?
+
+11
+00:00:43.620 --> 00:00:46.060
+Can you get the previous or the following
+years?
+
+12
+00:00:46.890 --> 00:00:48.310
+And how did they collect it?
+
+13
+00:00:49.090 --> 00:00:52.910
+Always read the methodology, and make sure
+you understand what each variable
+
+14
+00:00:52.910 --> 00:00:53.910
+computes.
+
+15
+00:00:55.680 --> 00:00:59.900
+Try the questions on the label of the
+imaginary town, from the pill on metadata.
+
+16
+00:01:01.020 --> 00:01:02.960
+Who? The environment office of the town.
+
+17
+00:01:03.760 --> 00:01:06.620
+Why? The label does not say: you ask the
+office.
+
+18
+00:01:07.280 --> 00:01:13.620
+Why now? The label says when it was updated, in
+March 2026, but not why they publish
+
+19
+00:01:13.620 --> 00:01:15.820
+it now: another question for the office.
+
+20
+00:01:16.720 --> 00:01:21.240
+When? From 2015 to 2025: can you get
+earlier years?
+
+21
+00:01:21.960 --> 00:01:27.160
+How? Four fixed stations. And the question
+from the plan of our example, at the
+
+22
+00:01:27.160 --> 00:01:29.400
+start of this module, is still open:
+
+23
+00:01:30.140 --> 00:01:32.480
+how does the office decide that the air is
+poor?
+
+24
+00:01:33.300 --> 00:01:34.967
+Before you count the days, you ask.
+
+25
+00:01:36.750 --> 00:01:41.550
+As you answer, write down the potential
+biases, conflicts of interest and
+
+26
+00:01:41.550 --> 00:01:44.740
+inaccuracies. The course materials give an
+example:
+
+27
+00:01:45.580 --> 00:01:50.060
+if an oil company publishes data on climate
+change and carbon emissions, you might
+
+28
+00:01:50.060 --> 00:01:52.830
+want a second opinion, and a second
+dataset.
+
+29
+00:01:53.180 --> 00:01:56.260
+When you can, complement your dataset:
+
+30
+00:01:56.260 --> 00:02:01.800
+data further back or ahead in time, to put
+it in context, or data from other places,
+
+31
+00:02:01.800 --> 00:02:03.860
+as a benchmark for your findings.
+
+32
+00:02:04.640 --> 00:02:07.200
+First note the limits, then add context.
+
+33
+00:02:09.220 --> 00:02:12.120
+One tactic to look out for is cherry-
+picking:
+
+34
+00:02:12.120 --> 00:02:15.180
+choosing only the part of the data that
+supports a claim.
+
+35
+00:02:15.840 --> 00:02:18.680
+It is frequent on political and
+controversial topics.
+
+36
+00:02:19.400 --> 00:02:21.500
+The course materials give an example:
+
+37
+00:02:22.560 --> 00:02:28.480
+many climate change deniers like to start
+their charts in 1998, an exceptionally hot
+
+38
+00:02:28.480 --> 00:02:31.620
+year, to show that temperatures are
+getting cooler.
+
+39
+00:02:33.500 --> 00:02:36.460
+Here is the same trick, on invented data.
+
+40
+00:02:37.160 --> 00:02:43.060
+The average yearly temperature of our
+imaginary town, from 1998 to 2004.
+
+41
+00:02:43.560 --> 00:02:47.340
+After 1998 the line drops, and then stays
+flat.
+
+42
+00:02:48.280 --> 00:02:51.980
+A chart like this seems to say that the
+town is getting cooler.
+
+43
+00:02:52.620 --> 00:02:55.540
+Now add the years before and after:
+
+44
+00:02:56.220 --> 00:02:59.400
+the full series, from 1990 to 2010.
+
+45
+00:02:59.910 --> 00:03:03.250
+Over twenty years, the line rises.
+
+46
+00:03:03.950 --> 00:03:06.790
+And 1998 was one exceptionally hot year:
+
+47
+00:03:07.330 --> 00:03:08.870
+starting there hides the trend.
+
+48
+00:03:10.230 --> 00:03:16.790
+So when a chart starts at a peak, or at a
+low, ask why it starts there, and look for
+
+49
+00:03:16.790 --> 00:03:17.790
+the years before.
+
+50
+00:03:19.470 --> 00:03:25.130
+To sum up: ask the five questions, write
+down the limits of your data, and add
+
+51
+00:03:25.130 --> 00:03:29.090
+context. And ask why a series starts where
+it starts.
+
+52
+00:03:29.690 --> 00:03:31.790
+One last idea from the course materials.
+
+53
+00:03:32.670 --> 00:03:34.710
+A trusted source is not enough:
+
+54
+00:03:35.370 --> 00:03:39.030
+ask how far these data can answer your
+specific question.
+
+55
+00:03:39.690 --> 00:03:43.310
+The module on cleaning comes back to this
+question, with an example.
