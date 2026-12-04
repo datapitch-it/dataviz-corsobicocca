@@ -1,0 +1,342 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.420
+In the course materials, a graph is made
+of several elements.
+
+2
+00:00:09.140 --> 00:00:10.740
+This pill looks at four of them:
+
+3
+00:00:11.400 --> 00:00:15.500
+context, scale, coordinates and visual
+cues.
+
+4
+00:00:16.420 --> 00:00:18.940
+We take them one at a time, starting from
+context.
+
+5
+00:00:19.820 --> 00:00:23.680
+By the end, you should be able to name
+each part on any chart.
+
+6
+00:00:25.530 --> 00:00:30.450
+The first part is context. The course
+materials say that, if the audience is
+
+7
+00:00:30.450 --> 00:00:35.650
+unfamiliar with the data, it is the designer's
+job to clarify what values represent
+
+8
+00:00:35.650 --> 00:00:38.950
+and explain how people should read the
+chart.
+
+9
+00:00:39.600 --> 00:00:41.700
+A big part of the context is the text.
+
+10
+00:00:42.480 --> 00:00:46.720
+It should allow the graph to stand alone,
+outside of any supporting narrative.
+
+11
+00:00:48.670 --> 00:00:51.230
+The course materials list the elements of
+context.
+
+12
+00:00:52.130 --> 00:00:54.225
+Here they are on a chart with invented
+data.
+
+13
+00:00:55.270 --> 00:00:58.190
+First, the chart title: it says what you
+are looking at.
+
+14
+00:00:58.680 --> 00:01:01.880
+Now look at the axes: numbers, but no
+titles.
+
+15
+00:01:02.760 --> 00:01:05.180
+The axis titles tell you what they
+measure:
+
+16
+00:01:05.940 --> 00:01:08.620
+temperature across, ice creams sold up.
+
+17
+00:01:09.200 --> 00:01:11.057
+Category labels come in the next chart:
+
+18
+00:01:11.560 --> 00:01:15.080
+this one has no categories. Next come data
+labels.
+
+19
+00:01:15.900 --> 00:01:21.960
+Here two dots carry one: the hottest day,
+with 210 ice creams, and the coolest, with
+
+20
+00:01:21.960 --> 00:01:25.050
+45. Then the legend: this chart has none.
+
+21
+00:01:25.910 --> 00:01:30.390
+Last, the source: the line at the bottom
+and the footnote say these data are
+
+22
+00:01:30.390 --> 00:01:31.390
+invented.
+
+23
+00:01:32.860 --> 00:01:35.580
+A bar chart shows the category labels too.
+
+24
+00:01:36.220 --> 00:01:38.220
+Under the bars you read the flavours:
+
+25
+00:01:38.220 --> 00:01:41.900
+lemon, chocolate, pistachio and
+strawberry, one for each bar.
+
+26
+00:01:42.450 --> 00:01:45.330
+Above each bar, a data label gives the
+value:
+
+27
+00:01:45.790 --> 00:01:50.150
+70 lemon ice creams, out of the 210 sold
+on the hottest day.
+
+28
+00:01:51.890 --> 00:01:57.050
+The second part is scale. The course
+materials say that scales define the
+
+29
+00:01:57.050 --> 00:02:02.570
+association of data point values with
+graphical coordinates. They list five
+
+30
+00:02:03.310 --> 00:02:08.170
+Linear scales are used for many line graphs and
+scatter plots, like the ice cream
+
+31
+00:02:08.170 --> 00:02:12.870
+chart. Logarithmic scales help when the
+range of values is very large.
+
+32
+00:02:13.680 --> 00:02:16.920
+A time scale is a linear scale whose unit
+is time.
+
+33
+00:02:17.940 --> 00:02:22.240
+An ordinal scale keeps the order, but
+gives no basis to measure distance.
+
+34
+00:02:23.240 --> 00:02:28.480
+A categorical, or nominal, scale is used
+for column graphs and pie charts.
+
+35
+00:02:30.080 --> 00:02:31.640
+The third part is coordinates.
+
+36
+00:02:32.720 --> 00:02:35.420
+To draw any chart, you need position
+scales:
+
+37
+00:02:36.140 --> 00:02:41.120
+in a flat chart, usually two, with the x
+axis across and the y axis up.
+
+38
+00:02:41.670 --> 00:02:46.710
+The arrangement of these scales is the coordinate
+system, and it decides the layout
+
+39
+00:02:46.710 --> 00:02:49.650
+of the chart. The course materials name
+three:
+
+40
+00:02:50.390 --> 00:02:52.390
+Cartesian, polar and geographic.
+
+41
+00:02:54.560 --> 00:03:00.600
+In Cartesian coordinates, the two axes run
+at right angles, and each value is fixed
+
+42
+00:03:00.600 --> 00:03:03.760
+by an x and a y, evenly spaced along them.
+
+43
+00:03:04.670 --> 00:03:12.150
+This dot, for example, sits at 26 degrees
+on x and at 120 ice creams on y.
+
+44
+00:03:13.050 --> 00:03:15.670
+Scatter plots and line graphs use this
+system.
+
+45
+00:03:17.500 --> 00:03:19.167
+Polar coordinates work differently.
+
+46
+00:03:19.700 --> 00:03:24.140
+Data points are placed on a circle, and the
+centre of the circle is the zero point.
+
+47
+00:03:24.730 --> 00:03:30.070
+A point's place depends on its distance
+from the centre, along the radius, and on
+
+48
+00:03:30.070 --> 00:03:33.330
+its angle, from 0 to 360 degrees.
+
+49
+00:03:34.060 --> 00:03:36.020
+Radar charts use this arrangement.
+
+50
+00:03:36.940 --> 00:03:41.340
+In the course materials, Florence Nightingale's
+rose chart is also plotted on a
+
+51
+00:03:41.340 --> 00:03:42.340
+polar grid.
+
+52
+00:03:42.600 --> 00:03:47.520
+The same materials add that polar coordinates can
+be useful for periodic data, where
+
+53
+00:03:47.520 --> 00:03:49.860
+one end of the scale joins the other:
+
+54
+00:03:50.620 --> 00:03:52.049
+think of the months of a year.
+
+55
+00:03:53.530 --> 00:03:58.950
+Geographic coordinates place data points
+on a map, using latitude and longitude.
+
+56
+00:03:59.790 --> 00:04:03.050
+For three-dimensional plots, placement
+also includes altitude.
+
+57
+00:04:03.870 --> 00:04:08.530
+Here, with invented data, are the members
+of a cycling club in five regions.
+
+58
+00:04:09.490 --> 00:04:11.252
+Each bubble sits where its region is:
+
+59
+00:04:11.690 --> 00:04:13.490
+this one is Tuscany, with 18.
+
+60
+00:04:14.230 --> 00:04:16.750
+Its size shows how many members live
+there:
+
+61
+00:04:17.470 --> 00:04:19.130
+Lombardy has the most, 24.
+
+62
+00:04:21.140 --> 00:04:24.860
+The fourth part is visual cues, also
+called aesthetics.
+
+63
+00:04:26.020 --> 00:04:30.820
+The course materials say that you may encode
+data with shapes, colours and sizes.
+
+64
+00:04:31.530 --> 00:04:33.710
+Position describes where an element is:
+
+65
+00:04:34.150 --> 00:04:36.650
+in a flat chart, an x and a y value.
+
+66
+00:04:37.530 --> 00:04:41.470
+The length, angle and direction of lines
+influence what you perceive.
+
+67
+00:04:42.250 --> 00:04:47.250
+The area and volume of shapes communicate
+the relative size of what they represent.
+
+68
+00:04:47.250 --> 00:04:53.610
+Colour, both hue and saturation,
+influences how important an object looks.
+
+69
+00:04:55.520 --> 00:05:01.460
+To sum up: on any chart, look for its context,
+its scale and coordinates, and its
+
+70
+00:05:01.460 --> 00:05:02.460
+visual cues.
+
+71
+00:05:02.790 --> 00:05:08.490
+The course materials say that, when you
+integrate all these elements, you create a
+
+72
+00:05:08.490 --> 00:05:11.070
+comprehensive visual representation.
+
+73
+00:05:12.350 --> 00:05:16.910
+The next pill asks which visual cues we
+read most accurately.

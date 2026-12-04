@@ -1,0 +1,162 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:10.720
+To understand what is interesting, or not,
+about a new dataset, the course materials
+
+2
+00:00:10.720 --> 00:00:16.860
+tell you what to do first: calculate statistics
+and plot graphs that describe the
+
+3
+00:00:16.860 --> 00:00:20.360
+data. You might start by observing the
+distribution.
+
+4
+00:00:21.100 --> 00:00:25.800
+You plot the frequency of the values that
+occur in the dataset, for a specific
+
+5
+00:00:25.800 --> 00:00:29.000
+variable: how often each value occurs.
+
+6
+00:00:31.460 --> 00:00:34.720
+The course materials use an imaginary
+dataset:
+
+7
+00:00:34.720 --> 00:00:39.300
+about a hundred survey respondents, who
+gave their age, height and weight.
+
+8
+00:00:39.860 --> 00:00:41.480
+Take one variable, the height.
+
+9
+00:00:42.340 --> 00:00:46.480
+To see how it is distributed, count how
+often each value occurs.
+
+10
+00:00:48.500 --> 00:00:53.320
+A frequency table lists the values and
+counts how many people have each one.
+
+11
+00:00:54.060 --> 00:00:58.420
+The counts here are invented by us, to follow the
+example of the course materials.
+
+12
+00:00:59.300 --> 00:01:05.220
+Read it row by row. The heights are rounded to
+ten centimetres, so a row like the
+
+13
+00:01:05.220 --> 00:01:11.540
+first one holds two values. Eight people
+are at 100 or 110 centimetres.
+
+14
+00:01:11.540 --> 00:01:14.060
+Three are at 120 or 130.
+
+15
+00:01:15.160 --> 00:01:19.680
+Fifty-four people, more than half, are at
+160 or 170.
+
+16
+00:01:20.420 --> 00:01:22.660
+And only one person is at 200.
+
+17
+00:01:24.780 --> 00:01:28.240
+A histogram shows the same people as bars.
+
+18
+00:01:29.020 --> 00:01:31.400
+Here the classes are narrower than in the
+table:
+
+19
+00:01:31.980 --> 00:01:34.360
+one bar for every ten centimetres.
+
+20
+00:01:34.360 --> 00:01:36.440
+Each of these intervals is called a bin.
+
+21
+00:01:37.240 --> 00:01:38.954
+The higher the bar, the more people.
+
+22
+00:01:39.420 --> 00:01:44.080
+The course materials say that simply observing
+this plot already gives you basic
+
+23
+00:01:44.080 --> 00:01:50.120
+information. The range of the values goes
+from 100 centimetres, the minimum, to 200,
+
+24
+00:01:50.540 --> 00:01:55.720
+the maximum. The most common height is 170
+centimetres.
+
+25
+00:01:55.720 --> 00:01:57.540
+This value is called the mode.
+
+26
+00:01:58.180 --> 00:02:00.513
+There are more shorter people than taller
+people.
+
+27
+00:02:01.000 --> 00:02:06.400
+In our counts, the bars on the left of the
+mode hold 55 people, and the bars on its
+
+28
+00:02:06.400 --> 00:02:11.760
+right hold 11. And one person stands
+apart, at about 200 centimetres.
+
+29
+00:02:13.360 --> 00:02:18.180
+The course materials cite two data stories
+that rely on distribution statistics.
+
+30
+00:02:19.040 --> 00:02:23.380
+The first is Bussed Out, by the Outside in
+America team of The Guardian.
+
+31
+00:02:24.120 --> 00:02:28.600
+The second is The Platinum Patients, by
+Andrew McGill, for The Atlantic.
+
+32
+00:02:29.580 --> 00:02:32.247
+You find the links in the deep-dive page
+of this module.
+
+33
+00:02:32.440 --> 00:02:36.740
+Next, you will summarise a distribution
+with a few numbers:
+
+34
+00:02:37.620 --> 00:02:41.840
+the mean, the median, the mode and the
+range.

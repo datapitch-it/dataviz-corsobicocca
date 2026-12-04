@@ -1,0 +1,292 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:06.740
+Three things go in your repository:
+
+2
+00:00:07.760 --> 00:00:11.800
+your raw data, the transformations you
+applied, and your methodology.
+
+3
+00:00:12.880 --> 00:00:14.620
+Your PDF includes a link to it.
+
+4
+00:00:15.055 --> 00:00:19.315
+It can be a GitHub repository, a Drive
+folder or anything else.
+
+5
+00:00:20.135 --> 00:00:24.275
+The instructor must be able to open it,
+and to check how you built the PDF.
+
+6
+00:00:25.155 --> 00:00:30.295
+If you want, you may use the same repository for
+the exercises and for the project
+
+7
+00:00:30.295 --> 00:00:31.295
+work.
+
+8
+00:00:32.465 --> 00:00:34.385
+What do these three terms mean?
+
+9
+00:00:35.285 --> 00:00:40.305
+In our explanation, the raw data are the
+files as you got them from the source.
+
+10
+00:00:41.055 --> 00:00:46.375
+The transformations are every change you make,
+from the raw data to the data of your
+
+11
+00:00:46.375 --> 00:00:50.735
+charts: for example, a filter, a
+correction, or a calculation.
+
+12
+00:00:51.645 --> 00:00:54.385
+And the methodology says how you worked:
+
+13
+00:00:54.925 --> 00:00:58.325
+your question, your sources, and the
+choices you made.
+
+14
+00:01:00.125 --> 00:01:02.744
+The course materials give three tips for
+data cleaning.
+
+15
+00:01:03.505 --> 00:01:05.785
+The biggest danger is the loss of
+information:
+
+16
+00:01:06.425 --> 00:01:09.585
+when the cleaned data replaces the
+original data.
+
+17
+00:01:10.285 --> 00:01:13.745
+So, first, keep the originals, as much as
+needed.
+
+18
+00:01:14.355 --> 00:01:16.495
+Second, document your steps.
+
+19
+00:01:17.315 --> 00:01:21.835
+It is a must if you want to be transparent
+about your work, and it helps you to
+
+20
+00:01:21.835 --> 00:01:23.615
+replicate the process in the future.
+
+21
+00:01:24.165 --> 00:01:26.305
+Third, consider coding your cleaning:
+
+22
+00:01:27.045 --> 00:01:31.125
+it adds documentation and replication,
+without extra steps.
+
+23
+00:01:31.685 --> 00:01:35.425
+Code is outside the scope of this course,
+so it is your choice.
+
+24
+00:01:36.105 --> 00:01:41.225
+The module on cleaning data shows how to keep the
+originals and document your steps.
+
+25
+00:01:43.165 --> 00:01:44.594
+How can you organise all this?
+
+26
+00:01:45.445 --> 00:01:47.445
+The course rules do not fix a structure:
+
+27
+00:01:48.285 --> 00:01:54.065
+this is our suggestion. Start with a README, a
+short text that says what is where.
+
+28
+00:01:54.685 --> 00:01:56.605
+One folder for the raw data:
+
+29
+00:01:57.065 --> 00:02:00.505
+the original files, unchanged. One for the
+transformations:
+
+30
+00:02:01.525 --> 00:02:04.205
+your steps, your formulas or your code.
+
+31
+00:02:04.865 --> 00:02:07.465
+One for the data behind each chart.
+
+32
+00:02:07.465 --> 00:02:12.065
+And one for the method: your question,
+your sources, and your choices.
+
+33
+00:02:14.145 --> 00:02:18.385
+Here is a test: choose one number in your
+PDF, and follow it back.
+
+34
+00:02:19.245 --> 00:02:21.485
+Take the invented sports centres:
+
+35
+00:02:21.485 --> 00:02:23.785
+Lake has 4 visits per resident.
+
+36
+00:02:24.425 --> 00:02:27.765
+The file with the chart data says where
+the number comes from:
+
+37
+00:02:27.765 --> 00:02:31.285
+12,000 visits, divided by 3,000 residents.
+
+38
+00:02:32.115 --> 00:02:34.155
+The transformations say what was done:
+
+39
+00:02:34.895 --> 00:02:40.775
+the centre names made the same, only the
+year 2025 kept, the residents of each area
+
+40
+00:02:40.775 --> 00:02:45.015
+added. And the raw data are the two
+original files.
+
+41
+00:02:45.725 --> 00:02:51.065
+If someone who does not know your work can
+go from the number to the raw data, your
+
+42
+00:02:51.065 --> 00:02:52.265
+project is checkable.
+
+43
+00:02:54.045 --> 00:02:55.985
+Compare two invented repositories.
+
+44
+00:02:57.145 --> 00:03:00.505
+In the first one, there is one final file,
+already cleaned.
+
+45
+00:03:01.265 --> 00:03:06.345
+There is no note of what changed, there is
+no method, and only the author can open
+
+46
+00:03:06.345 --> 00:03:07.325
+the link.
+
+47
+00:03:07.325 --> 00:03:12.765
+In the second one, there are the original
+files and the chart data, one line for
+
+48
+00:03:12.765 --> 00:03:16.845
+each step, a page on the method, and a
+link that the instructor can open.
+
+49
+00:03:17.465 --> 00:03:19.885
+The question behind the comparison is
+simple:
+
+50
+00:03:20.745 --> 00:03:24.865
+can someone else repeat your steps? Only
+in the second one.
+
+51
+00:03:26.585 --> 00:03:30.565
+Before you put the link in the PDF, do
+these four checks:
+
+52
+00:03:31.345 --> 00:03:32.821
+two come from the course rules.
+
+53
+00:03:33.585 --> 00:03:37.025
+Open the link: the instructor must be able
+to open it, not only you.
+
+54
+00:03:37.665 --> 00:03:39.765
+The course rules say how to give access.
+
+55
+00:03:40.515 --> 00:03:42.229
+Look at the raw data and the method:
+
+56
+00:03:42.655 --> 00:03:48.095
+the original files must be there, unchanged,
+with your question, your sources and
+
+57
+00:03:48.095 --> 00:03:52.975
+your choices. Then follow one number back,
+from a chart, through the
+
+58
+00:03:52.975 --> 00:03:54.875
+transformations, to the raw data.
+
+59
+00:03:55.485 --> 00:04:00.645
+Last, read your PDF again: the licence of
+each source must be stated.
+
+60
+00:04:02.615 --> 00:04:07.535
+To sum up: your raw data, your
+transformations and your method go in your
+
+61
+00:04:07.535 --> 00:04:13.355
+repository, and your PDF links to it, so that the
+instructor can check how you built
+
+62
+00:04:13.355 --> 00:04:18.775
+the PDF. Your repository must be ready
+with the draft, even if it is not
+
+63
+00:04:19.355 --> 00:04:23.235
+So we suggest that you create it now, and
+add to it at every step.

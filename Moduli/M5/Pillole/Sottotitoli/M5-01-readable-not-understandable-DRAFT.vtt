@@ -1,0 +1,242 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.780
+In Module 4 you looked for data in a
+machine-readable format:
+
+2
+00:00:09.520 --> 00:00:12.220
+a dataset that a computer can open and
+process.
+
+3
+00:00:13.010 --> 00:00:15.810
+The course materials call the next step
+data cleaning:
+
+4
+00:00:16.410 --> 00:00:21.430
+making sure that the dataset is also
+interpreted correctly by the software that
+
+5
+00:00:21.430 --> 00:00:23.590
+analyses it and draws your chart.
+
+6
+00:00:24.190 --> 00:00:30.590
+With some simplification, a machine-readable
+dataset becomes machine-understandable
+
+7
+00:00:30.590 --> 00:00:33.770
+too. Let's see what goes wrong when it is
+not.
+
+8
+00:00:35.670 --> 00:00:38.270
+The course materials build an example like
+this one.
+
+9
+00:00:39.050 --> 00:00:43.790
+We use invented data: a spreadsheet with
+one row for each film nominated for an
+
+10
+00:00:43.790 --> 00:00:46.370
+award, with its year and its director.
+
+11
+00:00:47.010 --> 00:00:50.110
+The goal is simple: which directors have
+the most nominations?
+
+12
+00:00:51.430 --> 00:00:53.030
+But look at the director column.
+
+13
+00:00:53.650 --> 00:00:57.370
+Mara Bell is written as Mara Bell, and
+also surname first:
+
+14
+00:00:57.370 --> 00:01:01.230
+Bell, Mara. Tom Reyes is also written in
+two ways.
+
+15
+00:01:01.990 --> 00:01:03.561
+For you they are the same person.
+
+16
+00:01:04.110 --> 00:01:07.443
+For the computer, two different spellings
+are two different directors.
+
+17
+00:01:09.350 --> 00:01:12.630
+Here is what the software counts before
+any cleaning.
+
+18
+00:01:13.670 --> 00:01:17.090
+Lena Okafor seems to be the top director,
+with seven nominations.
+
+19
+00:01:17.970 --> 00:01:23.490
+Mara Bell has four, and Bell, Mara,
+surname first, has another four.
+
+20
+00:01:24.410 --> 00:01:28.150
+Tom Reyes has five, and Reyes, Tom has one
+more.
+
+21
+00:01:28.690 --> 00:01:30.261
+Now we make the names consistent:
+
+22
+00:01:31.150 --> 00:01:33.110
+one person, one way of writing the name.
+
+23
+00:01:33.730 --> 00:01:35.210
+The six bars become four.
+
+24
+00:01:36.030 --> 00:01:39.450
+Mara Bell has eight nominations and is now
+the top director.
+
+25
+00:01:40.250 --> 00:01:45.310
+Lena Okafor is second with seven, then Tom
+Reyes with six, and Ivo Brandt with five.
+
+26
+00:01:45.930 --> 00:01:48.170
+The data could be opened and read from the
+start.
+
+27
+00:01:48.170 --> 00:01:51.310
+Without cleaning, it still gave the wrong
+answer.
+
+28
+00:01:51.970 --> 00:01:54.040
+The real top director is Mara Bell.
+
+29
+00:01:55.640 --> 00:01:59.100
+The second problem in the example is the
+sex of the director.
+
+30
+00:01:59.960 --> 00:02:02.600
+The same column uses six different codes.
+
+31
+00:02:03.390 --> 00:02:08.190
+Female and F, Male and M. And what are
+zero and one?
+
+32
+00:02:09.110 --> 00:02:12.630
+As the course materials say, hopefully
+there is a data dictionary.
+
+33
+00:02:13.360 --> 00:02:17.460
+In our invented dictionary, one means
+female and zero means male.
+
+34
+00:02:18.280 --> 00:02:21.180
+So three codes mean female, and three mean
+male.
+
+35
+00:02:23.050 --> 00:02:28.090
+If the software counts only the cells that
+say Female, it finds eight of twenty-six
+
+36
+00:02:28.090 --> 00:02:30.550
+nominations: thirty-one percent women.
+
+37
+00:02:31.150 --> 00:02:34.610
+After cleaning, there is one code for each
+sex.
+
+38
+00:02:35.650 --> 00:02:38.030
+Women have fifteen of twenty-six
+nominations:
+
+39
+00:02:38.030 --> 00:02:40.080
+fifty-eight percent.
+
+40
+00:02:40.430 --> 00:02:44.370
+The data is the same. Before cleaning,
+women look like a minority.
+
+41
+00:02:45.410 --> 00:02:47.510
+After cleaning, they are the majority.
+
+42
+00:02:49.700 --> 00:02:54.300
+The course materials define data cleaning
+with a quotation from Wikipedia, from the
+
+43
+00:02:54.300 --> 00:02:55.380
+entry Data Cleansing.
+
+44
+00:02:56.200 --> 00:03:02.020
+It is the process of detecting and correcting,
+or removing, corrupt or inaccurate
+
+45
+00:03:02.020 --> 00:03:05.060
+records from a record set, table, or
+database.
+
+46
+00:03:05.770 --> 00:03:10.710
+In short: find what is wrong in the data,
+then fix it or remove it.
+
+47
+00:03:12.490 --> 00:03:15.170
+The course materials sum it up in one
+rule:
+
+48
+00:03:15.770 --> 00:03:21.030
+same person, same identical value in all
+the cells that refer to that person.
+
+49
+00:03:21.610 --> 00:03:22.991
+The same goes for categories:
+
+50
+00:03:23.290 --> 00:03:26.930
+one identical value for all the nominees
+of the same sex.
+
+51
+00:03:27.810 --> 00:03:31.870
+In the next pill, the cleaning checklist
+shows common ways data breaks this rule.

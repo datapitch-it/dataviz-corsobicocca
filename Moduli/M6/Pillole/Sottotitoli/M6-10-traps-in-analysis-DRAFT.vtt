@@ -1,0 +1,188 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:07.500
+The course materials close the topic with
+four tips.
+
+2
+00:00:08.620 --> 00:00:13.540
+First: beware of findings and trends that
+could be motivated by a change in the data
+
+3
+00:00:13.540 --> 00:00:15.860
+collection or publishing methodology.
+
+4
+00:00:16.740 --> 00:00:22.200
+Second: do not hesitate to look for more
+data to corroborate, to confirm, the
+
+5
+00:00:22.200 --> 00:00:25.640
+meaning of your findings, for example
+earlier data points.
+
+6
+00:00:26.360 --> 00:00:28.620
+Third: think like a storyteller.
+
+7
+00:00:29.200 --> 00:00:33.480
+What analysis will reveal stories that are
+interesting, new, provocative?
+
+8
+00:00:34.490 --> 00:00:39.930
+Fourth: make sure you compare apples with
+apples, and oranges with oranges.
+
+9
+00:00:41.900 --> 00:00:45.440
+You met this trap in Module 5, with
+reported bike thefts.
+
+10
+00:00:46.140 --> 00:00:47.902
+Here it is again, with one more step.
+
+11
+00:00:48.740 --> 00:00:56.320
+The yearly bike-sharing rentals in Almera,
+in thousands, go from 62 in 2022 to 94 in
+
+12
+00:00:56.320 --> 00:00:59.240
+2023: more than fifty percent.
+
+13
+00:00:59.590 --> 00:01:03.210
+Before you write that bike sharing is
+booming, follow the second tip:
+
+14
+00:01:03.690 --> 00:01:05.071
+look for earlier data points.
+
+15
+00:01:05.720 --> 00:01:10.360
+From 2020 to 2022 the rentals stay between
+60 and 63.
+
+16
+00:01:11.300 --> 00:01:14.920
+From 2023 they stay between 94 and 96.
+
+17
+00:01:15.980 --> 00:01:18.400
+This is one step, not a growing trend.
+
+18
+00:01:19.090 --> 00:01:22.050
+Then the first tip: beware of a change of
+method.
+
+19
+00:01:22.770 --> 00:01:28.030
+In our invented example, the metadata say
+that, since 2023, the count also includes
+
+20
+00:01:28.030 --> 00:01:32.730
+e-bikes. The jump could be motivated by a
+change in the data collection methodology.
+
+21
+00:01:34.850 --> 00:01:39.670
+Now the fourth tip. One file gives you 70
+rentals for South Gate.
+
+22
+00:01:39.670 --> 00:01:42.590
+Another gives you 240 for Garden Road.
+
+23
+00:01:43.130 --> 00:01:45.610
+Garden Road looks more than three times
+busier.
+
+24
+00:01:46.170 --> 00:01:50.490
+But the first number counts one week, and
+the second a month of thirty days.
+
+25
+00:01:51.110 --> 00:01:52.443
+This is apples with oranges.
+
+26
+00:01:53.010 --> 00:01:55.772
+The course materials tell you what to do
+with time ranges:
+
+27
+00:01:56.470 --> 00:01:58.310
+convert them to a value per day.
+
+28
+00:01:58.310 --> 00:02:02.870
+South Gate has 10 rentals per day, Garden
+Road has 8.
+
+29
+00:02:04.470 --> 00:02:09.190
+So, before any comparison, ask three
+questions of ours.
+
+30
+00:02:10.130 --> 00:02:12.570
+Is it the same unit? Is it the same
+period?
+
+31
+00:02:13.580 --> 00:02:15.600
+And are the groups of the same size?
+
+32
+00:02:16.320 --> 00:02:20.180
+If they are not, compare a rate, as in the
+pill on rates and ratios.
+
+33
+00:02:22.100 --> 00:02:24.360
+And keep the third tip for every analysis:
+
+34
+00:02:25.340 --> 00:02:29.540
+think like a storyteller. What analysis
+will reveal stories that are interesting,
+
+35
+00:02:30.140 --> 00:02:33.520
+new, provocative? This closes the module
+on analysis.
+
+36
+00:02:34.600 --> 00:02:40.160
+You defined a question. You described a
+distribution and compared groups fairly.
+
+37
+00:02:41.240 --> 00:02:44.720
+You joined two datasets, and you checked
+what you found.
+
+38
+00:02:46.040 --> 00:02:48.900
+In Almera, the first answer was the South.
+
+39
+00:02:49.980 --> 00:02:55.140
+Then one outlier, one rate and one lost
+row each changed the picture.
+
+40
+00:02:56.960 --> 00:03:01.080
+Next, in Module 7, you turn your findings
+into charts.

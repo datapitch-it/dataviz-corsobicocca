@@ -1,0 +1,301 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.900
+The course materials say that colour should be
+used with care, because it is a very
+
+2
+00:00:09.900 --> 00:00:12.980
+powerful perceptual encoding, rich in
+metaphors.
+
+3
+00:00:14.090 --> 00:00:18.250
+Claus Wilke, whom the course materials
+cite, puts it in three rules:
+
+4
+00:00:18.250 --> 00:00:23.190
+colour must serve a purpose, be clear, and
+not distract.
+
+5
+00:00:23.970 --> 00:00:29.130
+So, when in doubt, start your chart in
+black, white and greys.
+
+6
+00:00:29.130 --> 00:00:31.870
+Only then add colour, where it is needed
+and meaningful.
+
+7
+00:00:33.910 --> 00:00:36.890
+When you add colour, there are three main
+types of palette.
+
+8
+00:00:37.670 --> 00:00:39.575
+A qualitative palette is for categories:
+
+9
+00:00:40.350 --> 00:00:44.010
+one distinct colour for each group, with
+no order between them.
+
+10
+00:00:44.500 --> 00:00:50.180
+A sequential palette is for numbers, or
+values with an order, from low to high.
+
+11
+00:00:50.860 --> 00:00:53.960
+It works mainly with lightness, also
+called value.
+
+12
+00:00:54.790 --> 00:01:00.930
+A diverging palette is for numbers with a
+meaningful centre, such as zero, the mean
+
+13
+00:01:01.370 --> 00:01:06.830
+or the median. Two sequential palettes
+meet at the centre, each with its own hue.
+
+14
+00:01:07.330 --> 00:01:09.425
+You will see an example later in this
+video.
+
+15
+00:01:11.160 --> 00:01:14.300
+Here are the four districts of Almera, in
+grey.
+
+16
+00:01:15.280 --> 00:01:19.580
+The chart already works: the labels name
+the districts, and the bars show the
+
+17
+00:01:19.580 --> 00:01:23.770
+rentals. Earlier in this module you used
+colour to highlight one bar.
+
+18
+00:01:24.550 --> 00:01:30.450
+Now a qualitative palette: each district
+gets its own colour, and here also its own
+
+19
+00:01:30.450 --> 00:01:32.530
+shape, with no order between them.
+
+20
+00:01:33.040 --> 00:01:38.280
+Is colour needed here? In this one chart,
+the labels already name the districts:
+
+21
+00:01:39.220 --> 00:01:41.061
+not every chart needs many colours.
+
+22
+00:01:41.061 --> 00:01:45.940
+Colour helps when the same districts come
+back in a second chart, as in a report.
+
+23
+00:01:46.650 --> 00:01:50.010
+Here is that second chart: rentals per
+1,000 residents.
+
+24
+00:01:50.870 --> 00:01:53.650
+The North keeps its colour, and so does
+every district.
+
+25
+00:01:54.290 --> 00:01:59.670
+Keep the palette small: as Wilke says, three to
+five colours work best; with eight
+
+26
+00:01:59.670 --> 00:02:03.890
+to ten or more, matching colours to
+categories becomes too burdensome.
+
+27
+00:02:05.710 --> 00:02:12.310
+Now values with an order. In the bar
+charts, the length showed the number, and
+
+28
+00:02:12.310 --> 00:02:15.750
+colour showed the district. On this map
+there are no bars:
+
+29
+00:02:16.550 --> 00:02:18.930
+here, colour itself shows the number.
+
+30
+00:02:20.110 --> 00:02:24.210
+Five real regions have invented rates of
+bike rentals per 1,000 residents.
+
+31
+00:02:25.020 --> 00:02:27.600
+A sequential palette works mainly with
+lightness:
+
+32
+00:02:28.440 --> 00:02:33.400
+on a white background, lighter colours for
+lower values, darker colours for higher
+
+33
+00:02:33.400 --> 00:02:39.870
+values. So Marche, at 14, is the lightest,
+and Umbria, at 42, the darkest.
+
+34
+00:02:40.870 --> 00:02:42.830
+A single hue, as here, is fine.
+
+35
+00:02:44.670 --> 00:02:50.210
+The course materials also show a pitfall,
+with a figure by Claus Wilke, not shown
+
+36
+00:02:50.210 --> 00:02:54.750
+here: a map of counties in Texas, coloured
+with a rainbow scale.
+
+37
+00:02:55.310 --> 00:03:00.470
+Wilke explains why. Along the rainbow, the
+colours do not go steadily from light to
+
+38
+00:03:00.470 --> 00:03:05.090
+dark: they go from fairly dark to light,
+to very dark, and back.
+
+39
+00:03:05.870 --> 00:03:08.670
+So the colours do not tell you which
+values are larger.
+
+40
+00:03:09.410 --> 00:03:14.810
+His conclusion: the rainbow scale is not
+appropriate for continuous data, because it
+
+41
+00:03:14.810 --> 00:03:17.730
+puts the emphasis on arbitrary features of
+the data.
+
+42
+00:03:19.540 --> 00:03:24.080
+Now a diverging palette, on the rate chart
+you know from earlier in this module.
+
+43
+00:03:24.900 --> 00:03:27.620
+The line is the rate of the whole town:
+26.
+
+44
+00:03:28.540 --> 00:03:31.240
+That rate is a meaningful centre.
+
+45
+00:03:31.240 --> 00:03:35.300
+Districts above the town take one hue;
+districts below take another.
+
+46
+00:03:36.020 --> 00:03:38.120
+At the centre, the colour is light.
+
+47
+00:03:38.730 --> 00:03:42.650
+The further a district is from the town,
+the darker its colour.
+
+48
+00:03:42.650 --> 00:03:47.490
+West, at 50, is far above the town, so it
+is the darkest bar.
+
+49
+00:03:48.050 --> 00:03:50.790
+South, at 25, is only just below:
+
+50
+00:03:51.550 --> 00:03:54.370
+its colour stays close to the light
+centre.
+
+51
+00:03:54.370 --> 00:03:58.050
+East, at 20, is further below, and a
+little darker.
+
+52
+00:03:58.700 --> 00:04:00.081
+ColorBrewer puts it this way:
+
+53
+00:04:00.600 --> 00:04:05.120
+a diverging scheme gives equal emphasis to
+the value in the middle and to the
+
+54
+00:04:05.120 --> 00:04:06.360
+extremes at both ends.
+
+55
+00:04:08.250 --> 00:04:12.590
+To sum up: start in grey, and add colour
+only where it means something.
+
+56
+00:04:13.470 --> 00:04:17.250
+For categories, a few distinct hues, the
+same in every chart.
+
+57
+00:04:17.880 --> 00:04:22.740
+For ordered values, light for low and dark
+for high, on a white background.
+
+58
+00:04:23.680 --> 00:04:28.510
+Around a meaningful centre, one hue on
+each side, light at the centre.
+
+59
+00:04:28.860 --> 00:04:31.336
+Make sure the eye can still tell your
+colours apart.
+
+60
+00:04:32.100 --> 00:04:36.820
+If you need ideas, the course materials
+suggest ColorBrewer, for reliable colour
+
+61
+00:04:36.820 --> 00:04:39.480
+schemes. And be careful about colour
+blindness:
+
+62
+00:04:40.280 --> 00:04:42.340
+Module 8 shows you how to check your
+charts.

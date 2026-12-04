@@ -1,0 +1,250 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.860
+In the course materials, if you open your
+dataset with spreadsheet software, it is
+
+2
+00:00:09.860 --> 00:00:14.240
+very easy to plot histograms and to
+calculate descriptive statistics:
+
+3
+00:00:14.980 --> 00:00:19.080
+mode, median, mean, and the highest and
+lowest value.
+
+4
+00:00:19.650 --> 00:00:21.710
+The course materials use Google Sheets.
+
+5
+00:00:22.230 --> 00:00:24.468
+You are free to use other spreadsheet
+software:
+
+6
+00:00:24.650 --> 00:00:28.770
+it has similar functions, but their names
+and precise functioning might differ.
+
+7
+00:00:30.670 --> 00:00:32.690
+First, how a function works.
+
+8
+00:00:33.630 --> 00:00:37.410
+In the course materials, you write a function in
+the cell where you want the output
+
+9
+00:00:37.410 --> 00:00:38.410
+to be.
+
+10
+00:00:38.640 --> 00:00:43.960
+You type an equals sign, the name of the
+function and, in brackets, its arguments:
+
+11
+00:00:44.620 --> 00:00:45.620
+the input values.
+
+12
+00:00:46.310 --> 00:00:50.090
+The cell then fills with a value, according to
+the rules set by the function.
+
+13
+00:00:52.030 --> 00:00:54.610
+Now the Almera dataset of the first pill:
+
+14
+00:00:54.610 --> 00:00:57.490
+twenty stations, one row each.
+
+15
+00:00:58.070 --> 00:01:01.770
+The rentals are in column D, from row 2 to
+row 21.
+
+16
+00:01:02.810 --> 00:01:08.270
+In our formulas, this range is written D2,
+colon, D21.
+
+17
+00:01:10.140 --> 00:01:14.260
+Five functions, and the same range as the
+argument of each one.
+
+18
+00:01:15.120 --> 00:01:21.560
+In the Google help pages, MAX returns the
+maximum value in a numeric dataset, and
+
+19
+00:01:21.560 --> 00:01:26.100
+MIN returns the minimum. Here: 480 and 40.
+
+20
+00:01:26.670 --> 00:01:32.090
+AVERAGE returns the numerical average
+value in a dataset, ignoring text.
+
+21
+00:01:32.830 --> 00:01:35.130
+This is the mean: 101 rentals.
+
+22
+00:01:35.930 --> 00:01:38.130
+MEDIAN returns the median value:
+
+23
+00:01:38.650 --> 00:01:42.810
+80. And MODE returns the most commonly
+occurring value.
+
+24
+00:01:43.810 --> 00:01:45.572
+It is 80 too, for a different reason:
+
+25
+00:01:46.350 --> 00:01:48.690
+four stations have exactly 80 rentals.
+
+26
+00:01:50.740 --> 00:01:52.073
+The other half is the chart.
+
+27
+00:01:52.880 --> 00:01:57.140
+The course materials plot a histogram of
+the column in the same spreadsheet.
+
+28
+00:01:58.140 --> 00:02:01.860
+In the Google help pages, you first select
+the cells you want to include:
+
+29
+00:02:02.400 --> 00:02:07.340
+here, D2 to D21. Then you click Insert,
+and then Chart.
+
+30
+00:02:07.950 --> 00:02:13.530
+To change the type of the chart, double-click it,
+click Setup and, under Chart type,
+
+31
+00:02:13.850 --> 00:02:18.410
+choose from the list. You find histogram
+charts in the Statistical category.
+
+32
+00:02:19.020 --> 00:02:21.240
+To change the bins, click Customize.
+
+33
+00:02:22.240 --> 00:02:24.600
+Under Histogram, you can change the bucket
+size.
+
+34
+00:02:25.220 --> 00:02:28.180
+Buckets, in the help pages, are the ranges
+that we call bins.
+
+35
+00:02:30.110 --> 00:02:34.350
+Here is the histogram of our rentals,
+drawn by us, in bins of 40.
+
+36
+00:02:35.170 --> 00:02:39.610
+The label 40 is the bin from 40 to 79, and
+so on.
+
+37
+00:02:40.090 --> 00:02:43.450
+Seven stations have between 40 and 79
+rentals.
+
+38
+00:02:43.450 --> 00:02:50.470
+Ten have between 80 and 119, and two
+between 120 and 159.
+
+39
+00:02:51.250 --> 00:02:55.990
+Then the bins are empty, until one
+station, alone, at 480.
+
+40
+00:02:56.830 --> 00:02:58.640
+Now remember the numbers of the table.
+
+41
+00:02:59.230 --> 00:03:02.650
+The mean, 101, is higher than the median,
+80.
+
+42
+00:03:03.470 --> 00:03:05.130
+That one station pulls it up:
+
+43
+00:03:05.590 --> 00:03:08.850
+without it, the mean of the other nineteen
+would be about 81.
+
+44
+00:03:10.870 --> 00:03:15.030
+The course materials do the same on a
+spreadsheet with one row for each
+
+45
+00:03:15.030 --> 00:03:20.030
+Oscar-nominated movie. They warn that the
+data is neither updated nor accurate:
+
+46
+00:03:20.670 --> 00:03:24.630
+it is only an example. On the number of
+nominations, the functions give this:
+
+47
+00:03:25.310 --> 00:03:29.720
+the average is 2, and the median and the
+mode are both 1.
+
+48
+00:03:30.070 --> 00:03:38.810
+Their histogram shows why: most movies have only
+one nomination, 3,080 out of 4,626.
+
+49
+00:03:38.810 --> 00:03:43.530
+The highest number of nominations is 14,
+reached by only 7 movies.
+
+50
+00:03:45.470 --> 00:03:50.270
+So, in a spreadsheet: five functions on
+one column give you the summary, and a
+
+51
+00:03:50.270 --> 00:03:53.430
+histogram of the same column shows you the
+shape.
+
+52
+00:03:54.010 --> 00:03:56.750
+In our histogram one value stood alone.
+
+53
+00:03:57.590 --> 00:04:00.630
+The next pill is about values like that:
+outliers.

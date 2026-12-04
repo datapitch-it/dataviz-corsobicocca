@@ -1,0 +1,195 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.880
+The course materials cite the French
+cartographer Jacques Bertin.
+
+2
+00:00:09.230 --> 00:00:14.750
+In the mid 20th century, Bertin identified
+seven visual variables for encoding data:
+
+3
+00:00:15.490 --> 00:00:21.330
+value, hue, texture, shape, size,
+orientation and position.
+
+4
+00:00:22.030 --> 00:00:26.270
+The course materials add that you should
+choose them with care, depending on the
+
+5
+00:00:26.270 --> 00:00:29.610
+type of data and on what you want viewers
+to do with it.
+
+6
+00:00:31.380 --> 00:00:36.160
+For numbers, the course materials say that
+size is among the most effective ways to
+
+7
+00:00:36.160 --> 00:00:38.140
+communicate and compare changes.
+
+8
+00:00:38.840 --> 00:00:40.800
+But the way you show size matters.
+
+9
+00:00:41.760 --> 00:00:47.300
+Area, for example, may be less effective
+when precise numerical comparisons are the
+
+10
+00:00:47.300 --> 00:00:49.660
+primary focus. Let us test this.
+
+11
+00:00:51.530 --> 00:00:54.950
+Now one set of invented data, drawn five
+times:
+
+12
+00:00:55.810 --> 00:00:58.910
+the 100 members of a cycling club, in five
+regions.
+
+13
+00:01:00.170 --> 00:01:03.410
+First, colour: the darker the region, the
+more members.
+
+14
+00:01:04.210 --> 00:01:06.730
+For each chart, ask yourself one question:
+
+15
+00:01:07.530 --> 00:01:11.430
+which region comes second? Pause the video
+whenever you need more time.
+
+16
+00:01:13.170 --> 00:01:16.990
+Second, area: the same members, now as
+circles.
+
+17
+00:01:17.590 --> 00:01:19.690
+The bigger the circle, the more members.
+
+18
+00:01:20.430 --> 00:01:23.690
+Which circle comes second? Keep your
+answer in mind.
+
+19
+00:01:25.510 --> 00:01:29.930
+Third, angle: a pie chart, with one slice
+per region:
+
+20
+00:01:29.930 --> 00:01:34.550
+Liguria, Lombardy, Piedmont, Tuscany and
+Veneto.
+
+21
+00:01:35.100 --> 00:01:37.820
+This chart prints no shares next to the
+slices.
+
+22
+00:01:38.800 --> 00:01:41.700
+Can you still rank the slices by their
+angle alone?
+
+23
+00:01:43.660 --> 00:01:48.660
+Fourth, length: one bar per region, all
+starting from zero.
+
+24
+00:01:49.230 --> 00:01:51.010
+Here the second bar is easy to find:
+
+25
+00:01:51.610 --> 00:01:53.410
+Veneto, just after Lombardy.
+
+26
+00:01:55.200 --> 00:01:59.800
+Fifth, position: one dot per region, on a
+common scale.
+
+27
+00:02:00.390 --> 00:02:05.910
+Again, Veneto is second, and you can read
+its value straight from the axis: 22.
+
+28
+00:02:08.000 --> 00:02:12.720
+The course materials show the hierarchy of
+Cleveland and McGill, from the most
+
+29
+00:02:12.720 --> 00:02:14.460
+accurate encoding to the least:
+
+30
+00:02:14.880 --> 00:02:16.540
+position first, then length.
+
+31
+00:02:17.270 --> 00:02:24.690
+Then angle and slope, then area, then
+volume, and last, colours: hue and value.
+
+32
+00:02:25.320 --> 00:02:27.980
+Volume is the only one we did not draw.
+
+33
+00:02:27.980 --> 00:02:31.380
+The other five are the charts you have
+just seen, in reverse order:
+
+34
+00:02:31.380 --> 00:02:33.140
+from colour up to position.
+
+35
+00:02:35.120 --> 00:02:38.340
+The course materials make the same point
+about pie charts:
+
+36
+00:02:39.000 --> 00:02:44.740
+it is easier to perform an accurate estimate
+with length or positioning than with
+
+37
+00:02:44.740 --> 00:02:49.420
+area or angle. So, the answer: Veneto is
+second.
+
+38
+00:02:50.300 --> 00:02:52.680
+On the dots and on the bars you see it at
+once.
+
+39
+00:02:53.520 --> 00:02:57.640
+On the colours, the circles and the
+slices, it is harder to be sure.
+
+40
+00:02:58.260 --> 00:03:02.140
+When a precise comparison matters, prefer
+position and length.
+
+41
+00:03:02.980 --> 00:03:06.780
+The next pill uses this to choose a chart
+type by purpose.

@@ -1,0 +1,218 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.140
+In the course materials, sometimes the most
+interesting thing about a distribution
+
+2
+00:00:09.140 --> 00:00:14.240
+is not its typical value, but its very
+atypical ones.
+
+3
+00:00:14.930 --> 00:00:19.470
+Their example, on data that they call
+neither updated nor accurate:
+
+4
+00:00:20.190 --> 00:00:26.330
+the fact that Oscar-nominated movies won,
+on average, 0.43 Oscars is not very
+
+5
+00:00:26.330 --> 00:00:27.330
+interesting.
+
+6
+00:00:27.750 --> 00:00:33.030
+But knowing that some of them won up to 11
+sparks your curiosity about who these
+
+7
+00:00:33.030 --> 00:00:34.450
+exceptional ones might be.
+
+8
+00:00:36.260 --> 00:00:38.180
+The course materials define it.
+
+9
+00:00:38.880 --> 00:00:44.060
+Outlier is a statistical term for values
+that are way higher or way lower than most
+
+10
+00:00:44.060 --> 00:00:45.250
+values of a distribution.
+
+11
+00:00:46.660 --> 00:00:50.080
+Outliers are a great starting point for
+finding stories.
+
+12
+00:00:50.790 --> 00:00:54.310
+And they are a challenge for data
+visualisers:
+
+13
+00:00:54.310 --> 00:00:58.490
+how do you give the idea of the size of
+something so big, or so small?
+
+14
+00:01:00.600 --> 00:01:03.140
+How do you find them? The course materials
+say:
+
+15
+00:01:03.140 --> 00:01:08.860
+you can quickly spot outliers by plotting
+the data, for example with a histogram of
+
+16
+00:01:08.860 --> 00:01:10.146
+the frequency distribution.
+
+17
+00:01:11.080 --> 00:01:15.540
+Then look for the lonely values at the
+extreme left or right of the chart area.
+
+18
+00:01:16.450 --> 00:01:19.610
+In the Almera histogram of the last pill
+there is one:
+
+19
+00:01:20.190 --> 00:01:22.550
+the station with 480 rentals.
+
+20
+00:01:23.410 --> 00:01:25.210
+In our dataset, it is Rail Station.
+
+21
+00:01:26.150 --> 00:01:28.230
+No other station goes above 120:
+
+22
+00:01:29.390 --> 00:01:31.790
+Rail Station has four times as many.
+
+23
+00:01:34.110 --> 00:01:38.810
+To spot outliers in the relationship between two
+variables, the course materials
+
+24
+00:01:38.810 --> 00:01:44.250
+plot the two variables as a scatter plot,
+and look again at the extreme edges.
+
+25
+00:01:44.930 --> 00:01:47.290
+Each point is one of nineteen stations:
+
+26
+00:01:48.190 --> 00:01:52.450
+its docks on the horizontal axis, its
+rentals on the vertical one.
+
+27
+00:01:52.990 --> 00:01:55.990
+Rail Station is left out, to keep the
+scale readable.
+
+28
+00:01:56.870 --> 00:01:59.830
+More docks, more rentals: the points rise
+together.
+
+29
+00:02:00.590 --> 00:02:02.930
+But one point sits alone at the right
+edge:
+
+30
+00:02:03.690 --> 00:02:06.810
+Hospital, with 40 docks and only 50
+rentals.
+
+31
+00:02:07.690 --> 00:02:11.070
+The other eighteen points have between 8
+and 24 docks.
+
+32
+00:02:12.150 --> 00:02:14.198
+In the histogram, 50 rentals looked
+normal.
+
+33
+00:02:14.770 --> 00:02:18.590
+This outlier appears only when you look at
+two variables together.
+
+34
+00:02:20.810 --> 00:02:26.110
+An outlier can be a story. It can also be
+an inaccurate record, of the kind that
+
+35
+00:02:26.110 --> 00:02:28.670
+data cleaning detects and corrects.
+
+36
+00:02:29.140 --> 00:02:32.200
+Our advice: go back to the source before
+you decide.
+
+37
+00:02:32.810 --> 00:02:39.490
+In our invented example, the documentation
+says that Rail Station is in front of the
+
+38
+00:02:39.490 --> 00:02:44.310
+railway station. So 480 rentals is a true
+value:
+
+39
+00:02:44.810 --> 00:02:46.850
+a starting point for a story.
+
+40
+00:02:47.480 --> 00:02:52.960
+The same documentation says that Hospital
+has 14 docks, not 40.
+
+41
+00:02:53.760 --> 00:02:58.680
+That is a typing error: you correct it,
+and you write the correction in your log.
+
+42
+00:03:00.500 --> 00:03:04.640
+The course materials cite two data stories
+about outliers.
+
+43
+00:03:05.120 --> 00:03:10.440
+Comparing Gun Deaths by Country, by Kevin
+Quealy and Margot Sanger-Katz, for The
+
+44
+00:03:10.440 --> 00:03:11.920
+Upshot of The New York Times.
+
+45
+00:03:12.590 --> 00:03:17.390
+And Life Expectancy versus Healthcare
+Spending, by Max Roser.
+
+46
+00:03:17.990 --> 00:03:20.379
+The links are in the deep-dive page of
+this module.

@@ -1,0 +1,198 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:07.980
+So far, this module has been about clean
+data.
+
+2
+00:00:08.980 --> 00:00:14.140
+But a dataset can be perfectly clean, and
+still be the wrong data for your question.
+
+3
+00:00:14.880 --> 00:00:16.800
+The course materials put it this way:
+
+4
+00:00:17.320 --> 00:00:22.280
+always think carefully about your data,
+and whether it is fit for your scope.
+
+5
+00:00:24.190 --> 00:00:26.142
+The course materials compare two sources.
+
+6
+00:00:27.270 --> 00:00:32.050
+Social media data is popular, but it may
+be less representative of the population
+
+7
+00:00:32.050 --> 00:00:35.470
+than it seems. How many seniors post on
+social media?
+
+8
+00:00:36.510 --> 00:00:41.870
+Are city-dwellers, always connected, more
+likely to post than people in remote and
+
+9
+00:00:41.870 --> 00:00:42.870
+rural regions?
+
+10
+00:00:43.270 --> 00:00:48.430
+Survey results from trusted statistical
+institutes should include their methodology
+
+11
+00:00:48.430 --> 00:00:53.870
+in the metadata, be designed to be representative
+of different groups, and include
+
+12
+00:00:53.870 --> 00:00:54.950
+margins of error.
+
+13
+00:00:55.570 --> 00:01:01.190
+So trust is not only absolute, is this a
+trusted source, but also relative:
+
+14
+00:01:02.130 --> 00:01:06.270
+how far can this data give reliable
+answers to my specific question?
+
+15
+00:01:08.210 --> 00:01:12.010
+To judge this, investigate the metadata,
+as you would for any source.
+
+16
+00:01:12.790 --> 00:01:15.930
+You saw these questions in Module 4. Who
+collected the data?
+
+17
+00:01:16.510 --> 00:01:19.367
+Why did they collect it, and why are they
+publishing it now?
+
+18
+00:01:20.110 --> 00:01:23.630
+What time period does it cover, and why
+not a longer one?
+
+19
+00:01:24.170 --> 00:01:25.870
+And how did they collect it?
+
+20
+00:01:26.550 --> 00:01:30.550
+Always read the methodology, and make sure
+you understand what each variable
+
+21
+00:01:30.550 --> 00:01:31.550
+computes.
+
+22
+00:01:33.240 --> 00:01:35.080
+Here is an invented example.
+
+23
+00:01:36.060 --> 00:01:40.520
+Reported bike thefts in a city, from 2015
+to 2021.
+
+24
+00:01:41.680 --> 00:01:46.880
+Between 2018 and 2019 they jump by almost
+fifty percent.
+
+25
+00:01:47.230 --> 00:01:50.570
+A chart titled thefts are rising would
+seem obvious.
+
+26
+00:01:51.450 --> 00:01:56.330
+But the metadata say that, from 2019,
+people can also report a theft online.
+
+27
+00:01:57.070 --> 00:01:58.499
+The course materials warn you:
+
+28
+00:01:58.690 --> 00:02:02.750
+beware of trends that could be caused by a
+change in the data collection
+
+29
+00:02:02.750 --> 00:02:07.410
+methodology. Before and after 2019, the
+line is almost flat.
+
+30
+00:02:08.090 --> 00:02:11.970
+So this data cannot tell you whether more
+bikes were stolen.
+
+31
+00:02:12.670 --> 00:02:15.230
+It can tell you that more thefts were
+reported.
+
+32
+00:02:17.470 --> 00:02:22.970
+Before you draw a chart, write its claim,
+and ask what the data must contain to
+
+33
+00:02:22.970 --> 00:02:28.980
+support it. Thefts rose in 2019 needs the
+same method in every year:
+
+34
+00:02:29.660 --> 00:02:36.740
+our data does not have it. More reports in
+2019 needs only reports per year:
+
+35
+00:02:37.320 --> 00:02:38.463
+that claim is supported.
+
+36
+00:02:38.890 --> 00:02:43.890
+And a claim about what most residents feel
+needs a representative survey of
+
+37
+00:02:43.890 --> 00:02:47.310
+residents. Reports of thefts are not one.
+
+38
+00:02:49.110 --> 00:02:54.670
+The course materials ask you to write down
+the potential biases, conflicts of
+
+39
+00:02:54.670 --> 00:02:57.030
+interest and inaccuracies of your data.
+
+40
+00:02:58.030 --> 00:02:59.910
+Add any change of method you find.
+
+41
+00:03:00.520 --> 00:03:02.425
+These limits go in your cleaning report.
+
+42
+00:03:02.880 --> 00:03:07.740
+And one limit is so common that it has its
+own pill: missing data.

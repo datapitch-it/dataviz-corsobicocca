@@ -1,0 +1,366 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.080
+In the last pill, the residents of each
+district were already next to the rentals.
+
+2
+00:00:09.900 --> 00:00:14.220
+In practice, they come from a second
+dataset, and you have to merge the two.
+
+3
+00:00:14.840 --> 00:00:16.140
+This is also called a join.
+
+4
+00:00:16.880 --> 00:00:22.100
+The course materials show how to merge two
+sheets on the basis of a common column.
+
+5
+00:00:22.880 --> 00:00:24.660
+Here we call that column the key.
+
+6
+00:00:26.520 --> 00:00:28.080
+Their example has two sheets.
+
+7
+00:00:28.820 --> 00:00:33.020
+One has the median age per country, but the
+countries are labelled by their country
+
+8
+00:00:33.020 --> 00:00:34.700
+code, not by name.
+
+9
+00:00:35.290 --> 00:00:36.830
+The other sheet has two columns:
+
+10
+00:00:37.410 --> 00:00:39.910
+one for country names, and one for country
+codes.
+
+11
+00:00:40.550 --> 00:00:44.450
+The desired output is that the first sheet
+contains the country names as well.
+
+12
+00:00:45.230 --> 00:00:47.190
+The country code is the common column.
+
+13
+00:00:49.040 --> 00:00:53.940
+Now Almera. The table you have used in
+this module was already merged.
+
+14
+00:00:54.760 --> 00:01:00.140
+In the raw file, each of the twenty stations has
+no district name and no residents:
+
+15
+00:01:00.140 --> 00:01:01.560
+only a district code.
+
+16
+00:01:02.150 --> 00:01:03.970
+This column of codes is our key.
+
+17
+00:01:04.710 --> 00:01:07.560
+It is column B: the first station is in
+row 2.
+
+18
+00:01:09.160 --> 00:01:11.500
+The second sheet has one row per district:
+
+19
+00:01:11.900 --> 00:01:14.040
+the code, the name and the residents.
+
+20
+00:01:14.390 --> 00:01:16.130
+The same code column is here too.
+
+21
+00:01:16.670 --> 00:01:19.630
+Four codes: N, E, S and W.
+
+22
+00:01:20.220 --> 00:01:23.960
+For the formulas, we copy this table next
+to sheet 1:
+
+23
+00:01:24.580 --> 00:01:27.900
+columns G, H and I, rows 2 to 5.
+
+24
+00:01:29.730 --> 00:01:35.070
+The course materials merge with the FILTER
+function, which returns the cell values
+
+25
+00:01:35.070 --> 00:01:39.950
+that match the conditions. You write it in
+a new column of sheet 1, next to the
+
+26
+00:01:39.950 --> 00:01:41.710
+first station: cell D2.
+
+27
+00:01:42.250 --> 00:01:44.070
+The range is the data to be filtered:
+
+28
+00:01:44.850 --> 00:01:48.630
+here, the district names of sheet 2, H2 to
+H5.
+
+29
+00:01:49.190 --> 00:01:52.570
+The condition is true or false for each
+row of the range:
+
+30
+00:01:53.450 --> 00:01:57.410
+here, the code of sheet 2 equals the code
+of this station, in B2.
+
+31
+00:01:57.940 --> 00:02:02.220
+Then you drag the function down the column, so
+that it is applied to all twenty
+
+32
+00:02:02.220 --> 00:02:05.640
+stations. The dollar signs keep the two
+ranges fixed.
+
+33
+00:02:07.580 --> 00:02:10.060
+There is a second way: VLOOKUP.
+
+34
+00:02:10.460 --> 00:02:14.180
+In the Google help pages, it searches for
+related information by row.
+
+35
+00:02:14.900 --> 00:02:17.540
+The page does not call it a merge: that
+use is ours.
+
+36
+00:02:18.650 --> 00:02:21.930
+The search key is the code of this
+station, in B2.
+
+37
+00:02:22.650 --> 00:02:25.602
+The function searches for it in the first
+column of the range:
+
+38
+00:02:25.930 --> 00:02:28.150
+so the range starts with the column of
+codes.
+
+39
+00:02:28.820 --> 00:02:31.500
+The index is the number of the column to
+return:
+
+40
+00:02:31.500 --> 00:02:36.090
+2 is the district name. With 3, you get
+the residents.
+
+41
+00:02:36.440 --> 00:02:39.520
+FALSE means exact match, which the help
+page recommends.
+
+42
+00:02:40.520 --> 00:02:42.710
+If you leave it out, the match is
+approximate.
+
+43
+00:02:44.590 --> 00:02:46.250
+Both formulas give this result:
+
+44
+00:02:46.930 --> 00:02:48.882
+sheet 1 now has the name of the district.
+
+45
+00:02:49.330 --> 00:02:52.711
+With the residents as the range of FILTER,
+you bring the residents too.
+
+46
+00:02:53.080 --> 00:02:58.860
+But look at Rail Station. In the Google
+help pages, both functions return N/A when
+
+47
+00:02:58.860 --> 00:03:01.940
+they find no match: on screen, with a hash
+sign in front.
+
+48
+00:03:02.520 --> 00:03:04.044
+The sheet still has twenty rows.
+
+49
+00:03:04.300 --> 00:03:06.260
+Nothing looks lost, until you check.
+
+50
+00:03:08.110 --> 00:03:09.539
+Here are three checks of ours.
+
+51
+00:03:10.570 --> 00:03:14.450
+First, count the matches: 19 of the 20
+stations have a district.
+
+52
+00:03:15.140 --> 00:03:17.120
+Second, count the rows without a match:
+
+53
+00:03:17.900 --> 00:03:20.120
+one station, with N/A in its new cell.
+
+54
+00:03:20.660 --> 00:03:23.120
+Third, read the codes without a match.
+
+55
+00:03:23.900 --> 00:03:28.840
+Rail Station has the code S O, which is
+not one of the four codes of sheet 2.
+
+56
+00:03:29.190 --> 00:03:33.910
+A key written in two ways is the kind of
+problem you met in Module 5, with names
+
+57
+00:03:33.910 --> 00:03:38.330
+spelled in two ways. Check the key before
+you merge, and again after.
+
+58
+00:03:40.170 --> 00:03:45.590
+Why does one row matter? Without Rail
+Station, the South has 6 stations and 570
+
+59
+00:03:45.590 --> 00:03:48.990
+rentals: 13.6 per thousand residents.
+
+60
+00:03:49.740 --> 00:03:53.720
+You find in the documentation of the
+source that Rail Station is in the South
+
+61
+00:03:53.720 --> 00:03:56.320
+district: its code should be S.
+
+62
+00:03:56.990 --> 00:03:59.038
+You correct the code in a copy of the
+file.
+
+63
+00:03:59.450 --> 00:04:01.212
+You write the correction in your log.
+
+64
+00:04:01.390 --> 00:04:02.430
+Then you merge again.
+
+65
+00:04:02.980 --> 00:04:06.960
+Now the South has 7 stations and 1,050
+rentals:
+
+66
+00:04:07.580 --> 00:04:11.290
+25 per thousand residents, the value of
+the last pill.
+
+67
+00:04:11.640 --> 00:04:17.580
+One row of twenty carried 480 of the 2,020
+rentals: almost a quarter.
+
+68
+00:04:19.370 --> 00:04:24.270
+Whatever tool you use, a spreadsheet or
+code, these three checks stay the same:
+
+69
+00:04:24.890 --> 00:04:30.010
+count the matches, count the rows without
+a match, read the codes without a match.
+
+70
+00:04:30.590 --> 00:04:34.070
+Correct a copy of the file, and keep the
+raw file as it is.
+
+71
+00:04:34.540 --> 00:04:36.840
+And write everything down in a merge log:
+
+72
+00:04:37.520 --> 00:04:39.940
+every check and every correction, with its
+reason.
+
+73
+00:04:41.830 --> 00:04:44.570
+What goes in a merge log? Here is ours for
+Almera.
+
+74
+00:04:45.210 --> 00:04:48.190
+The two datasets, with their number of
+rows, and the key.
+
+75
+00:04:48.950 --> 00:04:52.430
+The counts after the merge: 19 matches out
+of 20.
+
+76
+00:04:53.290 --> 00:04:57.550
+And what did not match: Rail Station, with
+the code S O.
+
+77
+00:04:57.900 --> 00:04:59.840
+Then every correction, with its reason.
+
+78
+00:05:00.280 --> 00:05:04.480
+And the counts again after the fix: 20 out
+of 20.
+
+79
+00:05:05.020 --> 00:05:08.450
+This list is ours: adapt it to your own
+datasets.

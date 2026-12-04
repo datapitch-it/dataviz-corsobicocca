@@ -1,0 +1,298 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.660
+The course materials open this topic with
+a line by Robert Bringhurst:
+
+2
+00:00:09.440 --> 00:00:14.860
+typography is the art of endowing human
+language with a durable visual form.
+
+3
+00:00:15.660 --> 00:00:19.180
+In other words, it gives words a visible
+form that lasts.
+
+4
+00:00:20.090 --> 00:00:23.210
+In a chart, text and typography matter:
+
+5
+00:00:23.790 --> 00:00:29.110
+words provide context and explanation, and
+help tell the story behind the data.
+
+6
+00:00:29.740 --> 00:00:34.440
+And the typeface you choose can change the
+tone and the perception of the
+
+7
+00:00:34.440 --> 00:00:38.900
+information: different typefaces evoke
+different emotions and associations.
+
+8
+00:00:41.100 --> 00:00:43.320
+Good typography improves two things.
+
+9
+00:00:44.200 --> 00:00:48.220
+Legibility is how easily you can tell one
+character from another:
+
+10
+00:00:48.800 --> 00:00:51.320
+the clarity of each character in a
+typeface.
+
+11
+00:00:51.970 --> 00:00:56.530
+Readability is how easily a body of text
+can be read and understood.
+
+12
+00:00:57.350 --> 00:01:02.050
+It also depends on sentence structure, on
+paragraphs, and on how complex the
+
+13
+00:01:02.050 --> 00:01:05.770
+language is. A designer looks for a
+balance between the two.
+
+14
+00:01:06.810 --> 00:01:10.090
+In a chart, legibility is particularly
+important:
+
+15
+00:01:10.930 --> 00:01:14.190
+choose a font that stays legible even at a
+small size.
+
+16
+00:01:16.080 --> 00:01:19.680
+For data visualisation, the course
+materials point to clarity.
+
+17
+00:01:20.520 --> 00:01:25.080
+That usually means a sans-serif typeface,
+in a regular weight rather than bold,
+
+18
+00:01:25.680 --> 00:01:29.060
+neither too narrow nor too wide, and big
+enough to read.
+
+19
+00:01:29.690 --> 00:01:34.530
+Sans-serif type looks cleaner, and is
+often easier to read than serif type,
+
+20
+00:01:34.710 --> 00:01:40.650
+particularly with numbers. Here is the
+same line in a serif typeface, regular and
+
+21
+00:01:40.650 --> 00:01:41.490
+bold.
+
+22
+00:01:41.490 --> 00:01:47.390
+Serif typefaces, such as Times New Roman,
+Georgia, or the one on this screen, create
+
+23
+00:01:47.390 --> 00:01:50.970
+a reading flow, so they suit long texts
+like novels.
+
+24
+00:01:51.770 --> 00:01:54.390
+In charts they are rare, and mostly used
+for headlines.
+
+25
+00:01:55.310 --> 00:02:01.150
+Other kinds, such as slab serifs, script,
+handwritten and monospace fonts, are
+
+26
+00:02:01.150 --> 00:02:03.290
+rarely used in data visualisation.
+
+27
+00:02:04.890 --> 00:02:06.850
+Most typefaces come in several weights:
+
+28
+00:02:07.410 --> 00:02:11.370
+thin, light, regular, medium, bold and
+black.
+
+29
+00:02:12.430 --> 00:02:15.630
+Bold text feels more self-confident, and
+it grabs attention.
+
+30
+00:02:16.360 --> 00:02:22.340
+For longer text, such as descriptions,
+notes and annotations, a regular or medium
+
+31
+00:02:22.340 --> 00:02:24.480
+weight is often the easiest to read.
+
+32
+00:02:25.360 --> 00:02:29.120
+Use bold only for titles, or for a few
+words you want to stress.
+
+33
+00:02:29.810 --> 00:02:33.790
+Earlier in this module, size made the
+headline stand out.
+
+34
+00:02:34.510 --> 00:02:39.410
+Look at weight now: the headline is bold,
+and the sentence under it is not.
+
+35
+00:02:40.150 --> 00:02:42.850
+Size and weight together tell you what to
+read first.
+
+36
+00:02:43.610 --> 00:02:45.570
+The course materials sum it up:
+
+37
+00:02:46.190 --> 00:02:51.990
+use sizes, weights and capital letters wisely, to
+create contrast that follows the
+
+38
+00:02:51.990 --> 00:02:53.230
+hierarchy of the page.
+
+39
+00:02:55.190 --> 00:03:01.130
+Icons are old: easy-to-remember pictograms
+have been used since Neolithic times,
+
+40
+00:03:01.630 --> 00:03:06.950
+thousands of years ago, to show information too
+complex to explain in a small space.
+
+41
+00:03:07.620 --> 00:03:10.100
+But in a chart, think about icons with
+caution.
+
+42
+00:03:11.140 --> 00:03:16.180
+If you can make something clear in a small
+space without an icon, do not use one.
+
+43
+00:03:16.740 --> 00:03:20.720
+If you use icons, stick to one simple
+meaning for each symbol.
+
+44
+00:03:21.480 --> 00:03:25.380
+On this screen, the check mark means do,
+and the cross means avoid.
+
+45
+00:03:26.030 --> 00:03:30.230
+And for quantities, do not use the area or
+the height of an icon.
+
+46
+00:03:30.850 --> 00:03:34.730
+Give each icon one unit: one unit, one
+icon.
+
+47
+00:03:36.620 --> 00:03:39.800
+Here is our own example, with two invented
+values:
+
+48
+00:03:40.500 --> 00:03:43.860
+B is twice A. The icon of A is one unit.
+
+49
+00:03:44.480 --> 00:03:49.580
+Now draw the icon of B twice as tall and
+twice as wide, to keep its shape.
+
+50
+00:03:49.580 --> 00:03:53.940
+It covers four times the area of A, not
+twice.
+
+51
+00:03:54.940 --> 00:04:00.340
+So if the height of an icon shows the value, and
+the icon keeps its shape, its area
+
+52
+00:04:00.340 --> 00:04:02.380
+grows faster than the value:
+
+53
+00:04:03.040 --> 00:04:04.900
+here, four times, not twice.
+
+54
+00:04:06.120 --> 00:04:08.440
+Instead, give each icon one unit:
+
+55
+00:04:08.960 --> 00:04:12.320
+A gets one icon, and B gets two icons of
+the same size.
+
+56
+00:04:12.940 --> 00:04:16.620
+Now the number of icons is the value: one,
+and two.
+
+57
+00:04:18.360 --> 00:04:24.560
+To sum up: for most charts, a sans-serif
+typeface, in a regular weight, big enough
+
+58
+00:04:24.560 --> 00:04:28.660
+to read. Bold only for titles and a few
+key words.
+
+59
+00:04:29.010 --> 00:04:34.330
+Use icons with caution: one simple meaning
+for each symbol, and one unit for each
+
+60
+00:04:34.330 --> 00:04:35.210
+icon.
+
+61
+00:04:35.210 --> 00:04:40.610
+Our advice: before you share a chart, look
+at it at the size your readers will see.
+
+62
+00:04:41.350 --> 00:04:44.090
+Is every word legible, and does every icon
+help?

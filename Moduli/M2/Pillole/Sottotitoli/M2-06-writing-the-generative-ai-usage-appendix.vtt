@@ -1,0 +1,319 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.200
+Every project work has a Generative AI
+Usage appendix.
+
+2
+00:00:08.920 --> 00:00:12.280
+It is mandatory even if you used no
+generative AI:
+
+3
+00:00:12.920 --> 00:00:15.000
+in that case, you state this explicitly.
+
+4
+00:00:16.160 --> 00:00:19.460
+It is short: about one page, with up to
+about eight rows.
+
+5
+00:00:20.150 --> 00:00:24.050
+And it must be complete: you declare every
+use.
+
+6
+00:00:24.890 --> 00:00:29.710
+If AI was used and not declared, and this
+is detected, the project is failed.
+
+7
+00:00:31.660 --> 00:00:36.820
+In last year's project works, almost all
+the declarations on the use of AI were one
+
+8
+00:00:36.820 --> 00:00:40.880
+generic line. Here is an invented one, in
+the same style:
+
+9
+00:00:41.660 --> 00:00:43.520
+AI was used to help with the analysis.
+
+10
+00:00:44.400 --> 00:00:48.180
+A line like this has no date, no prompt
+and no verification.
+
+11
+00:00:49.120 --> 00:00:50.834
+It does not say what you really did.
+
+12
+00:00:51.270 --> 00:00:53.510
+The course rules ask for something
+different:
+
+13
+00:00:54.450 --> 00:00:59.970
+one row for each AI interaction that had
+consequences on your work, covering every
+
+14
+00:00:59.970 --> 00:01:01.610
+phase in which you used AI.
+
+15
+00:01:02.230 --> 00:01:06.770
+Each row says what you asked, how you
+checked the answer, and what you decided.
+
+16
+00:01:08.770 --> 00:01:12.270
+Each row has five parts. First, the phase
+and the date.
+
+17
+00:01:12.810 --> 00:01:17.730
+Second, the tool, the model, with its
+version if you know it, and the purpose.
+
+18
+00:01:18.510 --> 00:01:20.272
+Third, the prompt and the iterations.
+
+19
+00:01:20.950 --> 00:01:23.930
+Fourth, the verification, the outcome and
+the reason.
+
+20
+00:01:24.570 --> 00:01:26.189
+The outcome is one of three words:
+
+21
+00:01:26.710 --> 00:01:28.930
+accepted, modified or rejected.
+
+22
+00:01:29.710 --> 00:01:32.790
+For a Restricted use, you reflect on it in
+the appendix:
+
+23
+00:01:33.390 --> 00:01:36.750
+the reason also says why you chose to use
+AI for that task.
+
+24
+00:01:37.580 --> 00:01:39.740
+Fifth, a link to the full conversation.
+
+25
+00:01:40.540 --> 00:01:45.340
+Keep the complete conversations accessible
+from your repository, as links or
+
+26
+00:01:45.340 --> 00:01:46.340
+exports.
+
+27
+00:01:47.800 --> 00:01:51.060
+Here is a model row, for the example of
+the previous pill:
+
+28
+00:01:51.480 --> 00:01:56.900
+the bike trips of Almera. Everything in it
+is invented, also the names of the tool
+
+29
+00:01:56.900 --> 00:02:00.860
+and of the model. The phase is Analyze,
+with the date.
+
+30
+00:02:01.500 --> 00:02:03.860
+Then the tool, its model, and the purpose:
+
+31
+00:02:04.320 --> 00:02:07.900
+to find, in your table, the district with
+the largest share of trips.
+
+32
+00:02:08.680 --> 00:02:11.900
+Then the prompt, written as you wrote it,
+and the iterations:
+
+33
+00:02:12.880 --> 00:02:16.140
+here, one prompt. With the prompt, you
+gave the tool your table.
+
+34
+00:02:18.080 --> 00:02:19.556
+Now the fourth part of the row.
+
+35
+00:02:20.320 --> 00:02:26.100
+First, the verification: you recomputed 40
+percent, not 45, and you could not
+
+36
+00:02:26.100 --> 00:02:27.740
+confirm the source or the cause.
+
+37
+00:02:28.430 --> 00:02:30.010
+Then the outcome and the reason.
+
+38
+00:02:31.030 --> 00:02:36.190
+The outcome is modified: the district,
+South, is right, but the number is wrong.
+
+39
+00:02:36.890 --> 00:02:40.840
+So you keep the district, and you write
+the number that you recomputed.
+
+40
+00:02:41.190 --> 00:02:44.010
+This row records two Restricted uses:
+
+41
+00:02:44.790 --> 00:02:49.990
+you gave your table to an external AI service, and
+you used a number computed by AI.
+
+42
+00:02:50.670 --> 00:02:54.530
+So the reason also says why you chose to
+use AI for that task:
+
+43
+00:02:55.310 --> 00:02:58.230
+here, a first answer to check against your
+own calculation.
+
+44
+00:02:59.100 --> 00:03:01.460
+Last, the link to the full conversation.
+
+45
+00:03:02.500 --> 00:03:05.660
+Here it is an export: a file saved in your
+repository.
+
+46
+00:03:06.640 --> 00:03:09.069
+The other way is a link to the
+conversation itself.
+
+47
+00:03:10.950 --> 00:03:13.610
+A second invented row, in the Visualize
+phase.
+
+48
+00:03:14.350 --> 00:03:18.170
+The purpose is the code of a bar chart of
+the trips by district.
+
+49
+00:03:18.920 --> 00:03:22.660
+The prompt gives the AI tool only the
+names of the columns, not the data.
+
+50
+00:03:23.200 --> 00:03:24.295
+It took two iterations.
+
+51
+00:03:24.990 --> 00:03:31.130
+The verification: you compared the four
+bars with your table, 120, 70, 160 and 50.
+
+52
+00:03:31.930 --> 00:03:35.290
+The outcome is accepted, because the chart
+shows the same values.
+
+53
+00:03:35.920 --> 00:03:40.520
+And again the link. Two rows, two phases,
+two different outcomes.
+
+54
+00:03:42.450 --> 00:03:45.750
+Before you hand in, compare the appendix
+with what you really did.
+
+55
+00:03:46.430 --> 00:03:51.130
+Is there a row for every phase in which
+you used AI, for each interaction that had
+
+56
+00:03:51.130 --> 00:03:52.430
+consequences on your work?
+
+57
+00:03:53.020 --> 00:03:58.000
+Does every row link to its conversation,
+and does the link open from your
+
+58
+00:03:58.000 --> 00:04:00.410
+repository? Is the outcome the real one:
+
+59
+00:04:00.790 --> 00:04:04.070
+accepted, modified or rejected, with the
+reason?
+
+60
+00:04:04.680 --> 00:04:09.660
+And can you explain it? The course rules
+say that you must be able to explain every
+
+61
+00:04:09.660 --> 00:04:13.480
+part of your project work, and to discuss
+your AI interactions.
+
+62
+00:04:15.500 --> 00:04:16.976
+A practical suggestion of ours:
+
+63
+00:04:17.700 --> 00:04:21.820
+write each row on the day of the interaction,
+while the prompt and the link are in
+
+64
+00:04:21.820 --> 00:04:25.820
+front of you. To sum up. No AI used: say
+so explicitly.
+
+65
+00:04:26.780 --> 00:04:32.720
+AI used: one row for each interaction that
+had consequences on your work, with its
+
+66
+00:04:32.720 --> 00:04:34.200
+verification and its link.
+
+67
+00:04:34.750 --> 00:04:37.730
+In the next pill you start Exercise 1:
+
+68
+00:04:37.730 --> 00:04:39.230
+your own Learning Agreement.

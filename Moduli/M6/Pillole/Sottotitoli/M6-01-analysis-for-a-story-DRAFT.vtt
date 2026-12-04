@@ -1,0 +1,165 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.860
+You have a cleaned dataset, with all the
+variables you need to answer your research
+
+2
+00:00:09.860 --> 00:00:14.580
+question. In the course materials, this is
+when you are ready to start finding
+
+3
+00:00:14.580 --> 00:00:17.270
+insights for your data visualisation.
+
+4
+00:00:17.620 --> 00:00:23.100
+This process of interrogating your data
+belongs to data analysis and statistics.
+
+5
+00:00:24.020 --> 00:00:29.200
+How complex it gets depends on your question,
+on your starting data and on your
+
+6
+00:00:29.200 --> 00:00:30.200
+skills.
+
+7
+00:00:31.440 --> 00:00:32.860
+This module is for beginners.
+
+8
+00:00:33.500 --> 00:00:38.690
+It gives you basic knowledge of useful
+techniques to find stories in a dataset.
+
+9
+00:00:39.040 --> 00:00:43.120
+The course materials say that many successful data
+stories were discovered thanks to
+
+10
+00:00:43.120 --> 00:00:46.720
+basic high-school math and simple
+statistical concepts.
+
+11
+00:00:48.860 --> 00:00:52.120
+In the course materials, the most
+important thing before you start your data
+
+12
+00:00:52.120 --> 00:00:56.140
+analysis is not technical or mathematical
+knowledge.
+
+13
+00:00:56.560 --> 00:00:59.020
+It is an ability, in three parts.
+
+14
+00:00:59.900 --> 00:01:02.840
+First, define clearly what you need to
+look for.
+
+15
+00:01:03.400 --> 00:01:07.520
+Second, limit the scope of your analysis
+specifically to your goals.
+
+16
+00:01:08.260 --> 00:01:13.600
+Third, design a strategy, and follow a
+hunch, an intuition, that could lead to
+
+17
+00:01:13.600 --> 00:01:14.600
+interesting findings.
+
+18
+00:01:16.420 --> 00:01:20.040
+Here is an invented dataset that this
+module will use again:
+
+19
+00:01:20.360 --> 00:01:23.900
+the twenty bike-sharing stations of a town
+called Almera.
+
+20
+00:01:24.250 --> 00:01:29.830
+Each row is a station. The columns are its
+district, its number of docks, the places
+
+21
+00:01:29.830 --> 00:01:33.390
+where a bike is parked, and the rentals in
+one week.
+
+22
+00:01:35.240 --> 00:01:38.280
+An example of ours. You could start with a
+vague goal:
+
+23
+00:01:38.280 --> 00:01:40.760
+find something interesting about bike
+sharing.
+
+24
+00:01:41.720 --> 00:01:45.160
+It names no variable, no group and no
+limit.
+
+25
+00:01:45.810 --> 00:01:47.620
+Or you could define what you look for:
+
+26
+00:01:48.210 --> 00:01:50.496
+which district has the most rentals per
+station?
+
+27
+00:01:51.290 --> 00:01:53.004
+Now you know which columns you need:
+
+28
+00:01:53.210 --> 00:01:54.250
+district and rentals.
+
+29
+00:01:55.310 --> 00:01:58.910
+And the scope is limited: twenty stations,
+one week.
+
+30
+00:01:59.850 --> 00:02:02.790
+Write the question first: it tells you
+what to leave out.
+
+31
+00:02:04.600 --> 00:02:06.380
+The course materials put it this way:
+
+32
+00:02:06.840 --> 00:02:11.640
+when your goal is to communicate a story,
+the idea usually matters more than the
+
+33
+00:02:11.640 --> 00:02:13.880
+complexity of the statistics behind it.
+
+34
+00:02:14.540 --> 00:02:18.380
+The next pills give you basic techniques,
+with examples of data stories.
+
+35
+00:02:19.040 --> 00:02:20.762
+The first one is about distributions.

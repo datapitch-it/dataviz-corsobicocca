@@ -1,0 +1,311 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.340
+In the course materials, a data visualisation
+should portray data with high
+
+2
+00:00:09.340 --> 00:00:13.200
+fidelity, an idea credited to Edward
+Tufte:
+
+3
+00:00:13.200 --> 00:00:16.700
+the drawing should be consistent with the
+numbers it stands for.
+
+4
+00:00:17.230 --> 00:00:23.050
+For example, in a bar chart, the bar for a
+value of two should be half the length of
+
+5
+00:00:23.050 --> 00:00:24.660
+the bar for a value of four.
+
+6
+00:00:25.010 --> 00:00:30.130
+Sometimes charts do not follow this principle
+and, on purpose or not, they mislead
+
+7
+00:00:30.130 --> 00:00:33.090
+the audience. This pill is about axes:
+
+8
+00:00:34.030 --> 00:00:38.190
+truncated axes, irregular ticks, and two
+more traps.
+
+9
+00:00:40.250 --> 00:00:42.930
+Here is an example of ours, with invented
+data:
+
+10
+00:00:43.590 --> 00:00:49.550
+the share of households with fast internet
+in two imaginary towns, Northvale and
+
+11
+00:00:49.550 --> 00:00:54.740
+Southmere. Southmere's bar looks more than
+twice as tall as Northvale's.
+
+12
+00:00:54.740 --> 00:00:59.440
+But look at the y-axis: it starts at 80,
+not at zero.
+
+13
+00:00:59.790 --> 00:01:03.030
+The values are 82 and 85 percent.
+
+14
+00:01:03.030 --> 00:01:06.470
+On this axis the bars show only what is
+above 80:
+
+15
+00:01:06.470 --> 00:01:12.130
+2 points against 5, so one bar is two and
+a half times the other.
+
+16
+00:01:12.730 --> 00:01:16.010
+Now the same bars with the y-axis starting
+at zero.
+
+17
+00:01:16.810 --> 00:01:21.810
+The difference is three points out of more
+than 80, and the bars look almost the
+
+18
+00:01:21.810 --> 00:01:22.810
+same.
+
+19
+00:01:23.810 --> 00:01:25.750
+The rule in the course materials:
+
+20
+00:01:26.450 --> 00:01:31.670
+bar charts should have their y-axis starting at
+zero, because our vision is very
+
+21
+00:01:31.670 --> 00:01:33.410
+sensitive to the area of bars.
+
+22
+00:01:34.150 --> 00:01:39.370
+You saw it in our example: with the axis starting
+at 80, each bar lost almost all of
+
+23
+00:01:39.370 --> 00:01:42.470
+its length. For line charts the issue is
+debatable:
+
+24
+00:01:43.110 --> 00:01:47.130
+a truncated y-axis is generally acceptable,
+depending on the circumstances.
+
+25
+00:01:48.210 --> 00:01:52.350
+The rule always holds when the reader
+compares lengths or heights.
+
+26
+00:01:53.040 --> 00:01:58.920
+And if a detail is not visible on the full
+axis, keep the full-axis chart and put a
+
+27
+00:01:58.920 --> 00:02:03.540
+zoomed-in chart next to it. Later in this
+module, you will see when the rule can be
+
+28
+00:02:03.540 --> 00:02:04.540
+broken.
+
+29
+00:02:05.670 --> 00:02:11.590
+Now the ticks. In the course materials, the same
+space on an axis should correspond
+
+30
+00:02:11.590 --> 00:02:13.770
+to the same interval in the values.
+
+31
+00:02:14.770 --> 00:02:18.670
+Here, an imaginary sports club counts its
+members in seven different years.
+
+32
+00:02:19.370 --> 00:02:25.050
+On this x-axis the seven years sit at the
+same distance from each other, but the
+
+33
+00:02:25.050 --> 00:02:26.750
+time between them is not the same:
+
+34
+00:02:26.750 --> 00:02:33.230
+ten years between 2005 and 2015, then six,
+then one year at a time.
+
+35
+00:02:33.780 --> 00:02:36.380
+So the line looks like steady growth:
+
+36
+00:02:37.000 --> 00:02:38.920
+100 more members at every step.
+
+37
+00:02:39.470 --> 00:02:41.610
+Now each year in its true place.
+
+38
+00:02:42.230 --> 00:02:47.230
+Growth was slow for ten years, then 100
+members a year from 2021.
+
+39
+00:02:48.370 --> 00:02:50.830
+The even spacing hid the change.
+
+40
+00:02:52.800 --> 00:02:55.300
+The course materials show two real cases.
+
+41
+00:02:55.880 --> 00:03:01.500
+In a chart of Covid cases in the U.S., the
+days on the x-axis are not evenly apart,
+
+42
+00:03:02.120 --> 00:03:04.640
+and neither are the values on the y-axis.
+
+43
+00:03:04.990 --> 00:03:07.323
+The result, in the words of the course
+materials:
+
+44
+00:03:07.490 --> 00:03:09.790
+the chart reduces the slope of the trend.
+
+45
+00:03:10.440 --> 00:03:15.540
+The second is a chart by Carl Bergstrom
+and Jevin West on income growth by group.
+
+46
+00:03:16.320 --> 00:03:24.520
+Its x-axis goes from 10 to 90 in steps of
+ten, then 99, 99.9, 99.99.
+
+47
+00:03:24.870 --> 00:03:31.710
+Our reading: the step from 90 to 99 covers
+nine percent of adults; the step from
+
+48
+00:03:31.710 --> 00:03:37.590
+99.9 to 99.99 covers less than a tenth of
+one percent.
+
+49
+00:03:37.590 --> 00:03:40.130
+On the axis, they get the same space.
+
+50
+00:03:42.130 --> 00:03:48.170
+Two more traps. In the course materials, a
+chart of gun deaths in Florida may
+
+51
+00:03:48.170 --> 00:03:51.210
+suggest that the rate dropped after a new
+law was passed.
+
+52
+00:03:51.810 --> 00:03:54.190
+But its y-axis is upside down.
+
+53
+00:03:54.670 --> 00:03:58.590
+The second trap is a secondary y-axis:
+
+54
+00:03:58.590 --> 00:04:01.850
+two time series in different units on one
+chart.
+
+55
+00:04:02.990 --> 00:04:05.530
+Such axes almost never start at zero.
+
+56
+00:04:06.160 --> 00:04:08.680
+Often the author wants to show a
+correlation.
+
+57
+00:04:09.680 --> 00:04:14.760
+Spurious correlations, a website and book
+by Tyler Vigen, shows correlations between
+
+58
+00:04:14.760 --> 00:04:17.740
+many completely unrelated time series.
+
+59
+00:04:18.480 --> 00:04:24.600
+The way out is simple: keep the y-axis the
+right way up, and make two separate
+
+60
+00:04:24.600 --> 00:04:27.720
+charts, side by side or one on top of the
+other.
+
+61
+00:04:29.500 --> 00:04:34.060
+To sum up, here are four checks of ours,
+built on the rules you have just seen.
+
+62
+00:04:35.120 --> 00:04:40.180
+First, bars start at zero, or a zoomed-in
+chart sits next to the full one.
+
+63
+00:04:40.670 --> 00:04:46.150
+Second, the ticks are even: the same space
+on the axis means the same interval in
+
+64
+00:04:46.150 --> 00:04:47.770
+the values, also for dates.
+
+65
+00:04:48.440 --> 00:04:51.860
+Third, the y-axis is the right way up.
+
+66
+00:04:52.960 --> 00:04:54.860
+Fourth, one y-axis per chart:
+
+67
+00:04:55.620 --> 00:04:57.560
+if you have two units, make two charts.

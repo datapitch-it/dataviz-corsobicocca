@@ -1,0 +1,393 @@
+WEBVTT
+
+1
+00:00:04.587 --> 00:00:05.437
+Hello and welcome.
+
+2
+00:00:05.747 --> 00:00:08.137
+I'm Andrea Nelson Mauro, and
+I teach Data Visualization.
+
+3
+00:00:08.187 --> 00:00:11.877
+My background is in data
+journalism and data visualization.
+
+4
+00:00:12.607 --> 00:00:16.177
+I teach this course to help you
+think about data visualization,
+
+5
+00:00:16.227 --> 00:00:19.777
+and to experiment with it,
+as a tool for two things.
+
+6
+00:00:20.207 --> 00:00:22.297
+The first is to understand data.
+
+7
+00:00:22.447 --> 00:00:24.717
+A chart lets you see things in your data
+
+8
+00:00:24.767 --> 00:00:27.457
+that would otherwise
+stay hidden in a table.
+
+9
+00:00:27.927 --> 00:00:31.197
+The second is to communicate
+data to other people.
+
+10
+00:00:31.367 --> 00:00:35.497
+Our brain reads a visual message much
+faster than a text that we read,
+
+11
+00:00:35.547 --> 00:00:38.697
+or that we listen to, for
+example in a podcast.
+
+12
+00:00:39.607 --> 00:00:43.657
+This video is the manifesto of
+the course: a few ideas on why
+
+13
+00:00:43.707 --> 00:00:48.657
+data visualization matters right
+now, and on what I ask of you.
+
+14
+00:00:49.667 --> 00:00:51.267
+Let's go through them.
+
+15
+00:00:51.893 --> 00:00:56.803
+Today, artificial intelligence has put
+data visualization within reach of anyone.
+
+16
+00:00:57.593 --> 00:01:01.630
+Making a chart inside an AI
+chatbot, such as Claude,
+
+17
+00:01:01.747 --> 00:01:05.363
+ChatGPT, Gemini or Mistral,
+has become very easy.
+
+18
+00:01:05.893 --> 00:01:07.963
+In my view, this is a
+huge challenge for many
+
+19
+00:01:08.013 --> 00:01:10.543
+companies that sell data
+visualization tools.
+
+20
+00:01:11.513 --> 00:01:15.323
+Tools such as Power BI, Tableau
+Public or Datawrapper may struggle
+
+21
+00:01:15.373 --> 00:01:20.463
+to survive, and so may the jobs
+of the people who work for them.
+
+22
+00:01:20.793 --> 00:01:25.303
+For a long time, we did everything
+in the cloud: our files,
+
+23
+00:01:25.393 --> 00:01:29.083
+our presentations, our documents
+on SharePoint or Google Drive.
+
+24
+00:01:29.833 --> 00:01:34.483
+Now AI lets us build a
+lot on our own computer,
+
+25
+00:01:34.533 --> 00:01:38.393
+with tools such as Claude
+Code or OpenAI Codex.
+
+26
+00:01:38.793 --> 00:01:43.603
+So why pay for a licence of a tool
+such as Power BI, when you can build
+
+27
+00:01:43.653 --> 00:01:49.267
+your own tool with vibe coding, or
+a dashboard made for each project?
+
+28
+00:01:49.487 --> 00:01:51.577
+The second change is about data.
+
+29
+00:01:52.047 --> 00:01:55.417
+With AI, you can skip many
+of the difficult steps
+
+30
+00:01:55.467 --> 00:01:57.777
+that used to stand
+between you and the data.
+
+31
+00:01:58.227 --> 00:02:00.667
+You no longer need to write a scraper,
+
+32
+00:02:00.807 --> 00:02:07.617
+a parser or a SPARQL query
+yourself: AI can do it for you.
+
+33
+00:02:07.847 --> 00:02:10.337
+AI answers, and it solves the problem.
+
+34
+00:02:10.867 --> 00:02:12.817
+But what did you understand?
+
+35
+00:02:14.147 --> 00:02:18.117
+If you know the subject, and
+you understand what AI did,
+
+36
+00:02:18.287 --> 00:02:21.077
+you can direct the work very well.
+
+37
+00:02:21.387 --> 00:02:27.337
+If you do not know the subject, you will
+not even understand what AI produced.
+
+38
+00:02:28.007 --> 00:02:31.977
+This is a very high risk when you
+have to make decisions at work,
+
+39
+00:02:32.027 --> 00:02:35.297
+and it is also a sign of
+poor professionalism.
+
+40
+00:02:36.727 --> 00:02:38.687
+This is why, at the end of the course,
+
+41
+00:02:38.737 --> 00:02:42.037
+you will also show that
+you used AI consciously.
+
+42
+00:02:42.500 --> 00:02:48.350
+Easier access to data means that open data
+are central again, maybe more than ever.
+
+43
+00:02:48.920 --> 00:02:52.470
+Many more people can use
+them, and much more easily.
+
+44
+00:02:53.020 --> 00:02:57.370
+One part of the Find
+module is about open data.
+
+45
+00:02:57.880 --> 00:03:03.630
+In this course you will find exercises,
+and I strongly encourage you to do them.
+
+46
+00:03:03.780 --> 00:03:08.570
+In some of them you use tools
+that reach open data quickly,
+
+47
+00:03:08.920 --> 00:03:12.210
+such as opensdmx and ckan-mcp-server.
+
+48
+00:03:12.900 --> 00:03:15.930
+With these tools you can go
+beyond a single dataset,
+
+49
+00:03:15.980 --> 00:03:21.030
+and cross two, three, four or
+even five datasets, much faster.
+
+50
+00:03:21.253 --> 00:03:24.983
+Still, the main subject of the
+course is data visualization:
+
+51
+00:03:25.473 --> 00:03:33.503
+your ability to use it well to analyse
+data, and to communicate them effectively.
+
+52
+00:03:34.153 --> 00:03:37.403
+Some of you come from Data
+Science, some from Communication:
+
+53
+00:03:38.053 --> 00:03:42.343
+use this course to fill the
+gaps that you know you have,
+
+54
+00:03:42.393 --> 00:03:46.783
+the technical side or the
+narrative side, storytelling.
+
+55
+00:03:47.413 --> 00:03:49.803
+You need both in your work.
+
+56
+00:03:50.353 --> 00:03:53.853
+Communicating well
+matters even more today.
+
+57
+00:03:54.093 --> 00:03:58.463
+It is by communicating well with AI
+that we get it to do what we want.
+
+58
+00:03:58.513 --> 00:04:04.103
+And it is by communicating well at
+work that our skills can be seen.
+
+59
+00:04:04.410 --> 00:04:06.677
+The course has content in several formats:
+
+60
+00:04:07.447 --> 00:04:10.677
+videos, slides, deep-dive
+pages and exercises.
+
+61
+00:04:11.087 --> 00:04:13.357
+If you have a suggestion, we can evaluate
+
+62
+00:04:13.467 --> 00:04:16.857
+adding more formats,
+for example a podcast.
+
+63
+00:04:18.007 --> 00:04:20.597
+One format does not replace another.
+
+64
+00:04:20.880 --> 00:04:24.317
+A module video often lasts
+about thirty minutes,
+
+65
+00:04:24.367 --> 00:04:28.097
+but watching it does not mean
+that you can skip the slides.
+
+66
+00:04:28.747 --> 00:04:35.517
+The slides have explanations that
+the videos do not have: for example,
+
+67
+00:04:36.267 --> 00:04:40.637
+examples of output that help you
+to understand how to make yours.
+
+68
+00:04:41.222 --> 00:04:44.203
+The starting point is
+to start from the end.
+
+69
+00:04:44.253 --> 00:04:48.543
+Look at what students did last
+year: this way you understand
+
+70
+00:04:48.593 --> 00:04:52.703
+exactly what you have to produce,
+and how to pass the exam.
+
+71
+00:04:53.313 --> 00:04:57.500
+Module 1 shows you some
+of their project works.
+
+72
+00:04:57.793 --> 00:05:00.323
+Finally, all the contents
+of this course are made
+
+73
+00:05:00.373 --> 00:05:02.303
+with the support of
+artificial intelligence.
+
+74
+00:05:02.693 --> 00:05:05.163
+Despite several rounds of checks,
+
+75
+00:05:05.213 --> 00:05:10.303
+by people and by AI agents,
+they may contain errors.
+
+76
+00:05:10.833 --> 00:05:15.303
+As in the Data Management course, if
+you find an error and report it by
+
+77
+00:05:15.353 --> 00:05:22.523
+email to andrea.mauro@unimib.it, you
+can earn a bonus on your final grade.
+
+78
+00:05:22.893 --> 00:05:28.633
+Report it precisely: where the
+error is, what is wrong, and why.
+
+79
+00:05:28.853 --> 00:05:30.643
+That's all from me now.
+
+80
+00:05:30.773 --> 00:05:33.963
+The next videos of this module explain how
+
+81
+00:05:34.013 --> 00:05:37.923
+the course works, the
+exam, and how to study.
+
+82
+00:05:38.533 --> 00:05:41.703
+I hope you will enjoy the
+course, and good work.

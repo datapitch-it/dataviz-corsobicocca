@@ -1,0 +1,221 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:06.440
+Your data are rarely perfect.
+
+2
+00:00:07.280 --> 00:00:10.220
+Your analysis may give estimates with
+margins of error.
+
+3
+00:00:11.060 --> 00:00:15.100
+As you saw in Module 5, a dataset often
+has missing values.
+
+4
+00:00:16.140 --> 00:00:18.620
+And predictions may differ under several
+scenarios.
+
+5
+00:00:19.670 --> 00:00:23.630
+In the course materials, when you plot the
+data you can give a voice to these
+
+6
+00:00:23.630 --> 00:00:29.590
+nuances. You are not dealing with some absolute
+truth, but with measurements of the
+
+7
+00:00:29.590 --> 00:00:32.070
+world that come with a certain level of
+blur.
+
+8
+00:00:32.700 --> 00:00:37.460
+Showing that blur is a way to be honest
+and transparent about your work.
+
+9
+00:00:38.440 --> 00:00:40.700
+How you do it depends on your data.
+
+10
+00:00:41.560 --> 00:00:43.608
+Here are three strategies, for
+inspiration.
+
+11
+00:00:46.050 --> 00:00:49.410
+A chart by Bloomberg in the course
+materials uses a band:
+
+12
+00:00:49.910 --> 00:00:53.870
+where temperatures fall in 95 percent of
+climate simulations.
+
+13
+00:00:54.950 --> 00:00:57.110
+In our reading, it shows inaccuracy.
+
+14
+00:00:57.950 --> 00:00:59.990
+Let's try a band with invented data.
+
+15
+00:01:01.080 --> 00:01:04.860
+A yearly survey estimates the share of
+residents who cycle to work:
+
+16
+00:01:04.860 --> 00:01:10.540
+from 10 percent in 2019 to 17 in 2025.
+
+17
+00:01:11.650 --> 00:01:13.870
+Each estimate has a margin of error.
+
+18
+00:01:14.730 --> 00:01:17.890
+The course materials call it the range of
+likely values:
+
+19
+00:01:18.810 --> 00:01:21.330
+here, two points above and two points
+below.
+
+20
+00:01:21.950 --> 00:01:28.170
+Joined from year to year, the two outer
+lines, Upper and Lower, draw a band.
+
+21
+00:01:28.990 --> 00:01:32.710
+You saw the range of likely values of a
+single estimate in Module 3.
+
+22
+00:01:33.410 --> 00:01:37.350
+Now look at 2022: the estimate drops by
+one point.
+
+23
+00:01:38.170 --> 00:01:44.730
+The range of 2021 goes from 11 to 15, the
+range of 2022 from 10 to 14.
+
+24
+00:01:45.710 --> 00:01:49.370
+The two ranges overlap, so the drop might
+be due to chance.
+
+25
+00:01:50.350 --> 00:01:52.270
+The band lets your reader see it.
+
+26
+00:01:54.070 --> 00:01:59.690
+In a chart by The New York Times in the
+course materials, a blank strip marks a
+
+27
+00:01:59.690 --> 00:02:03.990
+cancelled hockey season. Here is the same
+idea with invented numbers:
+
+28
+00:02:04.710 --> 00:02:10.180
+players from abroad in an imaginary
+football league, from 20 to 32 percent.
+
+29
+00:02:10.530 --> 00:02:14.970
+The line looks complete. But there is no
+point for 2020:
+
+30
+00:02:15.710 --> 00:02:21.030
+that season was cancelled, and the line
+simply jumps from 2019 to 2021.
+
+31
+00:02:21.750 --> 00:02:23.655
+A reader would think the data are there.
+
+32
+00:02:24.330 --> 00:02:26.450
+So break the line, and say why:
+
+33
+00:02:26.930 --> 00:02:31.030
+season cancelled. Now the chart is honest
+about what it does not know.
+
+34
+00:02:32.790 --> 00:02:38.830
+Last, multiple outcomes. In our reading, a
+chart by The Guardian in the course
+
+35
+00:02:38.830 --> 00:02:44.350
+materials fans out many projections of
+global temperature, with their average.
+
+36
+00:02:45.120 --> 00:02:48.600
+Here, with invented data, an imaginary
+town:
+
+37
+00:02:49.240 --> 00:02:56.000
+its population grew from 50 thousand in
+2015 to 58 thousand in 2025.
+
+38
+00:02:56.760 --> 00:03:04.840
+What comes next? Five models give five
+projections to 2035, from 57 thousand to 70
+
+39
+00:03:04.840 --> 00:03:08.900
+thousand. You can add their average, 63
+thousand.
+
+40
+00:03:08.900 --> 00:03:14.440
+But keep the fan: a single line would hide
+how far apart the projections are.
+
+41
+00:03:16.190 --> 00:03:18.590
+Our advice, built on the three examples.
+
+42
+00:03:19.510 --> 00:03:22.630
+With estimates, show the range of likely
+values.
+
+43
+00:03:23.390 --> 00:03:26.390
+With missing data, break the line and say
+why.
+
+44
+00:03:26.970 --> 00:03:30.910
+With several scenarios, show the fan, not
+only the average.
+
+45
+00:03:31.770 --> 00:03:35.130
+And say it in words, too, also in the
+alternative text:
+
+46
+00:03:36.190 --> 00:03:38.630
+tell your audience what your chart does
+not know.

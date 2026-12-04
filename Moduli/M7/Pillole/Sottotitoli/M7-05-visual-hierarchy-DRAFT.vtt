@@ -1,0 +1,250 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.000
+When you arrange the elements of a chart
+on a page, you make important choices:
+
+2
+00:00:09.700 --> 00:00:14.700
+some things go at the top, some are in colour,
+some text is in bold or in a smaller
+
+3
+00:00:14.700 --> 00:00:19.330
+size. The course materials say: never make
+these choices randomly.
+
+4
+00:00:20.230 --> 00:00:25.430
+Their position, order, contrast and size
+should reflect how important each element
+
+5
+00:00:25.430 --> 00:00:26.510
+is for your story.
+
+6
+00:00:27.230 --> 00:00:32.830
+This is visual hierarchy: how you weight
+and organise information, so that readers
+
+7
+00:00:32.830 --> 00:00:37.810
+scan and understand it more quickly, and
+know in what order to read it.
+
+8
+00:00:39.570 --> 00:00:42.332
+The course materials list four ways to
+create a hierarchy:
+
+9
+00:00:43.030 --> 00:00:48.910
+position, size, colour, and layering,
+where elements sit on top of each other.
+
+10
+00:00:49.440 --> 00:00:52.678
+Let's take them one at a time, starting
+with position, the simplest.
+
+11
+00:00:54.460 --> 00:00:58.080
+Position is the simplest and most
+straightforward way to create hierarchy.
+
+12
+00:00:59.020 --> 00:01:03.080
+Elements at the top are looked at before
+elements further down the page.
+
+13
+00:01:03.840 --> 00:01:08.640
+And on the same row, elements on the left
+are looked at before those on the right.
+
+14
+00:01:09.380 --> 00:01:13.860
+So the order is: top left, top right,
+bottom left, bottom right.
+
+15
+00:01:14.410 --> 00:01:17.690
+For languages read from right to left,
+left and right swap:
+
+16
+00:01:18.310 --> 00:01:20.130
+the order starts at the top right.
+
+17
+00:01:21.070 --> 00:01:24.370
+So put the element that matters most where
+your readers start:
+
+18
+00:01:24.950 --> 00:01:26.569
+for most of them, at the top left.
+
+19
+00:01:28.420 --> 00:01:30.500
+Size is another obvious way:
+
+20
+00:01:31.120 --> 00:01:34.882
+bigger things appear more important than
+smaller ones, and draw more attention.
+
+21
+00:01:35.820 --> 00:01:41.600
+On this screen, the largest text is the
+headline, and it is also at the top left:
+
+22
+00:01:42.340 --> 00:01:43.483
+size and position agree.
+
+23
+00:01:43.980 --> 00:01:49.920
+When the size contrast is large enough, size can
+compete with position, or overrule
+
+24
+00:01:49.920 --> 00:01:55.140
+it. A large, striking chart is looked at
+first, even if it is not at the top left.
+
+25
+00:01:57.050 --> 00:01:59.193
+Colour is a powerful way to create
+hierarchy.
+
+26
+00:02:00.250 --> 00:02:02.298
+Here is the rate chart you met in Module
+6:
+
+27
+00:02:02.590 --> 00:02:04.110
+rentals per 1,000 residents.
+
+28
+00:02:05.070 --> 00:02:07.370
+All four bars have the same colour:
+
+29
+00:02:07.370 --> 00:02:09.465
+nothing in the bars tells you where to
+look.
+
+30
+00:02:09.570 --> 00:02:11.670
+A common pattern, in the course materials:
+
+31
+00:02:12.510 --> 00:02:16.950
+a bold colour for what matters most to the
+message, and subdued colours for the
+
+32
+00:02:16.950 --> 00:02:18.570
+rest. Here, the West.
+
+33
+00:02:19.220 --> 00:02:22.660
+Black for the most important text, such as
+the title.
+
+34
+00:02:23.440 --> 00:02:26.780
+And grey for minor marks, and for
+supporting elements:
+
+35
+00:02:27.680 --> 00:02:30.740
+look how quiet the axis numbers and the
+grid lines are here.
+
+36
+00:02:31.300 --> 00:02:33.020
+Layering is at work here too:
+
+37
+00:02:33.500 --> 00:02:37.980
+the bars are drawn on top of the grid
+lines, which disappear behind them.
+
+38
+00:02:39.740 --> 00:02:44.100
+Careful: these are not the layers of depth
+you met earlier in this module.
+
+39
+00:02:45.160 --> 00:02:49.000
+Here, layering means what is drawn on top
+of what.
+
+40
+00:02:49.500 --> 00:02:53.640
+Not every tool lets you control it, but
+some basic rules help.
+
+41
+00:02:54.760 --> 00:02:58.960
+First: text on top of everything, then the
+data marks, then the grid lines.
+
+42
+00:02:59.590 --> 00:03:04.950
+If marks overlap, draw the smaller ones on
+top of the bigger ones, and give covering
+
+43
+00:03:04.950 --> 00:03:09.710
+elements a little transparency, so that
+the ones below do not disappear.
+
+44
+00:03:10.350 --> 00:03:14.090
+Subtle shadows give an impression of
+depth, though charts use them little.
+
+45
+00:03:15.030 --> 00:03:19.590
+Halos keep labels readable on backgrounds
+of varying colour, as on maps.
+
+46
+00:03:21.530 --> 00:03:25.910
+Remember that these choices can depend on
+culture, as with the meaning of colours
+
+47
+00:03:25.910 --> 00:03:28.510
+and the reading direction, and on the
+medium:
+
+48
+00:03:28.870 --> 00:03:32.230
+paper, desktop, mobile, or a big poster.
+
+49
+00:03:32.950 --> 00:03:38.330
+The course materials call visual hierarchies
+probably the most powerful strategy you
+
+50
+00:03:38.330 --> 00:03:41.780
+have to guide your audience through your
+visualisation.
+
+51
+00:03:42.130 --> 00:03:46.650
+Our advice: before you share a chart, ask
+what you look at first.
+
+52
+00:03:47.550 --> 00:03:51.480
+If it is not the key point, change its
+position, size or colour.
