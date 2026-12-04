@@ -1,0 +1,473 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.320
+In this pill, you look at five project works by
+students who took this course in a
+
+2
+00:00:09.320 --> 00:00:10.320
+previous year.
+
+3
+00:00:10.550 --> 00:00:16.010
+For each one, you see what worked, one or
+two things to improve, and one lesson for
+
+4
+00:00:16.010 --> 00:00:17.190
+your own project work.
+
+5
+00:00:17.800 --> 00:00:20.229
+We describe them without the names of the
+students.
+
+6
+00:00:20.740 --> 00:00:23.960
+The full PDFs are in the deep-dive page of
+this module:
+
+7
+00:00:24.700 --> 00:00:27.320
+the page numbers on screen help you find
+each point.
+
+8
+00:00:29.200 --> 00:00:33.640
+Before the examples, four questions to ask
+of each project work.
+
+9
+00:00:34.700 --> 00:00:36.271
+First: is there a clear question?
+
+10
+00:00:37.100 --> 00:00:41.540
+In the course materials, the question
+decides which data and which variables you
+
+11
+00:00:41.540 --> 00:00:46.290
+need. Second: does each source have a
+licence?
+
+12
+00:00:46.290 --> 00:00:50.830
+In the course rules, each source must
+allow reuse, or you need a clear, written
+
+13
+00:00:50.830 --> 00:00:53.782
+permission from its author, which you keep
+in your repository.
+
+14
+00:00:54.750 --> 00:00:56.850
+And you state its licence in your PDF.
+
+15
+00:00:57.750 --> 00:01:00.790
+Third: can someone else check the steps?
+
+16
+00:01:01.650 --> 00:01:06.810
+The rules ask for a repository with your
+raw data, your transformations and your
+
+17
+00:01:06.810 --> 00:01:07.810
+methodology.
+
+18
+00:01:08.590 --> 00:01:14.010
+Fourth: do the charts answer the question,
+and do the words say how far the data can
+
+19
+00:01:14.010 --> 00:01:18.760
+go? These project works followed the rules
+of their year, which were different.
+
+20
+00:01:19.600 --> 00:01:21.648
+We read them with the current course
+rules.
+
+21
+00:01:23.030 --> 00:01:29.050
+Example A looks at crime recorded by the
+police in Los Angeles, from 2020 to 2024.
+
+22
+00:01:30.070 --> 00:01:33.350
+The data come from the city, with a CC0
+licence.
+
+23
+00:01:33.350 --> 00:01:38.430
+The project work states the licence, and
+it also says what the data cannot tell.
+
+24
+00:01:39.500 --> 00:01:43.980
+Its question is not only where crime
+happens, but where it does the most harm.
+
+25
+00:01:44.840 --> 00:01:49.980
+So the student built a score from 1 to 4,
+from the legal severity and the use of
+
+26
+00:01:49.980 --> 00:01:53.570
+weapons. Then each area of the city goes
+on a matrix:
+
+27
+00:01:54.350 --> 00:01:57.470
+how many incidents on one axis, how
+serious on the other.
+
+28
+00:01:58.130 --> 00:02:02.010
+Some areas look safe by count, but sit
+high on harm.
+
+29
+00:02:02.610 --> 00:02:07.770
+One thing to improve: the code is linked,
+but the dashboards behind the maps can be
+
+30
+00:02:07.770 --> 00:02:12.590
+seen only on request. With the current course
+rules, the instructor must be able to
+
+31
+00:02:12.590 --> 00:02:15.530
+check how you built the PDF, from the link
+in it.
+
+32
+00:02:16.050 --> 00:02:20.150
+The lesson of example A: your question can
+change what you measure.
+
+33
+00:02:21.980 --> 00:02:28.120
+Example B asks what share of households in
+Europe have internet access at home, and
+
+34
+00:02:28.120 --> 00:02:29.880
+how this changed over the years.
+
+35
+00:02:30.540 --> 00:02:36.480
+The data are from Eurostat. The project
+work states the licence, CC BY 4.0, and
+
+36
+00:02:36.480 --> 00:02:38.760
+links the legal notice of the European
+Union.
+
+37
+00:02:39.400 --> 00:02:44.020
+Then it reads the metadata. The values
+come from a survey, so they are estimates,
+
+38
+00:02:44.840 --> 00:02:46.620
+and some are flagged as unreliable.
+
+39
+00:02:47.510 --> 00:02:49.930
+In one chart, the average drops in 2004.
+
+40
+00:02:50.910 --> 00:02:55.730
+The student explains why: that year, several
+countries with low values enter the
+
+41
+00:02:55.730 --> 00:02:56.873
+data for the first time.
+
+42
+00:02:57.330 --> 00:03:02.530
+To improve: one sentence, about the curiosity of
+children, has no data behind it.
+
+43
+00:03:03.170 --> 00:03:07.050
+The lesson of example B: read the metadata
+before you read the numbers.
+
+44
+00:03:08.980 --> 00:03:15.460
+Example C follows prison capacity and
+prison population in Europe, from 2014 to
+
+45
+00:03:15.460 --> 00:03:18.000
+2023, with Eurostat data.
+
+46
+00:03:18.970 --> 00:03:21.910
+It starts from one main question and three
+secondary ones.
+
+47
+00:03:22.690 --> 00:03:24.510
+Then it gives one chart to each claim:
+
+48
+00:03:25.290 --> 00:03:29.610
+small line charts, ranked bars, a map of
+four regions, box plots.
+
+49
+00:03:30.290 --> 00:03:34.550
+The licence of the data and the licence of
+the work are stated, the use of ChatGPT
+
+50
+00:03:34.550 --> 00:03:39.310
+is declared, and the code is on GitHub,
+where someone else can check the steps.
+
+51
+00:03:39.990 --> 00:03:43.630
+One thing to watch: each small chart has
+its own scale.
+
+52
+00:03:44.130 --> 00:03:53.710
+Malta goes from about 620 to 950 places,
+Türkiye from about 160,000 to 300,000.
+
+53
+00:03:53.710 --> 00:03:59.550
+Side by side, in boxes of the same size, both
+lines climb from the bottom to the top
+
+54
+00:03:59.550 --> 00:04:04.430
+of their box. When charts sit side by
+side, read the scale of each one.
+
+55
+00:04:04.920 --> 00:04:08.580
+The lesson of example C: one chart for
+each claim you make.
+
+56
+00:04:10.390 --> 00:04:16.110
+Example D asks whether the economic growth
+of the 20 largest economies goes with
+
+57
+00:04:16.110 --> 00:04:20.830
+more carbon dioxide emissions, from 2003
+to 2023.
+
+58
+00:04:21.770 --> 00:04:25.050
+The World Bank data missed recent years,
+so the student switched to the
+
+59
+00:04:25.050 --> 00:04:30.110
+International Monetary Fund, and took the
+emissions from Our World in Data.
+
+60
+00:04:30.690 --> 00:04:32.780
+Each source has its licence.
+
+61
+00:04:33.130 --> 00:04:37.910
+One chart was hard to read: the United
+States and China were so large that the
+
+62
+00:04:37.910 --> 00:04:39.291
+others were crowded together.
+
+63
+00:04:39.910 --> 00:04:44.930
+The student redid it with a logarithmic
+scale; then left out those two, and kept
+
+64
+00:04:44.930 --> 00:04:47.830
+four countries in colour and the others in
+grey.
+
+65
+00:04:48.180 --> 00:04:50.500
+The course materials give the same advice:
+
+66
+00:04:51.320 --> 00:04:56.200
+when in doubt, start in grey, then use
+colour to highlight what matters.
+
+67
+00:04:57.350 --> 00:05:00.850
+To improve: some sentences say more than
+the charts.
+
+68
+00:05:01.670 --> 00:05:06.270
+One says that the fall in emissions of a
+few European countries proves that growth
+
+69
+00:05:06.270 --> 00:05:08.130
+can be separated from emissions.
+
+70
+00:05:09.210 --> 00:05:11.310
+Ask how far your data can answer that.
+
+71
+00:05:11.860 --> 00:05:16.760
+The lesson of example D: if a chart is
+hard to read, redo it.
+
+72
+00:05:18.540 --> 00:05:25.080
+Example E asks whether Europe is converging on
+renewable energy, or whether the
+
+73
+00:05:25.080 --> 00:05:27.240
+North is pulling away from the rest.
+
+74
+00:05:27.920 --> 00:05:30.580
+It uses three sources, and says why:
+
+75
+00:05:31.660 --> 00:05:37.820
+Eurostat for the main indicators, UNECE
+for a map that covers more countries, Our
+
+76
+00:05:37.820 --> 00:05:40.540
+World in Data for a long series on Italy.
+
+77
+00:05:41.170 --> 00:05:42.850
+It lists the limits of the data:
+
+78
+00:05:43.490 --> 00:05:49.530
+a break in a series after a change of method,
+extreme values for Norway, a break for
+
+79
+00:05:49.530 --> 00:05:51.490
+the United Kingdom after Brexit.
+
+80
+00:05:52.180 --> 00:05:56.000
+And it names the AI tools it used, and
+what each one did.
+
+81
+00:05:56.530 --> 00:06:00.830
+To improve: one sentence covers the
+licences of all three sources.
+
+82
+00:06:01.630 --> 00:06:06.510
+The current course rules ask you to find
+the licence of each source, and state it.
+
+83
+00:06:07.430 --> 00:06:12.350
+And the PDF has two links to the repository,
+which point to two different places:
+
+84
+00:06:13.150 --> 00:06:15.245
+the reader does not know which one to
+check.
+
+85
+00:06:15.310 --> 00:06:21.490
+The lesson of example E: give each source
+its reason and its licence.
+
+86
+00:06:23.570 --> 00:06:25.430
+Can you recall the five lessons?
+
+87
+00:06:26.510 --> 00:06:29.150
+Here they are together. Crime in Los
+Angeles:
+
+88
+00:06:29.850 --> 00:06:31.850
+your question can change what you measure.
+
+89
+00:06:32.200 --> 00:06:34.560
+Internet access: read the metadata.
+
+90
+00:06:35.820 --> 00:06:38.540
+Prisons: one chart for each claim.
+
+91
+00:06:39.060 --> 00:06:43.500
+Growth and emissions: if a chart is hard
+to read, redo it.
+
+92
+00:06:44.320 --> 00:06:49.030
+Renewable energy: each source with its
+reason and its licence.
+
+93
+00:06:50.630 --> 00:06:53.990
+None of the five is perfect, and none has
+to be.
+
+94
+00:06:54.690 --> 00:06:57.595
+Each one shows something you can do in
+your own project work.
+
+95
+00:06:57.780 --> 00:07:00.760
+A clear question, and charts that answer
+it.
+
+96
+00:07:01.500 --> 00:07:05.700
+A licence for each source. Steps that
+someone else can check.
+
+97
+00:07:06.320 --> 00:07:07.900
+And remember the course rule:
+
+98
+00:07:08.300 --> 00:07:13.320
+you may use the same data as other students, but
+your analyses must be different.
+
+99
+00:07:13.970 --> 00:07:19.750
+Open the five PDFs in the deep-dive page,
+and look at the charts on the pages we
+
+100
+00:07:19.750 --> 00:07:22.110
+cited: words cannot show them.

@@ -1,0 +1,301 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:07.820
+Many guides share one principle, the
+course materials say:
+
+2
+00:00:08.520 --> 00:00:13.740
+the form of a visualisation is somewhat
+constrained by the function it should serve.
+
+3
+00:00:14.500 --> 00:00:20.600
+So the shapes you choose to encode information
+should not be based on aesthetics and
+
+4
+00:00:20.600 --> 00:00:26.560
+personal taste alone. When you define the
+goals of your chart, the forms it can take
+
+5
+00:00:26.560 --> 00:00:27.560
+become fewer.
+
+6
+00:00:27.990 --> 00:00:33.150
+Knowing the function of your chart is a
+fundamental prerequisite to designing what
+
+7
+00:00:33.150 --> 00:00:34.370
+it will look like.
+
+8
+00:00:36.080 --> 00:00:42.000
+Edward Tufte, as the course materials cite
+him, says that effective designs turn
+
+9
+00:00:42.000 --> 00:00:44.940
+thinking principles into seeing
+principles.
+
+10
+00:00:45.960 --> 00:00:50.580
+If the thinking task is to understand
+causality, the design principle is:
+
+11
+00:00:50.580 --> 00:00:51.960
+show causality.
+
+12
+00:00:52.560 --> 00:00:57.480
+If the task is to answer a question and compare
+it with alternatives, the principle
+
+13
+00:00:57.480 --> 00:00:58.860
+is: show comparisons.
+
+14
+00:01:01.030 --> 00:01:06.090
+At the start of this module, beauty was
+welcome as a means to an end.
+
+15
+00:01:06.870 --> 00:01:12.350
+But how much of it? The course materials
+point to a debate, sometimes called the
+
+16
+00:01:12.350 --> 00:01:17.370
+chartjunk debate. Chartjunk is a word
+coined by Edward Tufte.
+
+17
+00:01:17.370 --> 00:01:22.850
+As Stephen Few explains, it means the non-
+data and redundant data elements in a
+
+18
+00:01:22.850 --> 00:01:28.360
+graph. On one side, a rational, scientific
+approach that puts function first.
+
+19
+00:01:29.040 --> 00:01:34.020
+On the other side, designers who see themselves
+as artists, and put the emphasis on
+
+20
+00:01:34.020 --> 00:01:35.320
+emotion and aesthetics.
+
+21
+00:01:36.110 --> 00:01:40.070
+Tufte strongly favours the first side,
+with a minimalist approach.
+
+22
+00:01:40.750 --> 00:01:42.083
+The questions are practical.
+
+23
+00:01:42.950 --> 00:01:46.590
+Can you give more space to decoration that
+attracts readers?
+
+24
+00:01:47.290 --> 00:01:51.430
+How many decorative elements can you add before
+they distract from the main message?
+
+25
+00:01:53.490 --> 00:01:58.250
+Tufte puts it strongly: cosmetic decoration,
+which frequently distorts the data,
+
+26
+00:01:58.750 --> 00:02:01.690
+will never salvage an underlying lack of
+content.
+
+27
+00:02:02.310 --> 00:02:05.150
+If the numbers are boring, then you have
+the wrong numbers.
+
+28
+00:02:05.910 --> 00:02:11.670
+Tufte wrote this about a chart by Nigel Holmes, on
+the price of diamonds, as Stephen
+
+29
+00:02:11.670 --> 00:02:14.490
+Few explains. That chart is not shown
+here.
+
+30
+00:02:16.230 --> 00:02:22.770
+Is decoration always bad? In 2010, a study
+by Scott Bateman and colleagues compared
+
+31
+00:02:22.770 --> 00:02:26.230
+embellished charts, like the one by
+Holmes, with plain ones.
+
+32
+00:02:26.880 --> 00:02:30.640
+Readers described the embellished charts
+no worse than the plain ones.
+
+33
+00:02:31.360 --> 00:02:33.789
+Soon afterwards, they did not remember
+them better.
+
+34
+00:02:34.440 --> 00:02:38.580
+But two to three weeks later, their recall
+was significantly better.
+
+35
+00:02:39.220 --> 00:02:41.696
+And they found the charts of Holmes more
+attractive.
+
+36
+00:02:42.140 --> 00:02:46.380
+The authors are cautious: they do not
+recommend this style for all charts.
+
+37
+00:02:46.900 --> 00:02:50.900
+But their results question some premises
+of the minimalist approach.
+
+38
+00:02:52.870 --> 00:02:54.537
+The other side has its reasons too.
+
+39
+00:02:55.310 --> 00:03:00.430
+In his book Emotional Design, Donald Norman
+points out that beautiful things are
+
+40
+00:03:00.430 --> 00:03:05.130
+more functional: feeling good about an
+object makes us better at using it.
+
+41
+00:03:05.650 --> 00:03:10.810
+And Holmes says that, as long as the artist
+understands that the primary function is
+
+42
+00:03:10.810 --> 00:03:13.930
+to convey statistics, you can have fun
+with the image.
+
+43
+00:03:14.610 --> 00:03:17.030
+Stephen Few examined the study closely.
+
+44
+00:03:17.910 --> 00:03:22.870
+In his reading, the result holds for a
+simple message, with decoration that is
+
+45
+00:03:22.870 --> 00:03:28.990
+relevant to it. He adds that decoration,
+when properly chosen and designed, can
+
+46
+00:03:28.990 --> 00:03:31.450
+repeat information in useful ways.
+
+47
+00:03:33.340 --> 00:03:34.800
+So how do you weigh the two?
+
+48
+00:03:34.800 --> 00:03:37.500
+Our reading: decide the function first.
+
+49
+00:03:38.200 --> 00:03:40.840
+What must your reader see, and remember?
+
+50
+00:03:41.510 --> 00:03:44.490
+Then aesthetics are welcome when they
+serve that function:
+
+51
+00:03:45.150 --> 00:03:48.410
+decoration can attract readers, and help
+them remember later.
+
+52
+00:03:49.210 --> 00:03:51.258
+The course materials leave the debate
+open.
+
+53
+00:03:51.550 --> 00:03:56.590
+Keep each element that serves the message,
+and drop the ones that distract from it.
+
+54
+00:03:58.310 --> 00:04:00.453
+Let's weigh the elements of a chart you
+know:
+
+55
+00:04:00.810 --> 00:04:03.048
+the Almera chart from the start of this
+module.
+
+56
+00:04:03.770 --> 00:04:07.810
+Its title says the message, and the colour
+on one bar points to it.
+
+57
+00:04:08.270 --> 00:04:10.170
+They serve the function: keep them.
+
+58
+00:04:10.710 --> 00:04:12.710
+Now suppose you added dark grid lines.
+
+59
+00:04:13.670 --> 00:04:17.490
+The course materials advise grey for
+supporting elements, such as grid lines:
+
+60
+00:04:17.810 --> 00:04:22.910
+make them grey. Shadows on the bars would
+carry no data, and charts use them little:
+
+61
+00:04:23.270 --> 00:04:26.030
+drop them. And a small drawing of a bike?
+
+62
+00:04:26.530 --> 00:04:29.730
+It carries no data, but it can attract
+readers.
+
+63
+00:04:30.590 --> 00:04:34.230
+Keep it only if it is relevant to the
+message: that judgement is yours.

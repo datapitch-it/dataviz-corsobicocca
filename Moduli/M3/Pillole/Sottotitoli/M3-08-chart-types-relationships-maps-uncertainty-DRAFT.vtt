@@ -1,0 +1,505 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.060
+The previous pill covered amounts,
+distributions and proportions.
+
+2
+00:00:09.080 --> 00:00:14.300
+Now associations. In the course materials,
+there are several kinds of relationships.
+
+3
+00:00:15.740 --> 00:00:20.000
+The x-y relationship helps us understand
+the correlation between two variables:
+
+4
+00:00:20.760 --> 00:00:24.440
+you can show it with a scatterplot or with
+a bubble chart.
+
+5
+00:00:25.040 --> 00:00:30.120
+Correlation in multidimensional
+relationships can be shown with heatmaps.
+
+6
+00:00:30.120 --> 00:00:34.020
+Other types of connection, with arc
+diagrams or network diagrams.
+
+7
+00:00:36.060 --> 00:00:40.960
+The course materials call the scatterplot
+perfect for showing one quantitative
+
+8
+00:00:40.960 --> 00:00:43.700
+variable relative to another.
+
+9
+00:00:44.620 --> 00:00:47.420
+Here, with invented data, nine cafés:
+
+10
+00:00:47.420 --> 00:00:51.460
+seats on the x axis, average customers per
+day on the y axis.
+
+11
+00:00:52.100 --> 00:00:55.360
+Each dot is one café. The more seats, the
+more customers:
+
+12
+00:00:55.360 --> 00:01:00.400
+café H, with 70 seats, has 330 customers a
+day.
+
+13
+00:01:01.220 --> 00:01:04.040
+This pattern is a correlation between the
+two variables.
+
+14
+00:01:04.840 --> 00:01:07.000
+Café F does not follow the pattern:
+
+15
+00:01:07.480 --> 00:01:10.420
+45 seats, but only 120 customers.
+
+16
+00:01:11.140 --> 00:01:16.540
+A bubble chart is a variant of the scatterplot
+for three quantitative variables.
+
+17
+00:01:17.340 --> 00:01:19.740
+Here the size of each bubble shows the
+third one:
+
+18
+00:01:20.060 --> 00:01:23.500
+the number of staff. Café H has the most,
+8.
+
+19
+00:01:25.320 --> 00:01:29.640
+The course materials define the line chart
+as a series of data points, called
+
+20
+00:01:29.640 --> 00:01:32.740
+markers, connected by straight line
+segments.
+
+21
+00:01:33.540 --> 00:01:35.140
+Here, café H over eight weeks.
+
+22
+00:01:35.770 --> 00:01:40.510
+Customers per day grow from 300 in week 1
+to 360 in week 8.
+
+23
+00:01:41.050 --> 00:01:46.090
+Their average over the eight weeks is 330,
+the value of café H in the scatterplot.
+
+24
+00:01:46.440 --> 00:01:51.800
+Its function, in the course materials, is
+distribution, x-y relationships and change
+
+25
+00:01:51.800 --> 00:01:57.780
+over time. It is the chart for variation
+over time, the last of the six purposes in
+
+26
+00:01:57.780 --> 00:01:58.780
+the previous pill.
+
+27
+00:02:00.860 --> 00:02:04.540
+A connected scatter plot combines a
+scatter plot and a line graph:
+
+28
+00:02:05.160 --> 00:02:08.827
+the points are plotted, then connected by
+straight lines in sequential order.
+
+29
+00:02:09.280 --> 00:02:11.600
+It typically uses three numerical
+variables.
+
+30
+00:02:12.460 --> 00:02:17.680
+Here, a town library: opening hours per week on
+the x axis, visitors per day on the
+
+31
+00:02:17.680 --> 00:02:20.580
+y axis, and the year as the label of each
+point.
+
+32
+00:02:21.150 --> 00:02:28.310
+In 2020, hours and visitors both drop;
+then both grow, up to 50 hours and 260
+
+33
+00:02:28.310 --> 00:02:32.990
+visitors in 2024. Its function, in the
+course materials:
+
+34
+00:02:33.550 --> 00:02:36.030
+correlation with trend over time.
+
+35
+00:02:37.840 --> 00:02:43.280
+Heatmaps are useful for visualising variance
+across multiple variables, to display
+
+36
+00:02:43.280 --> 00:02:48.740
+patterns in correlations. A heatmap can be
+a concise summary of large data sets.
+
+37
+00:02:49.420 --> 00:02:54.620
+Heatmaps rely on colour to communicate values, so
+they suit a more generalised view
+
+38
+00:02:54.620 --> 00:02:59.080
+of the data: it is hard to tell the differences
+between colour shades accurately.
+
+39
+00:02:59.850 --> 00:03:05.130
+If one of the rows or columns is set to
+time intervals, a heatmap can also show
+
+40
+00:03:05.130 --> 00:03:07.490
+changes over time. Its function:
+
+41
+00:03:08.070 --> 00:03:11.610
+correlation, comparison and change over
+time.
+
+42
+00:03:13.410 --> 00:03:18.970
+An arc diagram places nodes along a single
+line and uses arcs to display the links
+
+43
+00:03:18.970 --> 00:03:22.030
+between them; the thickness of the lines
+can show frequency.
+
+44
+00:03:23.050 --> 00:03:28.370
+Its downside: it does not show the structure of
+connections, and too many links make
+
+45
+00:03:28.370 --> 00:03:30.037
+it hard to read because of clutter.
+
+46
+00:03:30.730 --> 00:03:35.250
+A network diagram maps connected systems,
+collections of nodes and links.
+
+47
+00:03:35.990 --> 00:03:40.610
+You read its structure by looking for clusters
+and dense connections; with too many
+
+48
+00:03:40.610 --> 00:03:42.450
+nodes it becomes hard to read.
+
+49
+00:03:43.030 --> 00:03:49.570
+A tree diagram represents hierarchy, for
+example family relations or organisations.
+
+50
+00:03:49.570 --> 00:03:53.150
+It may suffer from clutter, because the
+number of nodes per level can grow
+
+51
+00:03:53.150 --> 00:03:54.190
+exponentially.
+
+52
+00:03:55.310 --> 00:04:00.090
+In the course materials, the function of
+all three is relationships; the tree
+
+53
+00:04:00.090 --> 00:04:01.490
+diagram adds hierarchy.
+
+54
+00:04:03.550 --> 00:04:07.590
+Geospatial data is any data with a
+location on earth.
+
+55
+00:04:08.330 --> 00:04:12.050
+Maps take coordinates on the globe and
+project them on a flat surface.
+
+56
+00:04:12.860 --> 00:04:18.020
+A choropleth colours the regions in different
+colours; a cartogram distorts the
+
+57
+00:04:18.020 --> 00:04:20.180
+regions according to a quantity.
+
+58
+00:04:21.100 --> 00:04:23.820
+Bubble maps compare proportions over
+regions.
+
+59
+00:04:24.760 --> 00:04:29.040
+Isolines are lines connecting data points
+of the same value, good for surface
+
+60
+00:04:29.040 --> 00:04:30.560
+elevations or weather data.
+
+61
+00:04:32.350 --> 00:04:37.410
+A choropleth map encodes information by assigning
+shades of colour to defined areas.
+
+62
+00:04:38.170 --> 00:04:44.250
+Here, with invented data, the share of yes
+votes in an imaginary referendum, region
+
+63
+00:04:44.250 --> 00:04:48.660
+by region. Eleven regions of twenty are
+above 50 percent.
+
+64
+00:04:48.660 --> 00:04:55.620
+Several of them are large areas, such as
+Sicily, Sardinia and Piedmont, so they
+
+65
+00:04:55.620 --> 00:04:56.740
+dominate the picture.
+
+66
+00:04:57.360 --> 00:04:59.340
+The course materials point out the issue:
+
+67
+00:05:00.100 --> 00:05:03.800
+larger regions appear more emphasised than
+smaller ones.
+
+68
+00:05:04.700 --> 00:05:10.800
+The Aosta Valley has 62 percent, almost as
+much as Sicily, but on the map you hardly
+
+69
+00:05:10.800 --> 00:05:11.800
+notice it.
+
+70
+00:05:12.000 --> 00:05:16.720
+Another downside of colour: you cannot
+accurately read or compare values from the
+
+71
+00:05:16.720 --> 00:05:22.960
+map. The issue of size disappears when the
+colour represents a density, a quantity
+
+72
+00:05:22.960 --> 00:05:29.380
+divided by surface area. Choropleths can
+be used for quick data exploration; their
+
+73
+00:05:29.380 --> 00:05:30.940
+function is geolocation.
+
+74
+00:05:32.970 --> 00:05:35.710
+The course materials sum up this issue in
+one line:
+
+75
+00:05:35.710 --> 00:05:38.190
+land do not vote, people do.
+
+76
+00:05:38.710 --> 00:05:41.010
+They show it with a vote, drawn twice:
+
+77
+00:05:41.990 --> 00:05:46.850
+first as a choropleth map, then with each
+municipality weighted by the number of
+
+78
+00:05:46.850 --> 00:05:52.250
+votes cast. What looks like a clear victory on
+the choropleth map turns out to be a
+
+79
+00:05:52.250 --> 00:05:53.250
+defeat.
+
+80
+00:05:54.410 --> 00:05:59.890
+Bubble maps are good for comparing proportions
+over geographic regions without the
+
+81
+00:05:59.890 --> 00:06:02.210
+issues caused by regional area size.
+
+82
+00:06:02.910 --> 00:06:05.190
+Here are the same invented shares as
+bubbles:
+
+83
+00:06:06.150 --> 00:06:09.330
+each bubble shows a percentage, not the
+number of voters.
+
+84
+00:06:10.030 --> 00:06:12.650
+Their function: geolocation and
+comparison.
+
+85
+00:06:13.550 --> 00:06:17.890
+Now the Aosta Valley gets a bubble almost
+as large as the bubble of Sicily.
+
+86
+00:06:18.640 --> 00:06:20.720
+The course materials note two flaws.
+
+87
+00:06:21.780 --> 00:06:25.260
+Overly large bubbles can overlap other
+bubbles and regions.
+
+88
+00:06:26.340 --> 00:06:30.940
+And bubbles make readers underestimate
+differences, because they compare the height
+
+89
+00:06:30.940 --> 00:06:32.720
+of the bubbles more than their area.
+
+90
+00:06:33.440 --> 00:06:41.580
+Sardinia, at 64, is almost twice Liguria,
+at 36, but its bubble is not twice as
+
+91
+00:06:41.580 --> 00:06:42.580
+tall.
+
+92
+00:06:43.670 --> 00:06:48.650
+The course materials define uncertainty as
+the quantitative estimation of error
+
+93
+00:06:48.650 --> 00:06:52.170
+present in data. They give two ways to
+visualise it.
+
+94
+00:06:52.650 --> 00:06:58.250
+Error bars, vertical or horizontal,
+indicate the range of likely values for an
+
+95
+00:06:58.250 --> 00:06:59.200
+estimate.
+
+96
+00:06:59.200 --> 00:07:04.360
+Confidence bands, or confidence strips,
+can be used to show confidence intervals.
+
+97
+00:07:06.430 --> 00:07:11.190
+Here, with invented data, is an estimate:
+42 percent.
+
+98
+00:07:11.540 --> 00:07:15.680
+Around it, the range of likely values,
+from 38 to 46:
+
+99
+00:07:16.320 --> 00:07:17.840
+an error bar, drawn vertically.
+
+100
+00:07:19.800 --> 00:07:22.120
+To sum up. For associations:
+
+101
+00:07:22.120 --> 00:07:26.340
+scatterplots, bubble charts and heatmaps.
+
+102
+00:07:26.340 --> 00:07:28.320
+For other connections and hierarchies:
+
+103
+00:07:28.780 --> 00:07:30.900
+arc, network and tree diagrams.
+
+104
+00:07:31.700 --> 00:07:35.840
+For change over time: the line chart and
+the connected scatter plot.
+
+105
+00:07:36.700 --> 00:07:41.180
+For geospatial data: choropleth, bubble
+and isoline maps.
+
+106
+00:07:41.950 --> 00:07:45.030
+For uncertainty: error bars and confidence
+bands.
+
+107
+00:07:46.110 --> 00:07:49.250
+In the next pill you read a chart step by
+step.

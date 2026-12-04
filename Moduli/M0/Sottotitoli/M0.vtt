@@ -1,0 +1,1245 @@
+WEBVTT
+
+1
+00:00:04.587 --> 00:00:05.437
+Hello and welcome.
+
+2
+00:00:05.747 --> 00:00:08.137
+I'm Andrea Nelson Mauro, and
+I teach Data Visualization.
+
+3
+00:00:08.187 --> 00:00:11.877
+My background is in data
+journalism and data visualization.
+
+4
+00:00:12.607 --> 00:00:16.177
+I teach this course to help you
+think about data visualization,
+
+5
+00:00:16.227 --> 00:00:19.777
+and to experiment with it,
+as a tool for two things.
+
+6
+00:00:20.207 --> 00:00:22.297
+The first is to understand data.
+
+7
+00:00:22.447 --> 00:00:24.717
+A chart lets you see things in your data
+
+8
+00:00:24.767 --> 00:00:27.457
+that would otherwise
+stay hidden in a table.
+
+9
+00:00:27.927 --> 00:00:31.197
+The second is to communicate
+data to other people.
+
+10
+00:00:31.367 --> 00:00:35.497
+Our brain reads a visual message much
+faster than a text that we read,
+
+11
+00:00:35.547 --> 00:00:38.697
+or that we listen to, for
+example in a podcast.
+
+12
+00:00:39.607 --> 00:00:43.657
+This video is the manifesto of
+the course: a few ideas on why
+
+13
+00:00:43.707 --> 00:00:48.657
+data visualization matters right
+now, and on what I ask of you.
+
+14
+00:00:49.667 --> 00:00:51.267
+Let's go through them.
+
+15
+00:00:51.893 --> 00:00:56.803
+Today, artificial intelligence has put
+data visualization within reach of anyone.
+
+16
+00:00:57.593 --> 00:01:01.630
+Making a chart inside an AI
+chatbot, such as Claude,
+
+17
+00:01:01.747 --> 00:01:05.363
+ChatGPT, Gemini or Mistral,
+has become very easy.
+
+18
+00:01:05.893 --> 00:01:07.963
+In my view, this is a
+huge challenge for many
+
+19
+00:01:08.013 --> 00:01:10.543
+companies that sell data
+visualization tools.
+
+20
+00:01:11.513 --> 00:01:15.323
+Tools such as Power BI, Tableau
+Public or Datawrapper may struggle
+
+21
+00:01:15.373 --> 00:01:20.463
+to survive, and so may the jobs
+of the people who work for them.
+
+22
+00:01:20.793 --> 00:01:25.303
+For a long time, we did everything
+in the cloud: our files,
+
+23
+00:01:25.393 --> 00:01:29.083
+our presentations, our documents
+on SharePoint or Google Drive.
+
+24
+00:01:29.833 --> 00:01:34.483
+Now AI lets us build a
+lot on our own computer,
+
+25
+00:01:34.533 --> 00:01:38.393
+with tools such as Claude
+Code or OpenAI Codex.
+
+26
+00:01:38.793 --> 00:01:43.603
+So why pay for a licence of a tool
+such as Power BI, when you can build
+
+27
+00:01:43.653 --> 00:01:49.267
+your own tool with vibe coding, or
+a dashboard made for each project?
+
+28
+00:01:49.487 --> 00:01:51.577
+The second change is about data.
+
+29
+00:01:52.047 --> 00:01:55.417
+With AI, you can skip many
+of the difficult steps
+
+30
+00:01:55.467 --> 00:01:57.777
+that used to stand
+between you and the data.
+
+31
+00:01:58.227 --> 00:02:00.667
+You no longer need to write a scraper,
+
+32
+00:02:00.807 --> 00:02:07.617
+a parser or a SPARQL query
+yourself: AI can do it for you.
+
+33
+00:02:07.847 --> 00:02:10.337
+AI answers, and it solves the problem.
+
+34
+00:02:10.867 --> 00:02:12.817
+But what did you understand?
+
+35
+00:02:14.147 --> 00:02:18.117
+If you know the subject, and
+you understand what AI did,
+
+36
+00:02:18.287 --> 00:02:21.077
+you can direct the work very well.
+
+37
+00:02:21.387 --> 00:02:27.337
+If you do not know the subject, you will
+not even understand what AI produced.
+
+38
+00:02:28.007 --> 00:02:31.977
+This is a very high risk when you
+have to make decisions at work,
+
+39
+00:02:32.027 --> 00:02:35.297
+and it is also a sign of
+poor professionalism.
+
+40
+00:02:36.727 --> 00:02:38.687
+This is why, at the end of the course,
+
+41
+00:02:38.737 --> 00:02:42.037
+you will also show that
+you used AI consciously.
+
+42
+00:02:42.500 --> 00:02:48.350
+Easier access to data means that open data
+are central again, maybe more than ever.
+
+43
+00:02:48.920 --> 00:02:52.470
+Many more people can use
+them, and much more easily.
+
+44
+00:02:53.020 --> 00:02:57.370
+One part of the Find
+module is about open data.
+
+45
+00:02:57.880 --> 00:03:03.630
+In this course you will find exercises,
+and I strongly encourage you to do them.
+
+46
+00:03:03.780 --> 00:03:08.570
+In some of them you use tools
+that reach open data quickly,
+
+47
+00:03:08.920 --> 00:03:12.210
+such as opensdmx and ckan-mcp-server.
+
+48
+00:03:12.900 --> 00:03:15.930
+With these tools you can go
+beyond a single dataset,
+
+49
+00:03:15.980 --> 00:03:21.030
+and cross two, three, four or
+even five datasets, much faster.
+
+50
+00:03:21.253 --> 00:03:24.983
+Still, the main subject of the
+course is data visualization:
+
+51
+00:03:25.473 --> 00:03:33.503
+your ability to use it well to analyse
+data, and to communicate them effectively.
+
+52
+00:03:34.153 --> 00:03:37.403
+Some of you come from Data
+Science, some from Communication:
+
+53
+00:03:38.053 --> 00:03:42.343
+use this course to fill the
+gaps that you know you have,
+
+54
+00:03:42.393 --> 00:03:46.783
+the technical side or the
+narrative side, storytelling.
+
+55
+00:03:47.413 --> 00:03:49.803
+You need both in your work.
+
+56
+00:03:50.353 --> 00:03:53.853
+Communicating well
+matters even more today.
+
+57
+00:03:54.093 --> 00:03:58.463
+It is by communicating well with AI
+that we get it to do what we want.
+
+58
+00:03:58.513 --> 00:04:04.103
+And it is by communicating well at
+work that our skills can be seen.
+
+59
+00:04:04.410 --> 00:04:06.677
+The course has content in several formats:
+
+60
+00:04:07.447 --> 00:04:10.677
+videos, slides, deep-dive
+pages and exercises.
+
+61
+00:04:11.087 --> 00:04:13.357
+If you have a suggestion, we can evaluate
+
+62
+00:04:13.467 --> 00:04:16.857
+adding more formats,
+for example a podcast.
+
+63
+00:04:18.007 --> 00:04:20.597
+One format does not replace another.
+
+64
+00:04:20.880 --> 00:04:24.317
+A module video often lasts
+about thirty minutes,
+
+65
+00:04:24.367 --> 00:04:28.097
+but watching it does not mean
+that you can skip the slides.
+
+66
+00:04:28.747 --> 00:04:35.517
+The slides have explanations that
+the videos do not have: for example,
+
+67
+00:04:36.267 --> 00:04:40.637
+examples of output that help you
+to understand how to make yours.
+
+68
+00:04:41.222 --> 00:04:44.203
+The starting point is
+to start from the end.
+
+69
+00:04:44.253 --> 00:04:48.543
+Look at what students did last
+year: this way you understand
+
+70
+00:04:48.593 --> 00:04:52.703
+exactly what you have to produce,
+and how to pass the exam.
+
+71
+00:04:53.313 --> 00:04:57.500
+Module 1 shows you some
+of their project works.
+
+72
+00:04:57.793 --> 00:05:00.323
+Finally, all the contents
+of this course are made
+
+73
+00:05:00.373 --> 00:05:02.303
+with the support of
+artificial intelligence.
+
+74
+00:05:02.693 --> 00:05:05.163
+Despite several rounds of checks,
+
+75
+00:05:05.213 --> 00:05:10.303
+by people and by AI agents,
+they may contain errors.
+
+76
+00:05:10.833 --> 00:05:15.303
+As in the Data Management course, if
+you find an error and report it by
+
+77
+00:05:15.353 --> 00:05:22.523
+email to andrea.mauro@unimib.it, you
+can earn a bonus on your final grade.
+
+78
+00:05:22.893 --> 00:05:28.633
+Report it precisely: where the
+error is, what is wrong, and why.
+
+79
+00:05:28.853 --> 00:05:30.643
+That's all from me now.
+
+80
+00:05:30.773 --> 00:05:33.963
+The next videos of this module explain how
+
+81
+00:05:34.013 --> 00:05:37.923
+the course works, the
+exam, and how to study.
+
+82
+00:05:38.533 --> 00:05:41.703
+I hope you will enjoy the
+course, and good work.
+
+83
+00:05:52.733 --> 00:05:57.753
+How does this course work? Data
+Visualization is taught entirely online.
+
+84
+00:05:58.443 --> 00:06:03.263
+It is also asynchronous: there are no
+fixed hours, so you choose when to study.
+
+85
+00:06:04.083 --> 00:06:08.143
+It is in English. The course provides 42
+hours of teaching.
+
+86
+00:06:10.013 --> 00:06:12.293
+The course page has five sections.
+
+87
+00:06:13.013 --> 00:06:16.453
+The first is Start here. There you find
+the course rules.
+
+88
+00:06:17.103 --> 00:06:22.863
+The second is Lectures. It holds the modules,
+and each module has a video and its
+
+89
+00:06:22.863 --> 00:06:23.863
+slides.
+
+90
+00:06:23.873 --> 00:06:29.473
+The third is Exercises. The instructions
+of each exercise are released with its
+
+91
+00:06:29.473 --> 00:06:33.093
+module. The fourth is Additional
+resources:
+
+92
+00:06:33.573 --> 00:06:37.653
+extra readings that are optional, and not
+required for the exam.
+
+93
+00:06:39.133 --> 00:06:41.213
+The fifth is Assessment and exam.
+
+94
+00:06:43.093 --> 00:06:47.513
+The course follows the path of a data
+story, in ten modules.
+
+95
+00:06:48.433 --> 00:06:51.253
+Module zero is this one: Start here.
+
+96
+00:06:51.793 --> 00:06:56.873
+Module one is about your project work,
+from a question to the work you submit.
+
+97
+00:06:57.833 --> 00:07:01.293
+Module two is about using AI, with the
+Learning Agreement.
+
+98
+00:07:01.933 --> 00:07:04.133
+Module three is Foundations:
+
+99
+00:07:04.913 --> 00:07:07.393
+what a visualisation is, and how to read
+one.
+
+100
+00:07:09.183 --> 00:07:14.503
+Then the story moves on. Find is about where data
+comes from, with verification and
+
+101
+00:07:14.503 --> 00:07:18.363
+licences. Clean is about the quality of
+data:
+
+102
+00:07:18.823 --> 00:07:20.623
+cleaning it, and documenting it.
+
+103
+00:07:21.143 --> 00:07:24.303
+Analyze is about finding the story in the
+data.
+
+104
+00:07:25.263 --> 00:07:27.120
+Visualize is about designing the chart.
+
+105
+00:07:27.613 --> 00:07:32.313
+Present is about telling the story
+honestly and accessibly.
+
+106
+00:07:32.313 --> 00:07:35.173
+And the last module is about submission
+and assessment.
+
+107
+00:07:37.183 --> 00:07:40.783
+What is inside a module? First, a video.
+
+108
+00:07:41.543 --> 00:07:44.623
+It is made of short parts, called pills:
+this is one of them.
+
+109
+00:07:45.073 --> 00:07:48.113
+Each pill has one objective, which you
+read at the start.
+
+110
+00:07:49.313 --> 00:07:52.293
+Second, the slides. They follow the pills,
+in the same order.
+
+111
+00:07:52.833 --> 00:07:55.513
+Third, in some modules, there are
+exercises.
+
+112
+00:07:56.453 --> 00:07:58.573
+You carry them out on your own project
+work.
+
+113
+00:08:00.383 --> 00:08:02.963
+The materials do not all come out
+together.
+
+114
+00:08:03.583 --> 00:08:05.743
+They are released progressively, by topic.
+
+115
+00:08:06.313 --> 00:08:09.493
+Each release is announced in the
+Announcements forum.
+
+116
+00:08:10.493 --> 00:08:14.853
+On the course page, the Latest updates box
+shows the last three announcements.
+
+117
+00:08:15.653 --> 00:08:21.173
+All the materials will be online by the 23rd of
+December 2026, before the Christmas
+
+118
+00:08:21.173 --> 00:08:22.173
+break.
+
+119
+00:08:23.333 --> 00:08:25.153
+A note on how these videos are made.
+
+120
+00:08:25.993 --> 00:08:29.813
+The narration is written with AI tools
+from the course materials,
+
+121
+00:08:30.643 --> 00:08:33.123
+and the instructor checks it before it is
+published.
+
+122
+00:08:34.063 --> 00:08:37.223
+The voice is synthetic, except in the
+course manifesto.
+
+123
+00:08:39.763 --> 00:08:44.883
+To sum up: the page has five sections, and
+the course has ten modules.
+
+124
+00:08:45.743 --> 00:08:50.563
+In each module you find a video made of
+pills, and its slides.
+
+125
+00:08:51.403 --> 00:08:53.993
+And for any news, check the Announcements
+forum.
+
+126
+00:09:05.600 --> 00:09:08.100
+What is the exam of Data Visualization?
+
+127
+00:09:09.240 --> 00:09:12.740
+It consists of a single project work, and
+it is individual.
+
+128
+00:09:13.460 --> 00:09:17.200
+You submit a PDF. In it there is a link to
+a repository:
+
+129
+00:09:18.220 --> 00:09:21.620
+the instructor must be able to check how
+you built the PDF.
+
+130
+00:09:22.700 --> 00:09:25.160
+And the instructor assigns a grade out of
+thirty.
+
+131
+00:09:26.760 --> 00:09:30.100
+Look at what you submit. First, the PDF.
+
+132
+00:09:31.060 --> 00:09:32.774
+A project template will be provided.
+
+133
+00:09:33.270 --> 00:09:35.710
+Inside the PDF, the link to a repository:
+
+134
+00:09:36.590 --> 00:09:40.930
+an online place where you keep your files,
+such as GitHub, a Drive folder, or
+
+135
+00:09:40.930 --> 00:09:41.930
+anything else.
+
+136
+00:09:42.290 --> 00:09:46.690
+The repository gives the instructor access
+to your methodology, to your raw data,
+
+137
+00:09:47.270 --> 00:09:49.127
+and to the transformations you applied.
+
+138
+00:09:50.970 --> 00:09:55.710
+You are evaluated on your project work,
+and on all the work you show you have done
+
+139
+00:09:55.710 --> 00:09:59.950
+during the course. If you take an oral
+exam, it affects your evaluation.
+
+140
+00:10:01.210 --> 00:10:04.890
+The Data Visualization instructor assigns
+a grade out of thirty:
+
+141
+00:10:04.890 --> 00:10:07.710
+from 18 to 30, and honours.
+
+142
+00:10:09.310 --> 00:10:11.643
+After that grade, your degree makes a
+difference.
+
+143
+00:10:12.170 --> 00:10:15.630
+For TTC, Data Visualization is a course on
+its own.
+
+144
+00:10:16.210 --> 00:10:19.353
+For Data Science, it is part of Data
+Management and Visualization.
+
+145
+00:10:20.400 --> 00:10:25.200
+So, for TTC students, the grade is recorded by
+the Data Visualization instructor.
+
+146
+00:10:25.980 --> 00:10:30.960
+For Data Science students, the grade is sent to
+the lecturer of Data Management, who
+
+147
+00:10:30.960 --> 00:10:35.080
+combines it with the Data Management
+grade, and records the final grade.
+
+148
+00:10:35.640 --> 00:10:40.780
+How the Data Visualization grade weighs on
+the final grade is decided by the Data
+
+149
+00:10:40.780 --> 00:10:41.875
+Management course head.
+
+150
+00:10:44.240 --> 00:10:48.200
+After the upload, the instructor asks some
+students to explain their work in an oral
+
+151
+00:10:48.200 --> 00:10:51.280
+exam. All students must be able to take
+it.
+
+152
+00:10:51.800 --> 00:10:53.600
+It is online, and it is an interview:
+
+153
+00:10:54.240 --> 00:10:57.097
+you present your project, and the
+instructor asks questions.
+
+154
+00:10:57.870 --> 00:11:02.710
+The date is agreed with each student, and
+it falls within one week after the date of
+
+155
+00:11:02.710 --> 00:11:03.710
+the session.
+
+156
+00:11:04.960 --> 00:11:10.580
+After the oral exam, the instructor may
+confirm your grade, raise it, lower it, or
+
+157
+00:11:10.580 --> 00:11:11.640
+fail the project.
+
+158
+00:11:12.660 --> 00:11:17.460
+If the instructor asks you and you refuse,
+you are not graded, and you must repeat
+
+159
+00:11:17.460 --> 00:11:19.020
+the exam at the next session.
+
+160
+00:11:19.620 --> 00:11:25.100
+You may also ask for an oral exam yourself, if you
+have received a grade and want to
+
+161
+00:11:25.100 --> 00:11:26.100
+improve it.
+
+162
+00:11:27.450 --> 00:11:29.750
+This winter there are three exam sessions.
+
+163
+00:11:30.470 --> 00:11:33.850
+The first is on the 22nd of January 2027.
+
+164
+00:11:34.570 --> 00:11:40.250
+The second is on the 8th of February, and
+the third on the 26th of February.
+
+165
+00:11:40.930 --> 00:11:46.310
+Registration opens 30 days before the
+exam, and closes 3 days before it.
+
+166
+00:11:46.770 --> 00:11:48.008
+The table gives the dates.
+
+167
+00:11:48.350 --> 00:11:52.290
+Later exam sessions will be announced in
+the Announcements forum.
+
+168
+00:11:53.890 --> 00:11:56.350
+You register in Segreterie Online.
+
+169
+00:11:57.150 --> 00:12:02.430
+Data Science students register under Data
+Management and Visualization, in the oral
+
+170
+00:12:02.430 --> 00:12:06.370
+sessions. TTC students register under Data
+Visualization.
+
+171
+00:12:07.270 --> 00:12:08.603
+The codes are on the screen.
+
+172
+00:12:08.930 --> 00:12:12.710
+There is one page for each exam session,
+with its instructions.
+
+173
+00:12:14.830 --> 00:12:20.070
+To sum up: the exam is one individual
+project work, graded out of thirty.
+
+174
+00:12:20.420 --> 00:12:24.720
+It follows a mandatory process, which
+includes a pre-assessment phase.
+
+175
+00:12:25.480 --> 00:12:27.520
+The next pill shows it, step by step.
+
+176
+00:12:39.367 --> 00:12:43.207
+The exam follows a mandatory process, with
+a pre-assessment phase.
+
+177
+00:12:43.807 --> 00:12:46.387
+You send a draft, and you receive feedback
+on it.
+
+178
+00:12:46.807 --> 00:12:50.107
+Then you adapt the draft, and you upload
+your project work.
+
+179
+00:12:51.047 --> 00:12:53.787
+This pill helps you plan all this against
+a deadline.
+
+180
+00:12:55.747 --> 00:13:01.287
+If you register for an exam session, you
+must first send a draft of your project
+
+181
+00:13:01.287 --> 00:13:05.987
+work. Second, you receive feedback from
+the instructor, within seven days.
+
+182
+00:13:06.587 --> 00:13:09.407
+Third, you adapt the draft to the
+feedback.
+
+183
+00:13:10.027 --> 00:13:13.227
+Fourth, you upload your project work for
+re-examination.
+
+184
+00:13:14.287 --> 00:13:16.467
+The deadline is the date of the exam
+session.
+
+185
+00:13:18.317 --> 00:13:21.657
+The draft is a PDF with the link to your
+repository.
+
+186
+00:13:22.837 --> 00:13:26.657
+Where do you send it? On the e-Learning
+page of your exam session.
+
+187
+00:13:27.247 --> 00:13:31.327
+And your repository must be ready with the
+draft, even if it is not complete.
+
+188
+00:13:33.237 --> 00:13:38.677
+The feedback is prepared with the assistance of
+AI tools, and it is always reviewed
+
+189
+00:13:38.677 --> 00:13:39.917
+by the instructor.
+
+190
+00:13:40.667 --> 00:13:44.067
+Any grade is always decided by the
+instructor, a human.
+
+191
+00:13:46.377 --> 00:13:48.797
+There is no fixed last day to send the
+draft.
+
+192
+00:13:49.617 --> 00:13:53.097
+The instructor gives you feedback within
+seven days of receiving it.
+
+193
+00:13:53.807 --> 00:13:58.807
+So send your draft early enough to receive
+the feedback, and to make the fixes
+
+194
+00:13:58.807 --> 00:14:00.907
+before the date of the exam session.
+
+195
+00:14:01.497 --> 00:14:05.497
+The deadline for uploading your project
+work is the date of the exam session.
+
+196
+00:14:06.197 --> 00:14:08.245
+The dates of this winter are on the
+screen.
+
+197
+00:14:09.777 --> 00:14:15.857
+Here is an invented plan, for the session
+of Friday the 22nd of January 2027.
+
+198
+00:14:16.477 --> 00:14:19.697
+A student sends the draft on Thursday the
+7th.
+
+199
+00:14:20.117 --> 00:14:24.457
+The feedback takes up to seven days, so it
+arrives by Thursday the 14th.
+
+200
+00:14:24.867 --> 00:14:30.887
+So the student has the days from the 15th
+to the 22nd for the fixes and the upload.
+
+201
+00:14:32.767 --> 00:14:34.567
+Now a second plan, also invented.
+
+202
+00:14:35.307 --> 00:14:37.447
+The draft moves to Friday the 15th.
+
+203
+00:14:37.817 --> 00:14:42.337
+The feedback can take up to seven days, so
+it can arrive on the 22nd:
+
+204
+00:14:42.657 --> 00:14:46.697
+the day of the session. Then the student
+may have no time left for the fixes.
+
+205
+00:14:47.717 --> 00:14:49.098
+Send your draft early enough.
+
+206
+00:14:50.677 --> 00:14:54.257
+How do you plan? Our advice is to go
+backwards.
+
+207
+00:14:55.217 --> 00:14:57.931
+Start from the session: its date is your
+upload deadline.
+
+208
+00:14:58.537 --> 00:15:01.277
+Before it, keep the days you need for the
+fixes.
+
+209
+00:15:02.617 --> 00:15:07.277
+Before those, count seven days for the
+feedback: the longest time.
+
+210
+00:15:07.767 --> 00:15:09.867
+You arrive at the date of your draft.
+
+211
+00:15:11.387 --> 00:15:14.107
+There is no fixed last day: you choose it.
+
+212
+00:15:15.027 --> 00:15:17.847
+Try it now with the session of the 8th of
+February.
+
+213
+00:15:19.707 --> 00:15:26.027
+Two more rules. A draft you sent for one
+session can be used again for a later one.
+
+214
+00:15:26.597 --> 00:15:32.237
+And if you do not complete the pre-assessment,
+the instructor may lower your grade,
+
+215
+00:15:32.237 --> 00:15:33.917
+at the instructor's discretion.
+
+216
+00:15:35.857 --> 00:15:40.217
+To sum up: draft, feedback, fixes, upload.
+
+217
+00:15:41.177 --> 00:15:44.237
+Take the date of your session, and plan
+them backwards.
+
+218
+00:15:45.117 --> 00:15:48.217
+And remember: the feedback takes up to
+seven days.
+
+219
+00:15:49.117 --> 00:15:50.458
+Send your draft early enough.
+
+220
+00:16:02.333 --> 00:16:04.513
+In a module you study with four materials.
+
+221
+00:16:05.373 --> 00:16:06.849
+You already know three of them:
+
+222
+00:16:07.013 --> 00:16:08.773
+only the deep-dive pages are new.
+
+223
+00:16:09.513 --> 00:16:12.373
+The video is made of pills, each with one
+objective.
+
+224
+00:16:13.413 --> 00:16:17.533
+Second, the slides. You read them in full,
+in addition to the video.
+
+225
+00:16:18.433 --> 00:16:21.813
+Third, the deep-dive pages: there are a
+few for each module.
+
+226
+00:16:22.773 --> 00:16:27.833
+Fourth, in some modules, the exercises,
+which you carry out on your own project
+
+227
+00:16:27.833 --> 00:16:28.833
+work.
+
+228
+00:16:30.373 --> 00:16:32.613
+A pill tells you more than the voice does.
+
+229
+00:16:33.313 --> 00:16:35.073
+On the cover you find the objective:
+
+230
+00:16:35.593 --> 00:16:36.926
+what you will be able to do.
+
+231
+00:16:37.843 --> 00:16:42.443
+At the bottom of the screen, under the
+captions, the source line says where the
+
+232
+00:16:42.443 --> 00:16:44.083
+content of the scene comes from.
+
+233
+00:16:44.943 --> 00:16:47.443
+And some scenes have a note, like this
+one.
+
+234
+00:16:47.923 --> 00:16:51.103
+It says, for example, when the data of an
+example is invented.
+
+235
+00:16:53.093 --> 00:16:54.760
+Here is a way to use them together:
+
+236
+00:16:55.253 --> 00:16:58.873
+a suggestion, not a rule. Watch one pill
+at a time.
+
+237
+00:16:59.433 --> 00:17:02.313
+Then check: can you do what its objective
+says?
+
+238
+00:17:02.903 --> 00:17:05.665
+When you have watched the module, read its
+slides in full.
+
+239
+00:17:06.063 --> 00:17:07.663
+Then open the deep-dive pages.
+
+240
+00:17:08.353 --> 00:17:11.273
+Last, do the exercise, if the module has
+one.
+
+241
+00:17:11.873 --> 00:17:14.063
+Its instructions are released with the
+module.
+
+242
+00:17:15.643 --> 00:17:18.383
+In the exercises, you use the tools you
+want.
+
+243
+00:17:18.943 --> 00:17:20.983
+And for each one you keep a proof:
+
+244
+00:17:21.503 --> 00:17:23.163
+something that shows what you did.
+
+245
+00:17:23.713 --> 00:17:25.953
+You keep it in a repository that you
+create:
+
+246
+00:17:26.493 --> 00:17:29.393
+GitHub, a Google Drive folder, or anything
+else.
+
+247
+00:17:30.173 --> 00:17:34.733
+If you want, it can be the same repository
+for the exercises and for your project
+
+248
+00:17:34.733 --> 00:17:35.733
+work.
+
+249
+00:17:37.253 --> 00:17:38.793
+What is a proof? Some examples.
+
+250
+00:17:39.793 --> 00:17:42.745
+For the Learning Agreement, it is your own
+Learning Agreement.
+
+251
+00:17:43.333 --> 00:17:46.913
+When you find open data, it is a log of
+how you used the search tool.
+
+252
+00:17:47.593 --> 00:17:49.974
+When you clean your data, it is a cleaning
+report.
+
+253
+00:17:50.623 --> 00:17:53.004
+When you merge datasets, it is a log of
+the merge.
+
+254
+00:17:53.843 --> 00:17:57.123
+For the accessibility check, it is an
+accessibility report.
+
+255
+00:17:58.153 --> 00:18:01.173
+The instructions of each exercise are
+released with its module.
+
+256
+00:18:03.493 --> 00:18:05.433
+One rule holds for every exercise.
+
+257
+00:18:06.233 --> 00:18:10.033
+Your raw data and your transformations
+must be in your repository.
+
+258
+00:18:11.203 --> 00:18:12.536
+Remember how the exam works:
+
+259
+00:18:12.903 --> 00:18:17.223
+you are evaluated on your project work,
+and on all the work you show you have done
+
+260
+00:18:17.223 --> 00:18:20.123
+during the course. Your proofs are a way
+to show it.
+
+261
+00:18:21.873 --> 00:18:28.433
+To sum up: watch the pills, read the
+slides, open the deep-dive pages, do the
+
+262
+00:18:28.433 --> 00:18:31.613
+exercises. And keep the proof of each one.
+
+263
+00:18:32.163 --> 00:18:34.923
+This is the end of Module 0.
+
+264
+00:18:34.923 --> 00:18:37.483
+The next module is about your project
+work.

@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.320
+In the course materials, the mode, the
+median and the mean are measures of the
+
+2
+00:00:09.320 --> 00:00:12.820
+central tendency: they tell you what a
+typical value is.
+
+3
+00:00:13.460 --> 00:00:15.620
+The mode is the value that occurs most.
+
+4
+00:00:16.340 --> 00:00:20.740
+The mean is the sum of all the values,
+divided by the number of observations.
+
+5
+00:00:21.600 --> 00:00:23.400
+The median is the middle value.
+
+6
+00:00:23.990 --> 00:00:29.570
+The range is different: it goes from the
+lowest value, the minimum, to the highest,
+
+7
+00:00:29.970 --> 00:00:30.970
+the maximum.
+
+8
+00:00:32.970 --> 00:00:36.390
+The course materials work on five rows of
+an imaginary survey:
+
+9
+00:00:37.210 --> 00:00:44.720
+182, 171, 132, 200 and 110 centimetres.
+
+10
+00:00:45.070 --> 00:00:48.710
+The mean adds up the values and divides by
+how many there are.
+
+11
+00:00:49.370 --> 00:00:54.570
+The sum is 795, and 795 divided by 5 is
+159.
+
+12
+00:00:55.820 --> 00:01:01.820
+For the median, put the values in order,
+from 110 to 200, and take the one in the
+
+13
+00:01:01.820 --> 00:01:10.330
+middle: 171. Here the mean, 159, is 12
+centimetres below the median, 171:
+
+14
+00:01:11.190 --> 00:01:13.230
+the two shortest people pull it down.
+
+15
+00:01:14.010 --> 00:01:17.030
+And the range goes from 110 to 200.
+
+16
+00:01:19.120 --> 00:01:22.140
+Now an example of ours, with invented
+numbers:
+
+17
+00:01:22.840 --> 00:01:29.950
+the monthly pay, in euros, of five
+colleagues, between 1,800 and 2,500.
+
+18
+00:01:30.300 --> 00:01:35.720
+The mean is 2,140 and the median is 2,100.
+
+19
+00:01:35.720 --> 00:01:38.180
+They are close, near the middle of the
+five values.
+
+20
+00:01:38.870 --> 00:01:45.150
+Now one of the five, the colleague who
+earned 2,500, becomes a manager, and earns
+
+21
+00:01:45.150 --> 00:01:47.610
+25,000 euros a month.
+
+22
+00:01:48.360 --> 00:01:49.836
+Before you look at the numbers:
+
+23
+00:01:50.040 --> 00:01:53.260
+which one will move, the mean or the
+median?
+
+24
+00:01:54.390 --> 00:02:00.330
+The mean jumps to 6,640, more than twice
+the pay of any of the other four.
+
+25
+00:02:01.070 --> 00:02:06.360
+The median does not move: the value in the
+middle is still 2,100.
+
+26
+00:02:07.960 --> 00:02:14.500
+What does the example show? The mean uses
+every value, so a single extreme value can
+
+27
+00:02:14.500 --> 00:02:16.740
+pull it far away from the typical case.
+
+28
+00:02:17.390 --> 00:02:23.050
+The median only looks at the middle of the
+ordered values, so in our example it did
+
+29
+00:02:23.050 --> 00:02:26.480
+not move at all. So our advice is to
+compute both.
+
+30
+00:02:27.220 --> 00:02:29.780
+If they are far apart, look at the extreme
+values:
+
+31
+00:02:30.620 --> 00:02:32.420
+the pill on outliers is about them.
+
+32
+00:02:33.140 --> 00:02:35.540
+Then tell your reader which summary you
+report.

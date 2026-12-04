@@ -1,0 +1,348 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.860
+Your exam in Data Visualization is a
+single project work.
+
+2
+00:00:09.680 --> 00:00:13.100
+It is individual, and you submit it as a
+PDF.
+
+3
+00:00:14.040 --> 00:00:17.120
+The PDF includes a link to a repository:
+
+4
+00:00:18.140 --> 00:00:21.960
+a GitHub repository, a Drive folder or
+anything else.
+
+5
+00:00:23.160 --> 00:00:26.920
+There, the instructor must be able to
+check how you built the PDF.
+
+6
+00:00:27.800 --> 00:00:33.220
+This pill shows the whole path of the project
+work, from the first question to the
+
+7
+00:00:33.220 --> 00:00:34.220
+submission.
+
+8
+00:00:35.540 --> 00:00:40.040
+In the course materials, you typically start a
+project by asking yourself questions.
+
+9
+00:00:40.980 --> 00:00:44.680
+One of them: what research question should
+your dataset answer?
+
+10
+00:00:45.220 --> 00:00:50.960
+And thus, what variables should the dataset
+contain, so that you can formulate an
+
+11
+00:00:50.960 --> 00:00:56.480
+answer? And how close can you get to the
+ideal dataset?
+
+12
+00:00:56.480 --> 00:01:01.480
+In the course materials, your choices are,
+inevitably, shaped by the data you can
+
+13
+00:01:01.480 --> 00:01:05.720
+get access to. So your question and your
+data go together.
+
+14
+00:01:06.420 --> 00:01:09.960
+In the course rules, Eurostat datasets are
+offered as examples.
+
+15
+00:01:10.860 --> 00:01:15.260
+You are encouraged to look for other data,
+on Eurostat or from other sources.
+
+16
+00:01:17.360 --> 00:01:22.320
+The course follows the path of a data
+story, and your project work can follow it
+
+17
+00:01:22.320 --> 00:01:25.020
+too. Step one is the question:
+
+18
+00:01:25.520 --> 00:01:26.568
+what you want to know.
+
+19
+00:01:27.020 --> 00:01:34.320
+Step two, Find: where your data come from,
+how you verify them, and their licences.
+
+20
+00:01:34.320 --> 00:01:40.360
+Step three, Clean: the quality of the data,
+cleaning them, and documenting what you
+
+21
+00:01:40.360 --> 00:01:45.420
+did. Step four, Analyze: you find the
+story in the data.
+
+22
+00:01:46.420 --> 00:01:49.540
+Step five, Visualize: you design the
+chart.
+
+23
+00:01:50.210 --> 00:01:56.350
+Step six, Present: you tell the story,
+honestly and accessibly.
+
+24
+00:01:56.350 --> 00:02:00.890
+Each step, from Find to Present, has its
+own module in this course.
+
+25
+00:02:02.830 --> 00:02:04.690
+Here is an invented example.
+
+26
+00:02:05.530 --> 00:02:09.310
+In an imaginary town there are four sports
+centres.
+
+27
+00:02:09.310 --> 00:02:14.490
+A student asks: which one has the most
+visits, for each resident of its area?
+
+28
+00:02:15.080 --> 00:02:19.840
+Find: the student needs two datasets, the
+visits and the residents.
+
+29
+00:02:20.840 --> 00:02:23.554
+Each one has a licence, and the student
+takes note of it.
+
+30
+00:02:23.900 --> 00:02:29.180
+Clean: the two files write the centre names in
+different ways, so the student makes
+
+31
+00:02:29.180 --> 00:02:31.580
+them the same, and documents this step.
+
+32
+00:02:32.780 --> 00:02:35.360
+Analyze: the visits are divided by the
+residents.
+
+33
+00:02:36.150 --> 00:02:40.350
+Visualize: the chart has one bar for each
+centre.
+
+34
+00:02:40.350 --> 00:02:46.490
+Present: the title gives the answer to the
+question, and a short text states the two
+
+35
+00:02:46.490 --> 00:02:47.490
+licences.
+
+36
+00:02:49.030 --> 00:02:52.930
+Whatever your question is, the course
+rules ask for these things.
+
+37
+00:02:53.830 --> 00:02:59.230
+First, a link to your repository, with
+your methodology, your raw data and the
+
+38
+00:02:59.230 --> 00:03:00.563
+transformations you applied.
+
+39
+00:03:01.160 --> 00:03:03.040
+Second, the licence of your data.
+
+40
+00:03:03.940 --> 00:03:05.720
+Each source must allow reuse:
+
+41
+00:03:06.600 --> 00:03:09.460
+you must find the licence, and state it in
+your PDF.
+
+42
+00:03:10.220 --> 00:03:14.920
+If the licence does not allow reuse, you
+may use those data only with a clear,
+
+43
+00:03:14.920 --> 00:03:16.587
+written permission from the author.
+
+44
+00:03:17.320 --> 00:03:20.320
+You state it in your PDF, and keep it in
+your repository.
+
+45
+00:03:21.200 --> 00:03:24.540
+Third, a Creative Commons licence for your
+own work.
+
+46
+00:03:25.220 --> 00:03:28.980
+You choose it, but it must be compatible
+with the licence of your data.
+
+47
+00:03:29.800 --> 00:03:32.740
+A wrong licence is an error, and it
+affects the grading.
+
+48
+00:03:33.450 --> 00:03:36.430
+The course template shows the sections
+your PDF must have.
+
+49
+00:03:37.350 --> 00:03:42.070
+And the details of the rules on AI are in
+the module on using AI, and in the
+
+50
+00:03:42.070 --> 00:03:43.070
+Learning Agreement.
+
+51
+00:03:44.670 --> 00:03:50.190
+First comes a draft. The exam follows a
+mandatory process, with a pre-assessment
+
+52
+00:03:50.190 --> 00:03:55.810
+phase: if you register for an exam session, you
+must send a draft of your project
+
+53
+00:03:55.810 --> 00:03:59.840
+work first. The draft is a PDF with the
+link to your repository.
+
+54
+00:04:00.800 --> 00:04:04.020
+You send it on the e-Learning page of the
+exam session.
+
+55
+00:04:04.680 --> 00:04:08.780
+Your repository must be ready with it,
+even if it is not complete.
+
+56
+00:04:09.490 --> 00:04:12.270
+Then the instructor gives you feedback,
+within seven days.
+
+57
+00:04:13.090 --> 00:04:15.042
+There is no fixed last day for the draft:
+
+58
+00:04:15.770 --> 00:04:17.650
+send it early enough to make the fixes.
+
+59
+00:04:18.490 --> 00:04:20.090
+Module 0 shows how to plan it.
+
+60
+00:04:20.630 --> 00:04:23.110
+Third, you adapt the draft to the
+feedback.
+
+61
+00:04:24.270 --> 00:04:27.470
+Fourth, you upload your project work to
+the e-Learning page.
+
+62
+00:04:28.130 --> 00:04:30.330
+The deadline is the date of the exam
+session.
+
+63
+00:04:30.930 --> 00:04:35.710
+If the pre-assessment is not completed, the
+instructor may lower your grade, at the
+
+64
+00:04:35.710 --> 00:04:36.853
+instructor's discretion.
+
+65
+00:04:38.500 --> 00:04:40.440
+To sum up, the path has two parts.
+
+66
+00:04:41.580 --> 00:04:43.104
+First, from a question to a PDF:
+
+67
+00:04:43.740 --> 00:04:49.000
+you find data with a licence that allows
+reuse, clean and analyse them, design your
+
+68
+00:04:49.000 --> 00:04:50.660
+charts, and tell your story.
+
+69
+00:04:51.230 --> 00:04:53.370
+Then, from a draft to the upload:
+
+70
+00:04:54.150 --> 00:04:59.770
+you send the draft, receive feedback, adapt your
+work, and upload it by the date of
+
+71
+00:04:59.770 --> 00:05:03.540
+the exam session. You can start with the
+first step now:
+
+72
+00:05:04.140 --> 00:05:07.100
+write down one question, in one sentence.
+
+73
+00:05:07.700 --> 00:05:09.400
+Keep what shows how you worked:
+
+74
+00:05:09.900 --> 00:05:11.260
+you may have to explain it.

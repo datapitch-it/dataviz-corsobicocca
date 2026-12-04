@@ -1,0 +1,41 @@
+name: Feedback on a course item
+description: Report a problem or a suggestion about one video, slide set, subtitle file or reading.
+title: "[item] "
+labels: ["feedback"]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Item
+      description: Filled in by the link in the index.
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: File
+  - type: input
+    id: time
+    attributes:
+      label: Time or page
+      description: For a video, mm:ss. For slides or a reading, the page or section.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of feedback
+      options:
+        - Error in the content
+        - Audio or voice
+        - Subtitles
+        - Image, chart or layout
+        - Unclear for a student
+        - Broken link
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What did you notice?
+    validations:
+      required: true

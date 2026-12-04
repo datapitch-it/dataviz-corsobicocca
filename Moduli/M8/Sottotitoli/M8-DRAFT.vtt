@@ -1,0 +1,2893 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.340
+In the course materials, a data visualisation
+should portray data with high
+
+2
+00:00:09.340 --> 00:00:13.200
+fidelity, an idea credited to Edward
+Tufte:
+
+3
+00:00:13.200 --> 00:00:16.700
+the drawing should be consistent with the
+numbers it stands for.
+
+4
+00:00:17.230 --> 00:00:23.050
+For example, in a bar chart, the bar for a
+value of two should be half the length of
+
+5
+00:00:23.050 --> 00:00:24.660
+the bar for a value of four.
+
+6
+00:00:25.010 --> 00:00:30.130
+Sometimes charts do not follow this principle
+and, on purpose or not, they mislead
+
+7
+00:00:30.130 --> 00:00:33.090
+the audience. This pill is about axes:
+
+8
+00:00:34.030 --> 00:00:38.190
+truncated axes, irregular ticks, and two
+more traps.
+
+9
+00:00:40.250 --> 00:00:42.930
+Here is an example of ours, with invented
+data:
+
+10
+00:00:43.590 --> 00:00:49.550
+the share of households with fast internet
+in two imaginary towns, Northvale and
+
+11
+00:00:49.550 --> 00:00:54.740
+Southmere. Southmere's bar looks more than
+twice as tall as Northvale's.
+
+12
+00:00:54.740 --> 00:00:59.440
+But look at the y-axis: it starts at 80,
+not at zero.
+
+13
+00:00:59.790 --> 00:01:03.030
+The values are 82 and 85 percent.
+
+14
+00:01:03.030 --> 00:01:06.470
+On this axis the bars show only what is
+above 80:
+
+15
+00:01:06.470 --> 00:01:12.130
+2 points against 5, so one bar is two and
+a half times the other.
+
+16
+00:01:12.730 --> 00:01:16.010
+Now the same bars with the y-axis starting
+at zero.
+
+17
+00:01:16.810 --> 00:01:21.810
+The difference is three points out of more
+than 80, and the bars look almost the
+
+18
+00:01:21.810 --> 00:01:22.810
+same.
+
+19
+00:01:23.810 --> 00:01:25.750
+The rule in the course materials:
+
+20
+00:01:26.450 --> 00:01:31.670
+bar charts should have their y-axis starting at
+zero, because our vision is very
+
+21
+00:01:31.670 --> 00:01:33.410
+sensitive to the area of bars.
+
+22
+00:01:34.150 --> 00:01:39.370
+You saw it in our example: with the axis starting
+at 80, each bar lost almost all of
+
+23
+00:01:39.370 --> 00:01:42.470
+its length. For line charts the issue is
+debatable:
+
+24
+00:01:43.110 --> 00:01:47.130
+a truncated y-axis is generally acceptable,
+depending on the circumstances.
+
+25
+00:01:48.210 --> 00:01:52.350
+The rule always holds when the reader
+compares lengths or heights.
+
+26
+00:01:53.040 --> 00:01:58.920
+And if a detail is not visible on the full
+axis, keep the full-axis chart and put a
+
+27
+00:01:58.920 --> 00:02:03.540
+zoomed-in chart next to it. Later in this
+module, you will see when the rule can be
+
+28
+00:02:03.540 --> 00:02:04.540
+broken.
+
+29
+00:02:05.670 --> 00:02:11.590
+Now the ticks. In the course materials, the same
+space on an axis should correspond
+
+30
+00:02:11.590 --> 00:02:13.770
+to the same interval in the values.
+
+31
+00:02:14.770 --> 00:02:18.670
+Here, an imaginary sports club counts its
+members in seven different years.
+
+32
+00:02:19.370 --> 00:02:25.050
+On this x-axis the seven years sit at the
+same distance from each other, but the
+
+33
+00:02:25.050 --> 00:02:26.750
+time between them is not the same:
+
+34
+00:02:26.750 --> 00:02:33.230
+ten years between 2005 and 2015, then six,
+then one year at a time.
+
+35
+00:02:33.780 --> 00:02:36.380
+So the line looks like steady growth:
+
+36
+00:02:37.000 --> 00:02:38.920
+100 more members at every step.
+
+37
+00:02:39.470 --> 00:02:41.610
+Now each year in its true place.
+
+38
+00:02:42.230 --> 00:02:47.230
+Growth was slow for ten years, then 100
+members a year from 2021.
+
+39
+00:02:48.370 --> 00:02:50.830
+The even spacing hid the change.
+
+40
+00:02:52.800 --> 00:02:55.300
+The course materials show two real cases.
+
+41
+00:02:55.880 --> 00:03:01.500
+In a chart of Covid cases in the U.S., the
+days on the x-axis are not evenly apart,
+
+42
+00:03:02.120 --> 00:03:04.640
+and neither are the values on the y-axis.
+
+43
+00:03:04.990 --> 00:03:07.323
+The result, in the words of the course
+materials:
+
+44
+00:03:07.490 --> 00:03:09.790
+the chart reduces the slope of the trend.
+
+45
+00:03:10.440 --> 00:03:15.540
+The second is a chart by Carl Bergstrom
+and Jevin West on income growth by group.
+
+46
+00:03:16.320 --> 00:03:24.520
+Its x-axis goes from 10 to 90 in steps of
+ten, then 99, 99.9, 99.99.
+
+47
+00:03:24.870 --> 00:03:31.710
+Our reading: the step from 90 to 99 covers
+nine percent of adults; the step from
+
+48
+00:03:31.710 --> 00:03:37.590
+99.9 to 99.99 covers less than a tenth of
+one percent.
+
+49
+00:03:37.590 --> 00:03:40.130
+On the axis, they get the same space.
+
+50
+00:03:42.130 --> 00:03:48.170
+Two more traps. In the course materials, a
+chart of gun deaths in Florida may
+
+51
+00:03:48.170 --> 00:03:51.210
+suggest that the rate dropped after a new
+law was passed.
+
+52
+00:03:51.810 --> 00:03:54.190
+But its y-axis is upside down.
+
+53
+00:03:54.670 --> 00:03:58.590
+The second trap is a secondary y-axis:
+
+54
+00:03:58.590 --> 00:04:01.850
+two time series in different units on one
+chart.
+
+55
+00:04:02.990 --> 00:04:05.530
+Such axes almost never start at zero.
+
+56
+00:04:06.160 --> 00:04:08.680
+Often the author wants to show a
+correlation.
+
+57
+00:04:09.680 --> 00:04:14.760
+Spurious correlations, a website and book
+by Tyler Vigen, shows correlations between
+
+58
+00:04:14.760 --> 00:04:17.740
+many completely unrelated time series.
+
+59
+00:04:18.480 --> 00:04:24.600
+The way out is simple: keep the y-axis the
+right way up, and make two separate
+
+60
+00:04:24.600 --> 00:04:27.720
+charts, side by side or one on top of the
+other.
+
+61
+00:04:29.500 --> 00:04:34.060
+To sum up, here are four checks of ours,
+built on the rules you have just seen.
+
+62
+00:04:35.120 --> 00:04:40.180
+First, bars start at zero, or a zoomed-in
+chart sits next to the full one.
+
+63
+00:04:40.670 --> 00:04:46.150
+Second, the ticks are even: the same space
+on the axis means the same interval in
+
+64
+00:04:46.150 --> 00:04:47.770
+the values, also for dates.
+
+65
+00:04:48.440 --> 00:04:51.860
+Third, the y-axis is the right way up.
+
+66
+00:04:52.960 --> 00:04:54.860
+Fourth, one y-axis per chart:
+
+67
+00:04:55.620 --> 00:04:57.560
+if you have two units, make two charts.
+
+68
+00:05:09.500 --> 00:05:13.820
+In the course materials, there is nothing
+wrong with a pie chart used well.
+
+69
+00:05:14.580 --> 00:05:17.247
+The problem is that pies are often used
+inappropriately.
+
+70
+00:05:18.380 --> 00:05:23.390
+Here are the common mistakes. First, the
+slices do not add up to 100 percent:
+
+71
+00:05:23.390 --> 00:05:27.550
+a pie shows how a meaningful whole breaks
+down into its parts.
+
+72
+00:05:28.290 --> 00:05:31.730
+Second, the chart asks for an accurate
+comparison of the slices.
+
+73
+00:05:32.730 --> 00:05:35.492
+Humans are not good at this task: try a
+bar chart instead.
+
+74
+00:05:36.100 --> 00:05:38.660
+Third, too many slices. Keep them few:
+
+75
+00:05:39.300 --> 00:05:43.580
+one part of the course materials calls
+more than three slices a mistake; another
+
+76
+00:05:43.580 --> 00:05:45.260
+says five or six at most.
+
+77
+00:05:45.960 --> 00:05:51.500
+And two more: a 3D pie, and a series of
+pies that readers are expected to compare.
+
+78
+00:05:52.340 --> 00:05:54.120
+Again, opt for bar charts.
+
+79
+00:05:56.070 --> 00:06:00.850
+When does a pie work? In the course materials,
+pie charts work well to show a total
+
+80
+00:06:00.850 --> 00:06:03.290
+and its shares, with only a few
+categories.
+
+81
+00:06:04.330 --> 00:06:07.330
+Here is an example of ours, with invented
+data.
+
+82
+00:06:07.980 --> 00:06:10.361
+How the students of an imaginary school
+get there:
+
+83
+00:06:11.080 --> 00:06:15.020
+four parts that add up to 100 percent, a
+meaningful whole.
+
+84
+00:06:15.480 --> 00:06:21.040
+Four slices stay within five or six, and
+in Module 3 you saw a four-part pie used
+
+85
+00:06:21.040 --> 00:06:23.570
+well. Three tips from the course
+materials.
+
+86
+00:06:24.330 --> 00:06:27.530
+Sort the values clockwise, according to
+your message:
+
+87
+00:06:28.130 --> 00:06:31.390
+here from the bus, almost half, down to
+the car.
+
+88
+00:06:31.950 --> 00:06:33.670
+Keep the labels close to the pie.
+
+89
+00:06:33.670 --> 00:06:39.510
+And use colour wisely, or one colour only
+if every slice has its label.
+
+90
+00:06:40.190 --> 00:06:42.990
+Labels also help readers who do not see
+colours well.
+
+91
+00:06:44.790 --> 00:06:47.670
+Now a harder pie, again with invented
+data:
+
+92
+00:06:48.130 --> 00:06:51.450
+the favourite lunch spot of the staff in
+an imaginary office.
+
+93
+00:06:52.230 --> 00:06:54.370
+Five slices, all of similar size.
+
+94
+00:06:54.970 --> 00:06:57.950
+Try it: which is bigger, the café or the
+deli?
+
+95
+00:06:58.490 --> 00:07:00.300
+Pause the video if you need more time.
+
+96
+00:07:00.500 --> 00:07:05.560
+It is hard to say. In the course materials, we
+compare lengths easily, but most of
+
+97
+00:07:05.560 --> 00:07:10.040
+us cannot judge angles and areas well,
+especially when the values are similar.
+
+98
+00:07:11.980 --> 00:07:14.313
+The course materials suggest a bar chart
+instead.
+
+99
+00:07:15.080 --> 00:07:19.360
+Here are the same five values, sorted from
+the largest, and the bars start at zero.
+
+100
+00:07:19.980 --> 00:07:22.460
+Now the answer is easy, even without
+numbers:
+
+101
+00:07:23.140 --> 00:07:25.420
+the café bar is taller than the deli bar.
+
+102
+00:07:25.940 --> 00:07:28.900
+The values are 21 and 19 percent.
+
+103
+00:07:30.500 --> 00:07:34.880
+Now maps. In the course materials, every
+map is a projection:
+
+104
+00:07:35.820 --> 00:07:39.900
+there is no other way to draw a three-
+dimensional object on a flat surface.
+
+105
+00:07:40.780 --> 00:07:46.780
+So your map is not an accurate picture of
+reality, but the result of a choice made
+
+106
+00:07:46.780 --> 00:07:48.620
+by you, or by your software.
+
+107
+00:07:49.320 --> 00:07:54.500
+Every map distorts how big or small some
+countries look, compared with their real
+
+108
+00:07:54.500 --> 00:08:00.660
+size. And, often for cultural reasons, it
+puts some countries in the centre and
+
+109
+00:08:00.660 --> 00:08:01.803
+others in the periphery.
+
+110
+00:08:02.440 --> 00:08:05.320
+The course materials show two examples of
+other choices:
+
+111
+00:08:06.200 --> 00:08:10.280
+the Peters projection, and a world map
+centred on the Pacific Ocean.
+
+112
+00:08:10.950 --> 00:08:15.130
+Be informed about the projection you use,
+and tell your audience about it.
+
+113
+00:08:16.130 --> 00:08:20.370
+And one last check: many world maps on the
+web forget New Zealand.
+
+114
+00:08:21.030 --> 00:08:22.220
+Make sure yours does not.
+
+115
+00:08:22.750 --> 00:08:26.090
+You saw another way a map can mislead in
+Module 3:
+
+116
+00:08:26.870 --> 00:08:31.070
+on a choropleth map, larger regions look
+more important than smaller ones.
+
+117
+00:08:32.970 --> 00:08:36.110
+To judge a pie, ask three questions of
+ours.
+
+118
+00:08:36.950 --> 00:08:38.810
+Do the slices make a meaningful whole?
+
+119
+00:08:39.530 --> 00:08:42.350
+Are they few, with values that are not too
+similar?
+
+120
+00:08:42.980 --> 00:08:45.040
+And would a bar chart compare them better?
+
+121
+00:08:45.840 --> 00:08:47.983
+You saw the basics of pie charts in Module
+3.
+
+122
+00:08:48.480 --> 00:08:53.660
+To judge a map: which projection is it,
+and what does it put in the centre?
+
+123
+00:08:53.660 --> 00:08:57.460
+Do you tell your audience? Do big regions
+catch the eye?
+
+124
+00:08:58.080 --> 00:08:59.620
+And is every place there?
+
+125
+00:09:00.170 --> 00:09:02.010
+Ask these questions before you publish.
+
+126
+00:09:13.967 --> 00:09:17.287
+In the course materials, any visualisation
+is a model.
+
+127
+00:09:18.307 --> 00:09:23.327
+Good models abstract reality while keeping
+its essence, and some models are better
+
+128
+00:09:23.327 --> 00:09:27.347
+than others. Some people build bad models
+on purpose, to mislead.
+
+129
+00:09:28.147 --> 00:09:33.187
+But more often a faulty model comes from a
+well-meaning designer who did not pay
+
+130
+00:09:33.187 --> 00:09:34.235
+attention to the data.
+
+131
+00:09:34.797 --> 00:09:37.337
+Charts can lie in three ways:
+
+132
+00:09:38.017 --> 00:09:44.097
+by poor design, which you saw with axes earlier in
+this module; by dubious data; and
+
+133
+00:09:44.097 --> 00:09:46.057
+by suggesting misleading patterns.
+
+134
+00:09:46.877 --> 00:09:48.737
+This pill is about the last two.
+
+135
+00:09:49.267 --> 00:09:54.007
+How Charts Lie is also the title of a book
+by Alberto Cairo, among the further
+
+136
+00:09:54.007 --> 00:09:55.578
+readings of the course materials.
+
+137
+00:09:57.437 --> 00:10:02.857
+Dubious data first. In the course materials, a
+chart must encode the data accurately
+
+138
+00:10:02.857 --> 00:10:07.257
+and in proportion, but the data themselves
+must also be reliable.
+
+139
+00:10:08.117 --> 00:10:11.677
+So ask three questions. Where did the data
+come from?
+
+140
+00:10:12.037 --> 00:10:13.608
+Does the source look trustworthy?
+
+141
+00:10:14.457 --> 00:10:18.017
+And how can you assess the quality of the
+information you are shown?
+
+142
+00:10:18.677 --> 00:10:21.457
+You checked your own sources in Module 4.
+
+143
+00:10:22.297 --> 00:10:25.057
+Here the same questions apply to the
+charts you read.
+
+144
+00:10:26.877 --> 00:10:31.157
+The course materials describe a chart where the
+absolute number of traffic deaths
+
+145
+00:10:31.157 --> 00:10:34.617
+makes one American state look less safe
+for driving.
+
+146
+00:10:34.617 --> 00:10:40.137
+Here is the same idea with invented data,
+for three imaginary regions.
+
+147
+00:10:40.807 --> 00:10:44.887
+In absolute numbers, Region A has the most
+road deaths in a year:
+
+148
+00:10:44.887 --> 00:10:48.307
+2,400, against 900 and 600.
+
+149
+00:10:49.057 --> 00:10:51.597
+But Region A also has far more vehicles:
+
+150
+00:10:51.597 --> 00:10:57.217
+four million, against one million in B and
+1.2 million in C.
+
+151
+00:10:58.557 --> 00:11:02.957
+Absolute numbers are relevant, but you need to
+control them, with a relative value.
+
+152
+00:11:03.527 --> 00:11:05.847
+Here are the deaths per 100,000 vehicles.
+
+153
+00:11:06.847 --> 00:11:12.907
+Region B is now the least safe, with 90;
+Region A has 60, and Region C 50.
+
+154
+00:11:13.527 --> 00:11:16.167
+You computed rates like this in Module 6.
+
+155
+00:11:17.067 --> 00:11:21.197
+Even better, say the course materials,
+would be deaths per miles travelled.
+
+156
+00:11:22.797 --> 00:11:27.857
+Now misleading patterns. In the course
+materials, good charts reveal what may go
+
+157
+00:11:27.857 --> 00:11:33.457
+unnoticed, but charts can also trick us into
+seeing patterns that are meaningless or
+
+158
+00:11:33.457 --> 00:11:34.457
+misleading.
+
+159
+00:11:34.487 --> 00:11:39.667
+The course materials show a chart of countries,
+with cigarettes smoked per person
+
+160
+00:11:39.667 --> 00:11:43.847
+and life expectancy. Here is an invented
+version:
+
+161
+00:11:43.847 --> 00:11:45.727
+nine imaginary countries.
+
+162
+00:11:46.817 --> 00:11:51.497
+Together, the points rise: where people
+smoke more, they seem to live longer.
+
+163
+00:11:52.337 --> 00:11:54.277
+Now mark each country by income:
+
+164
+00:11:55.217 --> 00:11:58.397
+high, middle and low. Our reading:
+
+165
+00:11:59.237 --> 00:12:01.517
+inside each group, the points do not rise.
+
+166
+00:12:02.477 --> 00:12:05.957
+Life expectancy stays almost the same,
+while cigarettes grow.
+
+167
+00:12:06.557 --> 00:12:09.057
+The pattern came from mixing three groups.
+
+168
+00:12:09.857 --> 00:12:14.417
+In our invented data, the richer countries
+are the ones that both smoke more and
+
+169
+00:12:14.417 --> 00:12:18.997
+live longer. The course materials split
+the real chart in the same way.
+
+170
+00:12:20.727 --> 00:12:22.567
+Why do such charts work on us?
+
+171
+00:12:23.367 --> 00:12:26.987
+In the course materials, humans save
+cognitive energy:
+
+172
+00:12:27.827 --> 00:12:29.947
+we can reason, but we also take shortcuts.
+
+173
+00:12:31.187 --> 00:12:34.227
+Cognitive biases leave us vulnerable to
+bad charts.
+
+174
+00:12:34.977 --> 00:12:40.177
+Patternicity is the tendency to see interesting
+patterns, whether or not they are
+
+175
+00:12:40.177 --> 00:12:42.637
+real, like the rising cloud of points.
+
+176
+00:12:43.637 --> 00:12:48.417
+Narrative bias explains those patterns
+with a larger, coherent story.
+
+177
+00:12:49.017 --> 00:12:54.497
+Confirmation bias is seeking or reading evidence
+in ways that favour what we already
+
+178
+00:12:54.497 --> 00:12:57.617
+believe. The answer in the course
+materials:
+
+179
+00:12:57.617 --> 00:13:04.957
+be clear, not simple. Clarifying often means
+adding information, not removing it, as
+
+180
+00:13:04.957 --> 00:13:06.697
+the income groups did in our example.
+
+181
+00:13:18.633 --> 00:13:20.273
+Your data are rarely perfect.
+
+182
+00:13:21.113 --> 00:13:24.053
+Your analysis may give estimates with
+margins of error.
+
+183
+00:13:24.893 --> 00:13:28.933
+As you saw in Module 5, a dataset often
+has missing values.
+
+184
+00:13:29.973 --> 00:13:32.453
+And predictions may differ under several
+scenarios.
+
+185
+00:13:33.503 --> 00:13:37.463
+In the course materials, when you plot the
+data you can give a voice to these
+
+186
+00:13:37.463 --> 00:13:43.423
+nuances. You are not dealing with some absolute
+truth, but with measurements of the
+
+187
+00:13:43.423 --> 00:13:45.903
+world that come with a certain level of
+blur.
+
+188
+00:13:46.533 --> 00:13:51.293
+Showing that blur is a way to be honest
+and transparent about your work.
+
+189
+00:13:52.273 --> 00:13:54.533
+How you do it depends on your data.
+
+190
+00:13:55.393 --> 00:13:57.441
+Here are three strategies, for
+inspiration.
+
+191
+00:13:59.883 --> 00:14:03.243
+A chart by Bloomberg in the course
+materials uses a band:
+
+192
+00:14:03.743 --> 00:14:07.703
+where temperatures fall in 95 percent of
+climate simulations.
+
+193
+00:14:08.783 --> 00:14:10.943
+In our reading, it shows inaccuracy.
+
+194
+00:14:11.783 --> 00:14:13.823
+Let's try a band with invented data.
+
+195
+00:14:14.913 --> 00:14:18.693
+A yearly survey estimates the share of
+residents who cycle to work:
+
+196
+00:14:18.693 --> 00:14:24.373
+from 10 percent in 2019 to 17 in 2025.
+
+197
+00:14:25.483 --> 00:14:27.703
+Each estimate has a margin of error.
+
+198
+00:14:28.563 --> 00:14:31.723
+The course materials call it the range of
+likely values:
+
+199
+00:14:32.643 --> 00:14:35.163
+here, two points above and two points
+below.
+
+200
+00:14:35.783 --> 00:14:42.003
+Joined from year to year, the two outer
+lines, Upper and Lower, draw a band.
+
+201
+00:14:42.823 --> 00:14:46.543
+You saw the range of likely values of a
+single estimate in Module 3.
+
+202
+00:14:47.243 --> 00:14:51.183
+Now look at 2022: the estimate drops by
+one point.
+
+203
+00:14:52.003 --> 00:14:58.563
+The range of 2021 goes from 11 to 15, the
+range of 2022 from 10 to 14.
+
+204
+00:14:59.543 --> 00:15:03.203
+The two ranges overlap, so the drop might
+be due to chance.
+
+205
+00:15:04.183 --> 00:15:06.103
+The band lets your reader see it.
+
+206
+00:15:07.903 --> 00:15:13.523
+In a chart by The New York Times in the
+course materials, a blank strip marks a
+
+207
+00:15:13.523 --> 00:15:17.823
+cancelled hockey season. Here is the same
+idea with invented numbers:
+
+208
+00:15:18.543 --> 00:15:24.013
+players from abroad in an imaginary
+football league, from 20 to 32 percent.
+
+209
+00:15:24.363 --> 00:15:28.803
+The line looks complete. But there is no
+point for 2020:
+
+210
+00:15:29.543 --> 00:15:34.863
+that season was cancelled, and the line
+simply jumps from 2019 to 2021.
+
+211
+00:15:35.583 --> 00:15:37.488
+A reader would think the data are there.
+
+212
+00:15:38.163 --> 00:15:40.283
+So break the line, and say why:
+
+213
+00:15:40.763 --> 00:15:44.863
+season cancelled. Now the chart is honest
+about what it does not know.
+
+214
+00:15:46.623 --> 00:15:52.663
+Last, multiple outcomes. In our reading, a
+chart by The Guardian in the course
+
+215
+00:15:52.663 --> 00:15:58.183
+materials fans out many projections of
+global temperature, with their average.
+
+216
+00:15:58.953 --> 00:16:02.433
+Here, with invented data, an imaginary
+town:
+
+217
+00:16:03.073 --> 00:16:09.833
+its population grew from 50 thousand in
+2015 to 58 thousand in 2025.
+
+218
+00:16:10.593 --> 00:16:18.673
+What comes next? Five models give five
+projections to 2035, from 57 thousand to 70
+
+219
+00:16:18.673 --> 00:16:22.733
+thousand. You can add their average, 63
+thousand.
+
+220
+00:16:22.733 --> 00:16:28.273
+But keep the fan: a single line would hide
+how far apart the projections are.
+
+221
+00:16:30.023 --> 00:16:32.423
+Our advice, built on the three examples.
+
+222
+00:16:33.343 --> 00:16:36.463
+With estimates, show the range of likely
+values.
+
+223
+00:16:37.223 --> 00:16:40.223
+With missing data, break the line and say
+why.
+
+224
+00:16:40.803 --> 00:16:44.743
+With several scenarios, show the fan, not
+only the average.
+
+225
+00:16:45.603 --> 00:16:48.963
+And say it in words, too, also in the
+alternative text:
+
+226
+00:16:50.023 --> 00:16:52.463
+tell your audience what your chart does
+not know.
+
+227
+00:17:04.267 --> 00:17:08.967
+In the course materials, your data visualisation
+might be about numbers, but the
+
+228
+00:17:08.967 --> 00:17:11.867
+story it tells will probably have a human
+component.
+
+229
+00:17:12.667 --> 00:17:17.867
+So balance numbers and statistics with
+human stories that create empathic
+
+230
+00:17:17.867 --> 00:17:22.387
+connections. Contextualise the numbers and
+make them relatable.
+
+231
+00:17:23.067 --> 00:17:25.867
+Interview people, make phone calls, quote
+them.
+
+232
+00:17:26.407 --> 00:17:32.207
+Document in more depth some specific stories you
+find in the dataset, with words,
+
+233
+00:17:32.227 --> 00:17:34.627
+emotions, photos and videos.
+
+234
+00:17:35.347 --> 00:17:37.204
+And whatever else works for your story.
+
+235
+00:17:38.127 --> 00:17:39.727
+This pill is about the first point:
+
+236
+00:17:39.767 --> 00:17:43.427
+making very large or very small numbers
+relatable.
+
+237
+00:17:45.267 --> 00:17:47.667
+Here is an example of ours, with invented
+data:
+
+238
+00:17:48.287 --> 00:17:51.127
+an imaginary region of four million
+people.
+
+239
+00:17:51.667 --> 00:17:55.107
+Its libraries cost 60 million euros a
+year:
+
+240
+00:17:55.747 --> 00:17:57.427
+a number too big to picture.
+
+241
+00:17:58.327 --> 00:18:00.107
+The last column makes it relatable.
+
+242
+00:18:00.727 --> 00:18:02.887
+First move: divide by the people.
+
+243
+00:18:03.807 --> 00:18:10.027
+60 million euros for four million
+residents is 15 euros a resident, a year.
+
+244
+00:18:10.667 --> 00:18:16.507
+It is a rate, as in Module 6, and the relative
+value you saw earlier in this module.
+
+245
+00:18:17.227 --> 00:18:19.547
+Second move, for very small numbers:
+
+246
+00:18:19.547 --> 00:18:24.087
+one in N. The region has 800 centenarians:
+
+247
+00:18:24.087 --> 00:18:27.247
+0.02 percent of the residents.
+
+248
+00:18:27.247 --> 00:18:31.217
+Said another way, one resident in 5,000.
+
+249
+00:18:31.567 --> 00:18:35.307
+The course materials do the same in an
+example with fictional data:
+
+250
+00:18:36.067 --> 00:18:42.547
+a probability of 0.01 percent is also
+given as roughly 1 out of every 10,000
+
+251
+00:18:42.547 --> 00:18:45.167
+children. Third move: the reader's time.
+
+252
+00:18:46.007 --> 00:18:48.567
+The libraries lend 24 million books a
+year:
+
+253
+00:18:49.127 --> 00:18:51.707
+that is about 46 books every minute.
+
+254
+00:18:52.307 --> 00:18:56.347
+In the course materials, a page of The
+Washington Post uses this idea:
+
+255
+00:18:56.967 --> 00:19:01.067
+a sentence counts the people leaving their
+country since you started reading.
+
+256
+00:19:01.067 --> 00:19:03.867
+Our row does the same, per minute.
+
+257
+00:19:05.687 --> 00:19:07.547
+Your turn, with invented numbers.
+
+258
+00:19:08.347 --> 00:19:13.747
+A town of 30,000 people spends 1,200,000
+euros a year on its parks.
+
+259
+00:19:14.607 --> 00:19:17.047
+Pause the video and work it out per
+resident.
+
+260
+00:19:17.697 --> 00:19:23.357
+1,200,000 divided by 30,000 is 40 euros a
+resident, a year.
+
+261
+00:19:23.867 --> 00:19:26.527
+The same town has 15 centenarians.
+
+262
+00:19:27.387 --> 00:19:29.527
+Pause again: one resident in how many?
+
+263
+00:19:29.527 --> 00:19:36.077
+30,000 divided by 15 is 2,000, so one
+resident in 2,000.
+
+264
+00:19:37.677 --> 00:19:42.097
+Our advice, in four steps. Divide by the
+people or the units involved.
+
+265
+00:19:42.937 --> 00:19:46.297
+For very small shares, say one in N.
+
+266
+00:19:46.977 --> 00:19:49.477
+Bring big totals to the reader's time.
+
+267
+00:19:50.417 --> 00:19:55.017
+And keep the raw number next to the relatable
+one, so your reader can check the
+
+268
+00:19:55.017 --> 00:20:00.227
+arithmetic. Then, where you can, add a
+human story from your data:
+
+269
+00:20:00.827 --> 00:20:02.527
+a person behind the number.
+
+270
+00:20:14.333 --> 00:20:19.133
+In the course materials, designing for an
+audience means that you always account for
+
+271
+00:20:19.133 --> 00:20:23.113
+other people's way of perceiving and
+making sense of the world.
+
+272
+00:20:23.863 --> 00:20:28.863
+So be mindful to design charts that are
+colour-blind friendly, and add alternative
+
+273
+00:20:28.863 --> 00:20:31.403
+text and descriptions for screen readers.
+
+274
+00:20:32.293 --> 00:20:34.473
+Add legends, annotations and references.
+
+275
+00:20:35.413 --> 00:20:37.733
+And consider socio-cultural factors:
+
+276
+00:20:38.473 --> 00:20:42.813
+the reading direction, the meaning of
+colours in different cultures, respectful
+
+277
+00:20:42.813 --> 00:20:43.813
+icons.
+
+278
+00:20:44.543 --> 00:20:50.203
+This pill turns the first two points into
+checks you can run on your own charts, and
+
+279
+00:20:50.203 --> 00:20:54.883
+adds a third check from the guidelines for
+web content: contrast.
+
+280
+00:20:56.993 --> 00:21:01.273
+In the course materials, the eye has three
+kinds of cones, which perceive blue,
+
+281
+00:21:02.193 --> 00:21:06.903
+green and red. When people lose some of
+these cones, they become colour-blind.
+
+282
+00:21:07.253 --> 00:21:10.593
+The most common forms make it impossible
+to distinguish red and green.
+
+283
+00:21:11.653 --> 00:21:17.733
+The Web Content Accessibility Guidelines
+of the W3C, WCAG, say it simply:
+
+284
+00:21:18.513 --> 00:21:21.493
+not everyone sees colours, or sees them
+the same way.
+
+285
+00:21:23.253 --> 00:21:25.893
+Here is a chart of ours, with invented
+data:
+
+286
+00:21:26.553 --> 00:21:33.673
+the share of homes with solar panels in
+two imaginary towns, from 2019 to 2025.
+
+287
+00:21:34.273 --> 00:21:39.453
+Lakeside grows from 5 to 20 percent,
+Hillside only from 2 to 6.
+
+288
+00:21:40.373 --> 00:21:43.453
+Can every reader read it? Let's check it
+in three steps:
+
+289
+00:21:44.453 --> 00:21:46.713
+contrast, colour, and alternative text.
+
+290
+00:21:47.423 --> 00:21:50.143
+Each town has its own colour, on its
+points.
+
+291
+00:21:50.963 --> 00:21:56.023
+It also has its own shape, circles or squares,
+and its name right next to its line.
+
+292
+00:21:56.823 --> 00:21:59.585
+So colour is not the only way to tell the
+two towns apart.
+
+293
+00:22:00.233 --> 00:22:02.773
+For the first check, list the pairs on
+this chart:
+
+294
+00:22:03.213 --> 00:22:08.653
+the blue circles, the ochre squares, the
+grey lines and the text, each against the
+
+295
+00:22:08.653 --> 00:22:12.933
+colour next to it. Here, that is mostly
+the white background, and the line under
+
+296
+00:22:12.933 --> 00:22:13.933
+each point.
+
+297
+00:22:15.193 --> 00:22:19.193
+First check: contrast. List the pairs of
+colours in your chart:
+
+298
+00:22:19.713 --> 00:22:25.013
+the text, the lines and the shapes, each against
+the colours next to it, as you just
+
+299
+00:22:25.013 --> 00:22:28.663
+did for ours. Then enter each pair in a
+contrast checker.
+
+300
+00:22:29.303 --> 00:22:34.623
+The WebAIM Contrast Checker, for example,
+takes the two colours as hexadecimal
+
+301
+00:22:34.623 --> 00:22:39.443
+codes, and its colour picker has an eye
+dropper that reads a colour from your
+
+302
+00:22:39.443 --> 00:22:45.823
+screen. It gives a result for normal text,
+large text and graphical objects.
+
+303
+00:22:46.583 --> 00:22:54.923
+Compare with WCAG: at least 4.5 to 1 for text, and
+3 to 1 for large text and for the
+
+304
+00:22:54.923 --> 00:22:58.503
+parts of a chart you need to understand
+it, such as each line.
+
+305
+00:22:59.073 --> 00:23:03.573
+Large text means 18 points, or 14 points
+in bold.
+
+306
+00:23:04.453 --> 00:23:06.153
+And the ratio is not rounded:
+
+307
+00:23:06.153 --> 00:23:11.273
+4.499 to 1 does not meet 4.5 to 1.
+
+308
+00:23:11.813 --> 00:23:15.653
+These thresholds come from guidelines
+written for web content.
+
+309
+00:23:16.673 --> 00:23:20.513
+In this course, use them as a reference
+for your charts, not as a rule.
+
+310
+00:23:22.293 --> 00:23:24.513
+Second check: colour-blind safety.
+
+311
+00:23:25.653 --> 00:23:31.493
+First, as WCAG asks, colour is never the
+only visual way to convey information:
+
+312
+00:23:32.013 --> 00:23:34.713
+add a shape or a label, as our chart does.
+
+313
+00:23:35.283 --> 00:23:40.423
+Then, avoid red against green, the pair
+that the most common forms of
+
+314
+00:23:40.423 --> 00:23:42.123
+colour-blindness cannot tell apart.
+
+315
+00:23:43.083 --> 00:23:47.623
+An article by Knight Lab, linked in the
+course materials, warns about the usual
+
+316
+00:23:47.623 --> 00:23:50.343
+green for positive and red for negative.
+
+317
+00:23:51.063 --> 00:23:53.623
+Pick a palette that is colour-blind safe.
+
+318
+00:23:54.403 --> 00:23:57.223
+As in Module 7, start from ColorBrewer:
+
+319
+00:23:57.223 --> 00:24:00.890
+the Knight Lab article says it gives you
+palettes that are colour-blind safe.
+
+320
+00:24:01.743 --> 00:24:05.243
+Sometimes a single hue, lighter and
+darker, is enough.
+
+321
+00:24:05.943 --> 00:24:08.463
+And check your work before you publish.
+
+322
+00:24:08.463 --> 00:24:12.763
+Datawrapper, which you met in Module 7,
+lets you check your chart for
+
+323
+00:24:12.763 --> 00:24:13.813
+colour-blindness.
+
+324
+00:24:15.413 --> 00:24:17.633
+Third check: alternative text.
+
+325
+00:24:18.633 --> 00:24:22.913
+For charts, the W3C asks for a text
+alternative in two parts.
+
+326
+00:24:23.593 --> 00:24:28.813
+The short description identifies the image
+and, where needed, says where the long
+
+327
+00:24:28.813 --> 00:24:34.073
+description is. Ours names the chart and
+its years, and says that the details are
+
+328
+00:24:34.073 --> 00:24:38.353
+below. The long description gives the
+essential information in words.
+
+329
+00:24:38.913 --> 00:24:44.833
+For our chart: the values at the start and
+at the end, and the gap that grows from 3
+
+330
+00:24:44.833 --> 00:24:46.033
+to 14 points.
+
+331
+00:24:46.763 --> 00:24:51.283
+Make the long description available to
+everyone, not only to screen readers.
+
+332
+00:24:52.243 --> 00:24:54.483
+And summarise the chart in your text, too.
+
+333
+00:24:56.283 --> 00:24:59.723
+Before you publish, run the three checks
+on every chart.
+
+334
+00:25:00.323 --> 00:25:06.363
+Contrast: the text, the lines and the shapes
+against the colours next to them, with
+
+335
+00:25:06.363 --> 00:25:14.023
+a checker. Colour: never the only way to
+read the chart, no red against green, and
+
+336
+00:25:14.023 --> 00:25:15.363
+colour-blind safe palette.
+
+337
+00:25:16.083 --> 00:25:21.403
+Alternative text: a short description that
+names the chart, and a long description
+
+338
+00:25:21.403 --> 00:25:23.423
+that every reader can find.
+
+339
+00:25:35.300 --> 00:25:37.900
+You have analysed your data, and you found
+something.
+
+340
+00:25:38.680 --> 00:25:42.540
+Now you want to present your results to an
+audience. Where do you start?
+
+341
+00:25:43.150 --> 00:25:49.170
+The course materials say: before you start
+designing, reflect on the goals of your
+
+342
+00:25:49.170 --> 00:25:53.650
+work, on what each chart must communicate,
+and on its function.
+
+343
+00:25:54.360 --> 00:25:58.440
+Only then will you have the tools to
+develop good visual strategies.
+
+344
+00:25:59.740 --> 00:26:03.980
+In this pill, you turn those reflections
+into a short written plan:
+
+345
+00:26:04.680 --> 00:26:05.700
+a communication plan.
+
+346
+00:26:07.460 --> 00:26:11.100
+In Module 3 you met this idea from the
+course materials:
+
+347
+00:26:12.220 --> 00:26:17.480
+if we don't provide a clear story ourselves,
+then our audience will make one up.
+
+348
+00:26:18.040 --> 00:26:23.440
+The course materials add that a story makes
+information understandable, memorable
+
+349
+00:26:24.380 --> 00:26:29.460
+and interesting. So your plan starts from
+the story you want to tell.
+
+350
+00:26:31.240 --> 00:26:35.560
+Here is the plan. Its six parts are a
+proposal of this course:
+
+351
+00:26:36.080 --> 00:26:40.200
+the course materials give the questions,
+and we put them in an order.
+
+352
+00:26:40.760 --> 00:26:46.420
+First, your audience: who will read your
+work, what they know already, and where
+
+353
+00:26:46.420 --> 00:26:49.300
+they will read it. Module 7 gave you the
+questions.
+
+354
+00:26:50.760 --> 00:26:54.240
+Second, your message: your main insight,
+in one sentence.
+
+355
+00:26:55.000 --> 00:26:58.480
+Third, the first seconds. The course
+materials ask:
+
+356
+00:26:58.980 --> 00:27:02.320
+what should readers learn within the first
+few seconds?
+
+357
+00:27:02.960 --> 00:27:05.400
+Your title and your colour carry it.
+
+358
+00:27:06.420 --> 00:27:10.160
+Fourth, the order of your story, and the
+job of each chart.
+
+359
+00:27:10.820 --> 00:27:17.100
+Fifth, the deeper layers: annotations for
+those who dig in, then footnotes for even
+
+360
+00:27:17.100 --> 00:27:21.740
+deeper information. Sixth, the form of
+your output:
+
+361
+00:27:21.740 --> 00:27:24.000
+the next pill is about it.
+
+362
+00:27:25.740 --> 00:27:28.520
+Let's fill in the plan with an example of
+ours:
+
+363
+00:27:29.100 --> 00:27:32.480
+the invented bike-sharing data of Almera,
+from Module 6.
+
+364
+00:27:33.320 --> 00:27:35.720
+Our audience is the transport office of
+the town.
+
+365
+00:27:36.300 --> 00:27:41.900
+As in Module 7, they know the data and need them
+to decide, so they will read every
+
+366
+00:27:41.900 --> 00:27:42.920
+layer of your work.
+
+367
+00:27:43.500 --> 00:27:45.320
+Our message, in one sentence:
+
+368
+00:27:45.980 --> 00:27:49.940
+most rentals happen in the South, and Rail
+Station leads it.
+
+369
+00:27:50.460 --> 00:27:54.520
+On screen, in short: the South, led by
+Rail Station.
+
+370
+00:27:55.200 --> 00:27:58.180
+In the first seconds, the title says that
+message.
+
+371
+00:27:58.920 --> 00:28:03.800
+Then the order: all the districts first,
+then the stations of the South, then why
+
+372
+00:28:03.800 --> 00:28:05.640
+Rail Station is so busy.
+
+373
+00:28:06.290 --> 00:28:11.510
+For the deeper layers: an annotation for
+those who dig in, then a footnote with the
+
+374
+00:28:11.510 --> 00:28:14.170
+why and the data. The form is still open:
+
+375
+00:28:14.690 --> 00:28:16.166
+you choose it in the next pill.
+
+376
+00:28:17.990 --> 00:28:23.310
+Here is the plan at work. The first chart
+shows all the districts, and its title
+
+377
+00:28:23.310 --> 00:28:26.030
+already states the message, in plain
+words.
+
+378
+00:28:26.690 --> 00:28:28.730
+The course materials say why:
+
+379
+00:28:28.730 --> 00:28:33.350
+the title is the first thing the reader will see,
+and a title with the insight tells
+
+380
+00:28:33.350 --> 00:28:35.017
+them why you are showing the chart.
+
+381
+00:28:35.340 --> 00:28:40.180
+Then the order of the plan: from the
+districts to the stations of the South.
+
+382
+00:28:40.880 --> 00:28:44.240
+Rail Station leads, with 480 rentals in
+one week.
+
+383
+00:28:44.820 --> 00:28:47.320
+Next, the annotation, for those who dig
+in:
+
+384
+00:28:48.080 --> 00:28:53.460
+no other station in the South goes above
+120, so Rail Station has at least four
+
+385
+00:28:53.460 --> 00:28:55.480
+times as many rentals as any of them.
+
+386
+00:28:55.950 --> 00:29:01.050
+Last, the why: in our invented example,
+Rail Station is in front of the railway
+
+387
+00:29:01.050 --> 00:29:06.450
+station. The footnote, the deepest layer,
+says it, and says that the data are
+
+388
+00:29:06.450 --> 00:29:07.450
+invented.
+
+389
+00:29:08.760 --> 00:29:14.080
+Your turn. Same results, but now your audience is
+the residents of Almera, who read
+
+390
+00:29:14.080 --> 00:29:18.140
+the news of their town. Which parts of
+your plan stay the same, and which change?
+
+391
+00:29:18.980 --> 00:29:20.885
+Pause the video if you want, and decide.
+
+392
+00:29:21.510 --> 00:29:24.670
+Our answer. Here, the message stays:
+
+393
+00:29:25.230 --> 00:29:29.090
+it is what you found. The deeper layers
+stay too, for those who dig in.
+
+394
+00:29:29.610 --> 00:29:33.430
+As Module 3 said, never sacrifice nuances
+in the name of clarity.
+
+395
+00:29:34.230 --> 00:29:36.110
+What changes is the audience.
+
+396
+00:29:37.130 --> 00:29:40.130
+Residents know little, and nobody forces
+them to pay attention.
+
+397
+00:29:40.770 --> 00:29:44.610
+Out in the wild, the course materials say,
+you compete harder for attention.
+
+398
+00:29:45.390 --> 00:29:48.890
+So, in our answer, the first seconds need
+more to grab it.
+
+399
+00:29:49.540 --> 00:29:53.560
+And the form: where residents read your
+work helps you choose it, as the next pill
+
+400
+00:29:53.560 --> 00:29:57.660
+shows. Same message: the audience changes
+the plan.
+
+401
+00:29:59.530 --> 00:30:02.770
+To sum up. Before you design, write your
+plan:
+
+402
+00:30:03.330 --> 00:30:06.616
+who your audience is, and the one message
+you want them to take away.
+
+403
+00:30:07.160 --> 00:30:11.420
+Then decide what they learn in the first
+seconds, the order of your story, and the
+
+404
+00:30:11.420 --> 00:30:13.087
+deeper layers for those who dig in.
+
+405
+00:30:13.560 --> 00:30:17.360
+The last part, the form of your output, is
+the subject of the next pill:
+
+406
+00:30:17.720 --> 00:30:18.720
+Beyond the PDF.
+
+407
+00:30:30.667 --> 00:30:34.187
+A chart in a PDF is not the only way to
+tell a data story.
+
+408
+00:30:34.767 --> 00:30:38.307
+Before you choose a form, the course
+materials give three tips.
+
+409
+00:30:38.987 --> 00:30:42.187
+First: do you need a data visualisation at
+all?
+
+410
+00:30:43.187 --> 00:30:44.967
+Not every data story needs visuals.
+
+411
+00:30:45.827 --> 00:30:48.727
+Ask yourself whether a chart will add
+value, or clutter.
+
+412
+00:30:49.407 --> 00:30:54.127
+Second: graphics and interactivity do not
+exempt you from storytelling.
+
+413
+00:30:54.967 --> 00:30:57.227
+Do not just dump the data and add filters:
+
+414
+00:30:58.007 --> 00:31:01.427
+have a headline, an introduction and
+everything needed for context.
+
+415
+00:31:02.217 --> 00:31:06.117
+Third: colour and size are not the only
+ways to encode data.
+
+416
+00:31:07.117 --> 00:31:11.377
+See data sonification and data
+physicalisation.
+
+417
+00:31:11.377 --> 00:31:14.097
+Next, an example of data sonification.
+
+418
+00:31:16.157 --> 00:31:19.137
+Here is a data sonification linked in the
+course materials:
+
+419
+00:31:19.837 --> 00:31:25.937
+Color Balance, a song made from data on the
+gender, race and ethnicity of actors in
+
+420
+00:31:25.937 --> 00:31:26.937
+blockbuster movies.
+
+421
+00:31:28.027 --> 00:31:32.807
+Its goal, in the author's words, is to give an
+intuitive and visceral understanding
+
+422
+00:31:32.807 --> 00:31:37.787
+of how different groups of people are
+represented, or underrepresented, in
+
+423
+00:31:37.787 --> 00:31:39.207
+mainstream Hollywood movies.
+
+424
+00:31:39.877 --> 00:31:46.317
+The data come from the top 10 highest-grossing US
+films from 2006 to 2015, and the
+
+425
+00:31:46.317 --> 00:31:49.417
+author lists all the sources he found in a
+public spreadsheet.
+
+426
+00:31:50.107 --> 00:31:56.427
+Why sound? The author wants to use the
+temporal and emotive quality of music, for
+
+427
+00:31:56.427 --> 00:32:01.467
+experiences that, in his words, a written
+report or a data visualisation could not
+
+428
+00:32:01.467 --> 00:32:02.467
+give.
+
+429
+00:32:03.617 --> 00:32:06.037
+How should an output lead your audience?
+
+430
+00:32:07.177 --> 00:32:10.748
+In the course materials, data stories
+differ from traditional storytelling.
+
+431
+00:32:11.597 --> 00:32:15.277
+Stories in text and film present events in
+a tightly controlled progression.
+
+432
+00:32:16.027 --> 00:32:21.007
+As you saw in Module 3, visualised data
+can also be interactive, inviting
+
+433
+00:32:21.007 --> 00:32:24.787
+verification, new questions and
+alternative explanations.
+
+434
+00:32:25.697 --> 00:32:28.937
+So, for every output, ask which path your
+audience needs:
+
+435
+00:32:29.657 --> 00:32:32.897
+a set order that you control, or room to
+explore.
+
+436
+00:32:34.797 --> 00:32:36.845
+This course names some alternative
+outputs:
+
+437
+00:32:37.557 --> 00:32:42.657
+a narrative podcast, a video podcast, a
+presentation web page.
+
+438
+00:32:42.657 --> 00:32:45.057
+And you have just heard of a data
+sonification.
+
+439
+00:32:45.877 --> 00:32:52.377
+In our reading, a podcast, a video and a song lead
+the audience in a set order, like
+
+440
+00:32:52.377 --> 00:32:55.077
+stories in film. A web page can do both:
+
+441
+00:32:55.837 --> 00:32:58.157
+a set order, or charts to explore.
+
+442
+00:32:58.887 --> 00:33:01.647
+A podcast and a song reach mainly the ear.
+
+443
+00:33:02.307 --> 00:33:07.767
+Our advice: your story must work without the
+chart, so say the key numbers in words,
+
+444
+00:33:08.267 --> 00:33:11.707
+and make them relatable, as you saw
+earlier in this module.
+
+445
+00:33:13.637 --> 00:33:15.337
+Next, think of your audience.
+
+446
+00:33:16.357 --> 00:33:20.597
+In the course materials, the time and context
+also play a role in choosing the best
+
+447
+00:33:20.597 --> 00:33:22.617
+type of presentation for your data.
+
+448
+00:33:23.197 --> 00:33:28.537
+If your audience will look at your work for a few
+minutes, on a mobile phone during
+
+449
+00:33:28.537 --> 00:33:34.277
+a rush-hour metro ride, better to avoid
+complex, data-rich interactive charts.
+
+450
+00:33:34.997 --> 00:33:38.117
+For that audience, our choice would be a
+guided form:
+
+451
+00:33:38.777 --> 00:33:42.737
+a short web page with one clear chart, or
+a narrative podcast.
+
+452
+00:33:43.527 --> 00:33:47.927
+Whatever you choose, keep a headline, an
+introduction and the context.
+
+453
+00:33:48.827 --> 00:33:51.467
+In our reading, no format exempts you from
+the story.
+
+454
+00:33:53.267 --> 00:33:58.007
+Your turn. Your audience wants to verify your
+numbers and ask new questions of their
+
+455
+00:33:58.007 --> 00:34:00.947
+own. Which path do they need, and which
+form?
+
+456
+00:34:01.627 --> 00:34:03.532
+Pause the video if you want, and decide.
+
+457
+00:34:03.907 --> 00:34:06.307
+Our answer: they need room to explore.
+
+458
+00:34:07.007 --> 00:34:11.967
+So, a web page with charts they can explore,
+rather than a podcast in a set order.
+
+459
+00:34:12.507 --> 00:34:16.227
+And open your sources, as Color Balance
+does with its public spreadsheet.
+
+460
+00:34:17.027 --> 00:34:20.667
+A headline, an introduction and the
+context still come first.
+
+461
+00:34:32.600 --> 00:34:34.640
+In Module 3 you learned to read a chart.
+
+462
+00:34:35.320 --> 00:34:40.900
+Now you evaluate one. In the course materials,
+problems in a visualisation come in
+
+463
+00:34:40.900 --> 00:34:44.000
+three types. Aesthetic: the chart is ugly.
+
+464
+00:34:44.700 --> 00:34:47.240
+Substantive: the data are presented badly.
+
+465
+00:34:48.080 --> 00:34:52.800
+Perceptual: the chart confuses or misleads
+because of how people perceive what they
+
+466
+00:34:52.800 --> 00:34:56.250
+see. They are often found together, but
+they are distinct:
+
+467
+00:34:57.050 --> 00:35:00.590
+a well-designed chart can still present
+the data in a misleading way.
+
+468
+00:35:02.360 --> 00:35:06.380
+The course materials use the evaluation
+criteria of Stephen Few.
+
+469
+00:35:07.240 --> 00:35:10.860
+Not all visualisations are equally good at
+communicating data:
+
+470
+00:35:11.480 --> 00:35:13.780
+an effective one meets a set of criteria.
+
+471
+00:35:14.630 --> 00:35:18.790
+Used as a checklist, they help you confirm
+the quality of your own work.
+
+472
+00:35:19.390 --> 00:35:22.485
+And critiquing other people's charts is a
+good learning exercise.
+
+473
+00:35:22.960 --> 00:35:25.920
+Few proposes seven criteria in two
+categories.
+
+474
+00:35:26.720 --> 00:35:29.200
+Informative criteria produce
+understanding.
+
+475
+00:35:30.260 --> 00:35:33.400
+Emotive criteria produce a useful
+emotional response.
+
+476
+00:35:35.690 --> 00:35:37.119
+Five criteria are informative.
+
+477
+00:35:37.970 --> 00:35:40.170
+Usefulness: the chart meets the user's
+needs.
+
+478
+00:35:40.770 --> 00:35:45.170
+Completeness: the right information in the
+right amount, because context is
+
+479
+00:35:45.170 --> 00:35:46.170
+important.
+
+480
+00:35:46.370 --> 00:35:50.850
+Perceptibility: you can perceive the information
+with minimal effort and appropriate
+
+481
+00:35:50.850 --> 00:35:55.830
+precision. Truthfulness: the chart is
+valid, accurate and precise.
+
+482
+00:35:56.590 --> 00:36:00.190
+Intuitiveness: the chart is familiar and
+easily understood.
+
+483
+00:36:02.030 --> 00:36:05.010
+Two criteria are emotive. Aesthetics:
+
+484
+00:36:05.590 --> 00:36:07.542
+the visualisation is pleasing to look at.
+
+485
+00:36:08.150 --> 00:36:11.250
+Engagement: it invites you to examine the
+information.
+
+486
+00:36:12.060 --> 00:36:16.200
+Why does beauty matter? The course
+materials cite Donald Norman:
+
+487
+00:36:17.000 --> 00:36:21.140
+attractive things put us in a good mood,
+so we invest some effort in understanding
+
+488
+00:36:21.140 --> 00:36:22.140
+them.
+
+489
+00:36:23.700 --> 00:36:27.100
+Let's evaluate a chart. It is an invented
+example of ours:
+
+490
+00:36:27.600 --> 00:36:33.420
+the monthly sales of an imaginary shop,
+from January to June, with the title Sales
+
+491
+00:36:33.420 --> 00:36:34.420
+are improving!
+
+492
+00:36:34.830 --> 00:36:38.449
+Pause the video and look at it before we
+start. What would you say is wrong?
+
+493
+00:36:38.760 --> 00:36:40.920
+You met this trap earlier in this module.
+
+494
+00:36:41.780 --> 00:36:46.640
+June's bar looks two and a half times
+January's, but the y-axis starts at 200:
+
+495
+00:36:47.740 --> 00:36:52.090
+sales grew from 210 to 225, about seven
+percent.
+
+496
+00:36:52.440 --> 00:36:54.500
+And the axis says only Sales:
+
+497
+00:36:55.300 --> 00:36:57.140
+there is no unit, and no source.
+
+498
+00:36:57.940 --> 00:37:00.960
+Sales also fell in February and in April.
+
+499
+00:37:02.800 --> 00:37:04.620
+Now the informative criteria.
+
+500
+00:37:05.660 --> 00:37:10.440
+Few gives each criterion a scale between
+two extremes, from useless to very useful,
+
+501
+00:37:10.680 --> 00:37:13.580
+for example. Our scores go from 1 to 5.
+
+502
+00:37:14.180 --> 00:37:20.440
+Usefulness, 3: sales by month are useful,
+but there is no target to compare with.
+
+503
+00:37:21.360 --> 00:37:24.900
+Completeness, 2: no unit and no source.
+
+504
+00:37:26.500 --> 00:37:30.460
+Perceptibility, 4: the six bars are easy
+to compare.
+
+505
+00:37:31.620 --> 00:37:38.080
+Truthfulness, 1: the axis starts at 200,
+so the growth looks far bigger than it is.
+
+506
+00:37:38.680 --> 00:37:42.680
+Intuitiveness, 5: a bar chart is familiar
+to everyone.
+
+507
+00:37:43.220 --> 00:37:47.260
+So the chart is easy to read, but it does
+not tell the truth.
+
+508
+00:37:49.090 --> 00:37:51.770
+The emotive criteria, again with our
+scores.
+
+509
+00:37:52.630 --> 00:37:57.630
+Aesthetics, 4: the chart is clean, with no
+decoration, and pleasing to look at.
+
+510
+00:37:58.070 --> 00:38:04.330
+Engagement, 3: the title invites a look,
+but it promises more than the data show.
+
+511
+00:38:04.870 --> 00:38:10.210
+In the course materials, Few's seven criteria are
+drawn one below the other, each on
+
+512
+00:38:10.210 --> 00:38:13.150
+its own scale, and a line joins the
+scores:
+
+513
+00:38:13.810 --> 00:38:19.090
+a profile. Ours would say: easy to read
+and pleasant, but not truthful.
+
+514
+00:38:21.100 --> 00:38:23.580
+The second method is a heuristic review.
+
+515
+00:38:24.460 --> 00:38:29.140
+In the course materials, a small group of
+evaluators checks a chart against a set of
+
+516
+00:38:29.140 --> 00:38:34.040
+rules, taken from principles, best
+practices and expert knowledge.
+
+517
+00:38:34.690 --> 00:38:38.610
+Three example rules. Match with the real
+world:
+
+518
+00:38:39.250 --> 00:38:40.790
+familiar concepts and terms.
+
+519
+00:38:41.510 --> 00:38:44.110
+Months and sales are familiar, so our
+chart passes.
+
+520
+00:38:44.810 --> 00:38:50.490
+Consistency and standards: common conventions,
+such as appropriate scales and axes.
+
+521
+00:38:51.850 --> 00:38:56.690
+Bars that do not start at zero break the
+convention, so it fails.
+
+522
+00:38:57.360 --> 00:38:59.460
+Aesthetic and minimalist design:
+
+523
+00:38:59.520 --> 00:39:03.040
+nothing that distracts from the data. It
+passes.
+
+524
+00:39:03.720 --> 00:39:10.100
+So, three fixes of ours: start the axis at
+zero, add the unit and the source, and
+
+525
+00:39:10.100 --> 00:39:13.920
+write a title that says what is measured
+and what really changed.
+
+526
+00:39:15.880 --> 00:39:18.640
+Here is the same chart with the three
+fixes:
+
+527
+00:39:19.440 --> 00:39:24.180
+the axis starts at zero, the unit is on
+the axis, and the title says what is
+
+528
+00:39:24.180 --> 00:39:25.420
+measured and what changed.
+
+529
+00:39:26.540 --> 00:39:29.700
+Sales grew by about seven percent, with
+two small dips.
+
+530
+00:39:30.440 --> 00:39:33.520
+A less exciting chart, but a truthful one.
+
+531
+00:39:35.280 --> 00:39:37.600
+One last point from Few himself:
+
+532
+00:39:38.640 --> 00:39:43.900
+the effectiveness of a visualisation can
+only be fully judged in light of what its
+
+533
+00:39:43.900 --> 00:39:47.360
+creator wanted and what its audience
+needs.
+
+534
+00:39:48.070 --> 00:39:53.090
+Our advice: use both methods, on your own
+charts and on other people's.
+
+535
+00:39:53.090 --> 00:39:59.850
+Few's criteria give you a profile; the heuristic
+review gives you rules and several
+
+536
+00:39:59.850 --> 00:40:05.110
+pairs of eyes. So, before you publish, ask
+someone else to review your chart.
+
+537
+00:40:17.000 --> 00:40:19.340
+Earlier in this module you learned some
+rules.
+
+538
+00:40:20.080 --> 00:40:21.940
+This pill is about breaking them.
+
+539
+00:40:22.620 --> 00:40:26.900
+As the old saying goes, you have to know
+the rules before you can break them.
+
+540
+00:40:27.410 --> 00:40:31.830
+These words come from the introduction of
+an article by Rosamund Pearce for The
+
+541
+00:40:31.830 --> 00:40:37.710
+Economist, from 2020: why you sometimes
+need to break the rules in data viz.
+
+542
+00:40:38.060 --> 00:40:40.320
+The course materials take four of her
+cases:
+
+543
+00:40:40.960 --> 00:40:45.140
+a truncated axis, 3D, illustrations, and
+many hues.
+
+544
+00:40:47.040 --> 00:40:49.220
+First case: the truncated axis.
+
+545
+00:40:49.900 --> 00:40:51.900
+It can make small differences look larger.
+
+546
+00:40:52.860 --> 00:40:56.840
+Earlier in this module you saw that, for
+line charts, it can be acceptable,
+
+547
+00:40:56.840 --> 00:40:58.460
+depending on the circumstances.
+
+548
+00:40:59.500 --> 00:41:04.400
+Here is one: small differences that matter,
+where you limit the range to make the
+
+549
+00:41:04.400 --> 00:41:10.070
+story visible. Pearce's example is a chart
+on the tipping habits of Uber riders:
+
+550
+00:41:10.910 --> 00:41:15.550
+starting the scale at zero hides the story,
+because the differences are small and
+
+551
+00:41:15.550 --> 00:41:19.390
+not close to zero. Here is the same idea
+with invented data.
+
+552
+00:41:20.040 --> 00:41:26.260
+On an imaginary ride app, the average tip
+over six months is about 3.04 euros on
+
+553
+00:41:26.260 --> 00:41:29.620
+weekdays and about 3.20 at weekends.
+
+554
+00:41:30.680 --> 00:41:33.440
+With the axis from zero, the two lines
+almost touch.
+
+555
+00:41:34.140 --> 00:41:40.200
+Limit the range, from 2.85 to 3.25 euros,
+and the gap becomes visible.
+
+556
+00:41:41.080 --> 00:41:44.040
+We kept the full axis first, as earlier in
+this module.
+
+557
+00:41:44.820 --> 00:41:49.820
+Then signpost it: The Economist always
+uses a symbol for a broken scale.
+
+558
+00:41:50.600 --> 00:41:52.820
+Here, the note says where the axis starts.
+
+559
+00:41:53.460 --> 00:41:57.980
+The course materials add: carefully evaluate
+whether the difference you want to
+
+560
+00:41:57.980 --> 00:42:02.680
+highlight is really relevant, and possibly
+have a precise reference for it.
+
+561
+00:42:03.300 --> 00:42:05.660
+Here, the gap is about 16 cents a ride:
+
+562
+00:42:06.160 --> 00:42:08.180
+about 5 percent of the weekday tip.
+
+563
+00:42:08.530 --> 00:42:10.690
+And one case where you never break the
+axis:
+
+564
+00:42:11.310 --> 00:42:16.570
+a bar or column chart, because it breaks the
+relationship between the rectangles and
+
+565
+00:42:16.570 --> 00:42:19.650
+the data. The rule from earlier in this
+module stands.
+
+566
+00:42:21.600 --> 00:42:27.300
+Second case: 3D. Even with three variables, 3D
+can make a chart hard to read.
+
+567
+00:42:27.960 --> 00:42:32.840
+It is usually better to show a third variable in
+another way, for instance by bubble
+
+568
+00:42:32.840 --> 00:42:36.990
+size. But sometimes 3D is right: for
+example, to show volume.
+
+569
+00:42:37.850 --> 00:42:43.370
+The Economist used a series of cubes to show the
+change in volume of Arctic sea ice.
+
+570
+00:42:44.010 --> 00:42:47.430
+Pearce gives her reasons. The data really
+have three dimensions.
+
+571
+00:42:48.450 --> 00:42:51.950
+The cubes use an isometric projection,
+without perspective.
+
+572
+00:42:52.970 --> 00:42:56.830
+The data are labelled directly, and
+smaller elements go in front.
+
+573
+00:42:58.760 --> 00:43:03.700
+Third case: illustrations. You met
+chartjunk in Module 7:
+
+574
+00:43:03.700 --> 00:43:08.140
+Tufte's word for anything on a chart that
+is not central to reading it, like
+
+575
+00:43:08.140 --> 00:43:09.920
+illustrations and fancy fonts.
+
+576
+00:43:10.600 --> 00:43:17.220
+But, in Pearce's words, there is a distinction
+between superfluous decoration and
+
+577
+00:43:17.220 --> 00:43:22.860
+extra visual elements that provide a cue
+to the topic or reinforce a key finding.
+
+578
+00:43:23.460 --> 00:43:29.220
+Fourth case: many hues. Our eyes are not
+great at distinguishing subtle differences
+
+579
+00:43:29.220 --> 00:43:34.780
+in hue, particularly if the coloured area
+is small, like a thin line.
+
+580
+00:43:35.350 --> 00:43:38.430
+If you still need many hues, the course
+materials suggest:
+
+581
+00:43:38.430 --> 00:43:43.810
+put labels near each category, use large
+coloured areas rather than thin lines,
+
+582
+00:43:44.250 --> 00:43:49.110
+choose distinct hues, and add a subtle
+white outline where lines overlap.
+
+583
+00:43:51.160 --> 00:43:53.680
+The rules apply to experts, too.
+
+584
+00:43:54.440 --> 00:43:59.360
+In 2019, The Economist published around 40
+charts every week.
+
+585
+00:44:00.220 --> 00:44:05.480
+That year Sarah Leo, of The Economist,
+published a review of its own mistakes in
+
+586
+00:44:05.480 --> 00:44:07.070
+data visualisation.
+
+587
+00:44:07.420 --> 00:44:11.300
+She grouped these crimes against data
+visualisation into three categories:
+
+588
+00:44:12.060 --> 00:44:16.940
+charts that are misleading, charts that are
+confusing, and charts that fail to make
+
+589
+00:44:16.940 --> 00:44:17.940
+a point.
+
+590
+00:44:17.970 --> 00:44:23.570
+Misleading charts include a truncated scale, a
+relationship forced by cherry-picking
+
+591
+00:44:23.570 --> 00:44:26.070
+the scales, and the wrong method.
+
+592
+00:44:26.870 --> 00:44:29.150
+Her truncated scale is on a bar chart:
+
+593
+00:44:29.510 --> 00:44:33.070
+the one case where, as you saw, you never
+break the axis.
+
+594
+00:44:33.820 --> 00:44:38.860
+Failing to make a point: too much detail,
+or lots of data in not enough space.
+
+595
+00:44:39.580 --> 00:44:43.000
+For each chart, she suggests a better
+version in a similar space.
+
+596
+00:44:43.760 --> 00:44:46.300
+And, in her words: we never do this on
+purpose!
+
+597
+00:44:48.270 --> 00:44:49.930
+One example from that review:
+
+598
+00:44:50.350 --> 00:44:54.310
+a chart with two y-axes. Both scales fall
+by three units:
+
+599
+00:44:54.870 --> 00:44:58.990
+from 21 to 18 on the left, and from 45 to
+42 on the right.
+
+600
+00:44:59.580 --> 00:45:02.220
+So the two lines seem to fall together.
+
+601
+00:45:03.360 --> 00:45:09.680
+But in percentage terms, the left scale falls by
+14 percent, and the right one only
+
+602
+00:45:09.680 --> 00:45:10.680
+by 7.
+
+603
+00:45:11.060 --> 00:45:17.000
+Her advice: if two series follow each other too
+closely, have a closer look at the
+
+604
+00:45:17.000 --> 00:45:21.140
+scales. You saw the secondary y-axis
+earlier in this module.
+
+605
+00:45:21.840 --> 00:45:25.840
+The same review cites a tip from Francis
+Gagnon:
+
+606
+00:45:25.840 --> 00:45:31.620
+under a line chart that does not start at
+zero, leave at least 33 percent of the
+
+607
+00:45:31.620 --> 00:45:36.220
+plot area free. Our tip chart, earlier,
+left more than 40 percent.
+
+608
+00:45:37.820 --> 00:45:41.680
+Before you break a rule in your own
+charts, check four things.
+
+609
+00:45:42.420 --> 00:45:45.400
+Know the rule, and break it only to make
+the story visible.
+
+610
+00:45:46.110 --> 00:45:50.510
+Name the reason: is the difference really
+relevant, and do you have a precise
+
+611
+00:45:50.510 --> 00:45:51.510
+reference for it?
+
+612
+00:45:51.970 --> 00:45:57.610
+Signpost it: say where a broken axis starts, and
+leave at least 33 percent of the
+
+613
+00:45:57.610 --> 00:46:01.610
+plot free under the line, as the 2019
+review suggests.
+
+614
+00:46:02.350 --> 00:46:05.530
+And never break the axis of a bar or
+column chart.
+
+615
+00:46:06.370 --> 00:46:10.490
+With these checks, a broken rule helps
+your reader, instead of misleading them.

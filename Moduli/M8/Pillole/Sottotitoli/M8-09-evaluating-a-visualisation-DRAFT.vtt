@@ -1,0 +1,358 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:06.840
+In Module 3 you learned to read a chart.
+
+2
+00:00:07.520 --> 00:00:13.100
+Now you evaluate one. In the course materials,
+problems in a visualisation come in
+
+3
+00:00:13.100 --> 00:00:16.200
+three types. Aesthetic: the chart is ugly.
+
+4
+00:00:16.900 --> 00:00:19.440
+Substantive: the data are presented badly.
+
+5
+00:00:20.280 --> 00:00:25.000
+Perceptual: the chart confuses or misleads
+because of how people perceive what they
+
+6
+00:00:25.000 --> 00:00:28.450
+see. They are often found together, but
+they are distinct:
+
+7
+00:00:29.250 --> 00:00:32.790
+a well-designed chart can still present
+the data in a misleading way.
+
+8
+00:00:34.560 --> 00:00:38.580
+The course materials use the evaluation
+criteria of Stephen Few.
+
+9
+00:00:39.440 --> 00:00:43.060
+Not all visualisations are equally good at
+communicating data:
+
+10
+00:00:43.680 --> 00:00:45.980
+an effective one meets a set of criteria.
+
+11
+00:00:46.830 --> 00:00:50.990
+Used as a checklist, they help you confirm
+the quality of your own work.
+
+12
+00:00:51.590 --> 00:00:54.685
+And critiquing other people's charts is a
+good learning exercise.
+
+13
+00:00:55.160 --> 00:00:58.120
+Few proposes seven criteria in two
+categories.
+
+14
+00:00:58.920 --> 00:01:01.400
+Informative criteria produce
+understanding.
+
+15
+00:01:02.460 --> 00:01:05.600
+Emotive criteria produce a useful
+emotional response.
+
+16
+00:01:07.890 --> 00:01:09.319
+Five criteria are informative.
+
+17
+00:01:10.170 --> 00:01:12.370
+Usefulness: the chart meets the user's
+needs.
+
+18
+00:01:12.970 --> 00:01:17.370
+Completeness: the right information in the
+right amount, because context is
+
+19
+00:01:17.370 --> 00:01:18.370
+important.
+
+20
+00:01:18.570 --> 00:01:23.050
+Perceptibility: you can perceive the information
+with minimal effort and appropriate
+
+21
+00:01:23.050 --> 00:01:28.030
+precision. Truthfulness: the chart is
+valid, accurate and precise.
+
+22
+00:01:28.790 --> 00:01:32.390
+Intuitiveness: the chart is familiar and
+easily understood.
+
+23
+00:01:34.230 --> 00:01:37.210
+Two criteria are emotive. Aesthetics:
+
+24
+00:01:37.790 --> 00:01:39.742
+the visualisation is pleasing to look at.
+
+25
+00:01:40.350 --> 00:01:43.450
+Engagement: it invites you to examine the
+information.
+
+26
+00:01:44.260 --> 00:01:48.400
+Why does beauty matter? The course
+materials cite Donald Norman:
+
+27
+00:01:49.200 --> 00:01:53.340
+attractive things put us in a good mood,
+so we invest some effort in understanding
+
+28
+00:01:53.340 --> 00:01:54.340
+them.
+
+29
+00:01:55.900 --> 00:01:59.300
+Let's evaluate a chart. It is an invented
+example of ours:
+
+30
+00:01:59.800 --> 00:02:05.620
+the monthly sales of an imaginary shop,
+from January to June, with the title Sales
+
+31
+00:02:05.620 --> 00:02:06.620
+are improving!
+
+32
+00:02:07.030 --> 00:02:10.649
+Pause the video and look at it before we
+start. What would you say is wrong?
+
+33
+00:02:10.960 --> 00:02:13.120
+You met this trap earlier in this module.
+
+34
+00:02:13.980 --> 00:02:18.840
+June's bar looks two and a half times
+January's, but the y-axis starts at 200:
+
+35
+00:02:19.940 --> 00:02:24.290
+sales grew from 210 to 225, about seven
+percent.
+
+36
+00:02:24.640 --> 00:02:26.700
+And the axis says only Sales:
+
+37
+00:02:27.500 --> 00:02:29.340
+there is no unit, and no source.
+
+38
+00:02:30.140 --> 00:02:33.160
+Sales also fell in February and in April.
+
+39
+00:02:35.000 --> 00:02:36.820
+Now the informative criteria.
+
+40
+00:02:37.860 --> 00:02:42.640
+Few gives each criterion a scale between
+two extremes, from useless to very useful,
+
+41
+00:02:42.880 --> 00:02:45.780
+for example. Our scores go from 1 to 5.
+
+42
+00:02:46.380 --> 00:02:52.640
+Usefulness, 3: sales by month are useful,
+but there is no target to compare with.
+
+43
+00:02:53.560 --> 00:02:57.100
+Completeness, 2: no unit and no source.
+
+44
+00:02:58.700 --> 00:03:02.660
+Perceptibility, 4: the six bars are easy
+to compare.
+
+45
+00:03:03.820 --> 00:03:10.280
+Truthfulness, 1: the axis starts at 200,
+so the growth looks far bigger than it is.
+
+46
+00:03:10.880 --> 00:03:14.880
+Intuitiveness, 5: a bar chart is familiar
+to everyone.
+
+47
+00:03:15.420 --> 00:03:19.460
+So the chart is easy to read, but it does
+not tell the truth.
+
+48
+00:03:21.290 --> 00:03:23.970
+The emotive criteria, again with our
+scores.
+
+49
+00:03:24.830 --> 00:03:29.830
+Aesthetics, 4: the chart is clean, with no
+decoration, and pleasing to look at.
+
+50
+00:03:30.270 --> 00:03:36.530
+Engagement, 3: the title invites a look,
+but it promises more than the data show.
+
+51
+00:03:37.070 --> 00:03:42.410
+In the course materials, Few's seven criteria are
+drawn one below the other, each on
+
+52
+00:03:42.410 --> 00:03:45.350
+its own scale, and a line joins the
+scores:
+
+53
+00:03:46.010 --> 00:03:51.290
+a profile. Ours would say: easy to read
+and pleasant, but not truthful.
+
+54
+00:03:53.300 --> 00:03:55.780
+The second method is a heuristic review.
+
+55
+00:03:56.660 --> 00:04:01.340
+In the course materials, a small group of
+evaluators checks a chart against a set of
+
+56
+00:04:01.340 --> 00:04:06.240
+rules, taken from principles, best
+practices and expert knowledge.
+
+57
+00:04:06.890 --> 00:04:10.810
+Three example rules. Match with the real
+world:
+
+58
+00:04:11.450 --> 00:04:12.990
+familiar concepts and terms.
+
+59
+00:04:13.710 --> 00:04:16.310
+Months and sales are familiar, so our
+chart passes.
+
+60
+00:04:17.010 --> 00:04:22.690
+Consistency and standards: common conventions,
+such as appropriate scales and axes.
+
+61
+00:04:24.050 --> 00:04:28.890
+Bars that do not start at zero break the
+convention, so it fails.
+
+62
+00:04:29.560 --> 00:04:31.660
+Aesthetic and minimalist design:
+
+63
+00:04:31.720 --> 00:04:35.240
+nothing that distracts from the data. It
+passes.
+
+64
+00:04:35.920 --> 00:04:42.300
+So, three fixes of ours: start the axis at
+zero, add the unit and the source, and
+
+65
+00:04:42.300 --> 00:04:46.120
+write a title that says what is measured
+and what really changed.
+
+66
+00:04:48.080 --> 00:04:50.840
+Here is the same chart with the three
+fixes:
+
+67
+00:04:51.640 --> 00:04:56.380
+the axis starts at zero, the unit is on
+the axis, and the title says what is
+
+68
+00:04:56.380 --> 00:04:57.620
+measured and what changed.
+
+69
+00:04:58.740 --> 00:05:01.900
+Sales grew by about seven percent, with
+two small dips.
+
+70
+00:05:02.640 --> 00:05:05.720
+A less exciting chart, but a truthful one.
+
+71
+00:05:07.480 --> 00:05:09.800
+One last point from Few himself:
+
+72
+00:05:10.840 --> 00:05:16.100
+the effectiveness of a visualisation can
+only be fully judged in light of what its
+
+73
+00:05:16.100 --> 00:05:19.560
+creator wanted and what its audience
+needs.
+
+74
+00:05:20.270 --> 00:05:25.290
+Our advice: use both methods, on your own
+charts and on other people's.
+
+75
+00:05:25.290 --> 00:05:32.050
+Few's criteria give you a profile; the heuristic
+review gives you rules and several
+
+76
+00:05:32.050 --> 00:05:37.310
+pairs of eyes. So, before you publish, ask
+someone else to review your chart.

@@ -1,0 +1,153 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.720
+In the course materials, the biggest
+danger when cleaning data is the loss of
+
+2
+00:00:09.720 --> 00:00:13.820
+information: when the cleansed data
+replaces the original data.
+
+3
+00:00:14.440 --> 00:00:17.900
+In this module you have changed values and
+removed rows.
+
+4
+00:00:18.820 --> 00:00:23.300
+If the original file is gone, you cannot
+check those changes, or undo them.
+
+5
+00:00:25.040 --> 00:00:27.320
+To reduce the risk, the course materials
+say:
+
+6
+00:00:27.320 --> 00:00:30.000
+keep the originals, as much as needed.
+
+7
+00:00:30.880 --> 00:00:32.660
+First, of the whole dataset.
+
+8
+00:00:33.010 --> 00:00:36.690
+Second, of each column, before you
+transform it.
+
+9
+00:00:37.110 --> 00:00:40.510
+For example, keep the old date column next
+to the new one.
+
+10
+00:00:41.000 --> 00:00:46.220
+Third, of the dataset before each
+irreversible transformation, like removing
+
+11
+00:00:46.220 --> 00:00:47.780
+duplicates in the previous pill.
+
+12
+00:00:49.530 --> 00:00:55.190
+Then, document every step. The course materials
+call it a must, if you want to be
+
+13
+00:00:55.190 --> 00:00:58.810
+transparent about your work, and it helps
+you repeat the process.
+
+14
+00:00:59.520 --> 00:01:03.440
+We suggest a simple cleaning log, with one
+line for each step:
+
+15
+00:01:04.100 --> 00:01:10.000
+the task, what changed, how many rows it
+affected, and the file version before and
+
+16
+00:01:10.000 --> 00:01:11.000
+after.
+
+17
+00:01:12.100 --> 00:01:16.720
+Here is an invented log for the museum dataset you
+met earlier in this module, which
+
+18
+00:01:16.720 --> 00:01:21.580
+has 240 rows. The steps follow the
+priorities of its cleaning plan.
+
+19
+00:01:22.150 --> 00:01:28.250
+Step one changed the date format in 37
+cells, from version one of the file to
+
+20
+00:01:28.250 --> 00:01:32.050
+version two. Version one is the original,
+and it stays untouched.
+
+21
+00:01:32.900 --> 00:01:35.020
+Step two records a decision:
+
+22
+00:01:35.780 --> 00:01:40.440
+the point in eight point two hundred separates
+the thousands, as the documentation
+
+23
+00:01:40.440 --> 00:01:44.540
+of the source says. Writing it down lets
+anyone check it.
+
+24
+00:01:45.060 --> 00:01:51.060
+Before step six we checked that each pair
+was the same museum, not two museums with
+
+25
+00:01:51.060 --> 00:01:55.260
+the same name. Then step six removed six
+duplicate rows:
+
+26
+00:01:56.300 --> 00:02:02.360
+240 rows became 234. It is irreversible,
+so version six is kept.
+
+27
+00:02:03.030 --> 00:02:05.910
+Whatever tool you use, the log must exist.
+
+28
+00:02:07.900 --> 00:02:11.160
+Keep your original files and your log with
+the proof of your work.
+
+29
+00:02:11.740 --> 00:02:16.560
+Your raw data and your transformations
+must be open to checking, both for the
+
+30
+00:02:16.560 --> 00:02:18.640
+exercises and for your project work.
+
+31
+00:02:19.230 --> 00:02:24.310
+The log is also part of your cleaning report for
+Exercise 4, explained at the end of
+
+32
+00:02:24.310 --> 00:02:25.310
+this module.

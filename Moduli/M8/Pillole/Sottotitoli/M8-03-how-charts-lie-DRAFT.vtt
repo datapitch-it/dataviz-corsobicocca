@@ -1,0 +1,255 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.120
+In the course materials, any visualisation
+is a model.
+
+2
+00:00:09.140 --> 00:00:14.160
+Good models abstract reality while keeping
+its essence, and some models are better
+
+3
+00:00:14.160 --> 00:00:18.180
+than others. Some people build bad models
+on purpose, to mislead.
+
+4
+00:00:18.980 --> 00:00:24.020
+But more often a faulty model comes from a
+well-meaning designer who did not pay
+
+5
+00:00:24.020 --> 00:00:25.068
+attention to the data.
+
+6
+00:00:25.630 --> 00:00:28.170
+Charts can lie in three ways:
+
+7
+00:00:28.850 --> 00:00:34.930
+by poor design, which you saw with axes earlier in
+this module; by dubious data; and
+
+8
+00:00:34.930 --> 00:00:36.890
+by suggesting misleading patterns.
+
+9
+00:00:37.710 --> 00:00:39.570
+This pill is about the last two.
+
+10
+00:00:40.100 --> 00:00:44.840
+How Charts Lie is also the title of a book
+by Alberto Cairo, among the further
+
+11
+00:00:44.840 --> 00:00:46.411
+readings of the course materials.
+
+12
+00:00:48.270 --> 00:00:53.690
+Dubious data first. In the course materials, a
+chart must encode the data accurately
+
+13
+00:00:53.690 --> 00:00:58.090
+and in proportion, but the data themselves
+must also be reliable.
+
+14
+00:00:58.950 --> 00:01:02.510
+So ask three questions. Where did the data
+come from?
+
+15
+00:01:02.870 --> 00:01:04.441
+Does the source look trustworthy?
+
+16
+00:01:05.290 --> 00:01:08.850
+And how can you assess the quality of the
+information you are shown?
+
+17
+00:01:09.510 --> 00:01:12.290
+You checked your own sources in Module 4.
+
+18
+00:01:13.130 --> 00:01:15.890
+Here the same questions apply to the
+charts you read.
+
+19
+00:01:17.710 --> 00:01:21.990
+The course materials describe a chart where the
+absolute number of traffic deaths
+
+20
+00:01:21.990 --> 00:01:25.450
+makes one American state look less safe
+for driving.
+
+21
+00:01:25.450 --> 00:01:30.970
+Here is the same idea with invented data,
+for three imaginary regions.
+
+22
+00:01:31.640 --> 00:01:35.720
+In absolute numbers, Region A has the most
+road deaths in a year:
+
+23
+00:01:35.720 --> 00:01:39.140
+2,400, against 900 and 600.
+
+24
+00:01:39.890 --> 00:01:42.430
+But Region A also has far more vehicles:
+
+25
+00:01:42.430 --> 00:01:48.050
+four million, against one million in B and
+1.2 million in C.
+
+26
+00:01:49.390 --> 00:01:53.790
+Absolute numbers are relevant, but you need to
+control them, with a relative value.
+
+27
+00:01:54.360 --> 00:01:56.680
+Here are the deaths per 100,000 vehicles.
+
+28
+00:01:57.680 --> 00:02:03.740
+Region B is now the least safe, with 90;
+Region A has 60, and Region C 50.
+
+29
+00:02:04.360 --> 00:02:07.000
+You computed rates like this in Module 6.
+
+30
+00:02:07.900 --> 00:02:12.030
+Even better, say the course materials,
+would be deaths per miles travelled.
+
+31
+00:02:13.630 --> 00:02:18.690
+Now misleading patterns. In the course
+materials, good charts reveal what may go
+
+32
+00:02:18.690 --> 00:02:24.290
+unnoticed, but charts can also trick us into
+seeing patterns that are meaningless or
+
+33
+00:02:24.290 --> 00:02:25.290
+misleading.
+
+34
+00:02:25.320 --> 00:02:30.500
+The course materials show a chart of countries,
+with cigarettes smoked per person
+
+35
+00:02:30.500 --> 00:02:34.680
+and life expectancy. Here is an invented
+version:
+
+36
+00:02:34.680 --> 00:02:36.560
+nine imaginary countries.
+
+37
+00:02:37.650 --> 00:02:42.330
+Together, the points rise: where people
+smoke more, they seem to live longer.
+
+38
+00:02:43.170 --> 00:02:45.110
+Now mark each country by income:
+
+39
+00:02:46.050 --> 00:02:49.230
+high, middle and low. Our reading:
+
+40
+00:02:50.070 --> 00:02:52.350
+inside each group, the points do not rise.
+
+41
+00:02:53.310 --> 00:02:56.790
+Life expectancy stays almost the same,
+while cigarettes grow.
+
+42
+00:02:57.390 --> 00:02:59.890
+The pattern came from mixing three groups.
+
+43
+00:03:00.690 --> 00:03:05.250
+In our invented data, the richer countries
+are the ones that both smoke more and
+
+44
+00:03:05.250 --> 00:03:09.830
+live longer. The course materials split
+the real chart in the same way.
+
+45
+00:03:11.560 --> 00:03:13.400
+Why do such charts work on us?
+
+46
+00:03:14.200 --> 00:03:17.820
+In the course materials, humans save
+cognitive energy:
+
+47
+00:03:18.660 --> 00:03:20.780
+we can reason, but we also take shortcuts.
+
+48
+00:03:22.020 --> 00:03:25.060
+Cognitive biases leave us vulnerable to
+bad charts.
+
+49
+00:03:25.810 --> 00:03:31.010
+Patternicity is the tendency to see interesting
+patterns, whether or not they are
+
+50
+00:03:31.010 --> 00:03:33.470
+real, like the rising cloud of points.
+
+51
+00:03:34.470 --> 00:03:39.250
+Narrative bias explains those patterns
+with a larger, coherent story.
+
+52
+00:03:39.850 --> 00:03:45.330
+Confirmation bias is seeking or reading evidence
+in ways that favour what we already
+
+53
+00:03:45.330 --> 00:03:48.450
+believe. The answer in the course
+materials:
+
+54
+00:03:48.450 --> 00:03:55.790
+be clear, not simple. Clarifying often means
+adding information, not removing it, as
+
+55
+00:03:55.790 --> 00:03:57.530
+the income groups did in our example.

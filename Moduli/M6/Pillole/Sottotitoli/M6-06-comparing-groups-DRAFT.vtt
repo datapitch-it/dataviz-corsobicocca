@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.320
+In the course materials, the interesting insights
+are often not about the statistics
+
+2
+00:00:09.320 --> 00:00:14.140
+within a group, but about how such
+statistics compare between groups.
+
+3
+00:00:14.780 --> 00:00:19.700
+This is the way to go if you are looking
+for a story, or a visualisation, that
+
+4
+00:00:19.700 --> 00:00:20.700
+unveils inequalities.
+
+5
+00:00:22.880 --> 00:00:26.780
+To compare groups, you first need to look
+at one group at a time.
+
+6
+00:00:27.860 --> 00:00:31.880
+The course materials do it in Google
+Sheets, with filter and sort.
+
+7
+00:00:32.560 --> 00:00:37.400
+In the Google help pages, FILTER returns a
+filtered version of the source range:
+
+8
+00:00:37.880 --> 00:00:41.240
+only the rows or columns that meet the
+conditions you specify.
+
+9
+00:00:42.110 --> 00:00:47.290
+And SORT sorts the rows of a range by the
+values in one or more columns.
+
+10
+00:00:49.260 --> 00:00:54.960
+Here is our complete function for one
+district, the West, on the Almera dataset.
+
+11
+00:00:54.960 --> 00:01:00.240
+The range is A2 to D21: the rows of the
+twenty stations.
+
+12
+00:01:00.990 --> 00:01:07.470
+The condition compares the District column,
+from B2 to B21, with the word West.
+
+13
+00:01:08.190 --> 00:01:11.270
+For each station, it is either true or
+false.
+
+14
+00:01:11.980 --> 00:01:16.500
+In the help pages, the condition must have
+exactly the same length as the range.
+
+15
+00:01:17.320 --> 00:01:20.180
+Here, both go from row 2 to row 21.
+
+16
+00:01:22.000 --> 00:01:24.860
+Three rows are returned: the stations of
+the West.
+
+17
+00:01:24.860 --> 00:01:30.880
+Hospital has 14 docks here, because the typing
+error of the last pill is corrected.
+
+18
+00:01:31.530 --> 00:01:34.710
+Sorted by rentals, they go from 40 to 60.
+
+19
+00:01:35.690 --> 00:01:39.410
+Together the three stations have 150
+rentals: 50 per station.
+
+20
+00:01:41.280 --> 00:01:46.180
+Repeat the filter for each district, and
+put the results side by side:
+
+21
+00:01:46.720 --> 00:01:50.840
+the number of stations, the total rentals,
+and the rentals per station.
+
+22
+00:01:51.500 --> 00:01:57.860
+Now you can compare. South has seven of
+the twenty stations, and West has three.
+
+23
+00:01:59.610 --> 00:02:02.190
+This answers the question of the first
+pill:
+
+24
+00:02:02.950 --> 00:02:05.570
+which district has the most rentals per
+station?
+
+25
+00:02:06.690 --> 00:02:09.750
+A station in the South has, on average,
+150 rentals.
+
+26
+00:02:10.530 --> 00:02:13.510
+A station in the West has 50: one third.
+
+27
+00:02:14.100 --> 00:02:17.100
+Is this an inequality between districts?
+
+28
+00:02:18.020 --> 00:02:20.260
+Before you say so, remember the outlier.
+
+29
+00:02:21.140 --> 00:02:24.260
+Rail Station is in the South, and it pulls
+the mean up.
+
+30
+00:02:24.860 --> 00:02:28.880
+Without Rail Station, the South has 95
+rentals per station:
+
+31
+00:02:28.880 --> 00:02:31.080
+close to the North, which has 90.
+
+32
+00:02:31.720 --> 00:02:33.340
+The gap with the West remains.
+
+33
+00:02:35.340 --> 00:02:38.680
+The course materials cite three data
+stories that compare groups.
+
+34
+00:02:39.620 --> 00:02:45.980
+Walking While Black, by Topher Sanders and
+Kate Rabinowitz of ProPublica, and
+
+35
+00:02:45.980 --> 00:02:48.720
+Benjamin Conarck of the Florida Times-
+Union.
+
+36
+00:02:49.070 --> 00:02:53.630
+She Giggles, He Gallops, by Julia Silge,
+for The Pudding.
+
+37
+00:02:54.270 --> 00:03:00.930
+And Extensive Data Shows Punishing Reach
+of Racism for Black Boys, by Emily Badger,
+
+38
+00:03:01.450 --> 00:03:06.950
+Claire Cain Miller, Adam Pearce and Kevin
+Quealy, for The Upshot of The New York
+
+39
+00:03:06.950 --> 00:03:10.530
+Times. Repeating a filter for every group
+is slow.
+
+40
+00:03:11.290 --> 00:03:15.910
+The next pill does the same summary in one
+step, with a pivot table.

@@ -1,0 +1,234 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:07.480
+You know what you found, and you know your
+reader.
+
+2
+00:00:08.180 --> 00:00:12.420
+Which chart now? The course materials show
+three chart choosers:
+
+3
+00:00:12.880 --> 00:00:14.800
+guides that help you pick a chart type.
+
+4
+00:00:15.400 --> 00:00:19.680
+Two of them put one question at the
+centre: what would you like to show?
+
+5
+00:00:20.300 --> 00:00:22.600
+Your answer points you to a family of
+charts.
+
+6
+00:00:23.330 --> 00:00:27.490
+Then you follow the branches of the
+chooser, down to a chart type.
+
+7
+00:00:29.290 --> 00:00:34.870
+The first is Chart Suggestions, a Thought-
+Starter, by Andrew Abela:
+
+8
+00:00:34.870 --> 00:00:38.370
+a diagram that goes from one question to
+the chart types.
+
+9
+00:00:39.010 --> 00:00:43.830
+The second is the Data Viz Project, by the
+Danish agency Ferdio:
+
+10
+00:00:43.830 --> 00:00:47.670
+a library of chart types, each with
+definitions and examples.
+
+11
+00:00:48.410 --> 00:00:51.930
+The third is the Data Visualisation
+Catalogue.
+
+12
+00:00:51.930 --> 00:00:55.690
+It lists charts by their function, or by
+what you want a chart to communicate.
+
+13
+00:00:57.780 --> 00:01:00.620
+Abela's chooser gives four answers to the
+question.
+
+14
+00:01:01.720 --> 00:01:03.960
+Comparison: among items, or over time.
+
+15
+00:01:04.520 --> 00:01:07.260
+Distribution: of one, two or three
+variables.
+
+16
+00:01:07.940 --> 00:01:10.700
+Relationship: between two variables, or
+three.
+
+17
+00:01:11.240 --> 00:01:15.800
+And composition: the parts of a whole,
+static or changing over time.
+
+18
+00:01:16.370 --> 00:01:19.210
+Each branch splits again, with questions
+such as:
+
+19
+00:01:19.650 --> 00:01:23.170
+do you have few items or many, few periods
+or many?
+
+20
+00:01:24.350 --> 00:01:26.650
+At the end of each path, you find a chart
+type.
+
+21
+00:01:28.400 --> 00:01:32.060
+Let's use a chooser on Almera, with a
+question of ours:
+
+22
+00:01:32.900 --> 00:01:35.420
+do stations with more docks have more
+rentals?
+
+23
+00:01:36.200 --> 00:01:38.240
+This is about how two things go together:
+
+24
+00:01:38.900 --> 00:01:45.520
+a relationship. On Abela's chooser,
+relationship, then two variables, leads to a
+
+25
+00:01:45.520 --> 00:01:49.720
+scatter chart. Last step: justify the
+choice in one sentence.
+
+26
+00:01:50.500 --> 00:01:55.340
+Ours: there are two numbers for each
+station, and the question is how they move
+
+27
+00:01:55.340 --> 00:01:57.960
+together; a scatter chart shows both at
+once.
+
+28
+00:01:59.900 --> 00:02:03.500
+Here is that scatter chart, with the data
+of Module 6:
+
+29
+00:02:04.240 --> 00:02:07.880
+one point per station, its docks across
+and its rentals up.
+
+30
+00:02:07.880 --> 00:02:11.320
+Rail Station is left out, to keep the
+scale readable.
+
+31
+00:02:11.980 --> 00:02:13.837
+And you can see the answer immediately:
+
+32
+00:02:14.480 --> 00:02:17.420
+more docks, more rentals. The points rise
+together.
+
+33
+00:02:19.410 --> 00:02:23.610
+Now change the question, and the same data
+lead to other charts.
+
+34
+00:02:24.470 --> 00:02:26.184
+Which district has the most rentals?
+
+35
+00:02:27.090 --> 00:02:30.150
+That is a comparison among a few items: a
+column chart.
+
+36
+00:02:30.790 --> 00:02:33.370
+How are the rentals of the stations
+spread?
+
+37
+00:02:34.310 --> 00:02:36.310
+A distribution of a single variable:
+
+38
+00:02:36.910 --> 00:02:39.815
+a column histogram, like the one at the
+start of this module.
+
+39
+00:02:40.480 --> 00:02:44.400
+Docks against rentals is the relationship
+you just saw.
+
+40
+00:02:44.880 --> 00:02:50.460
+And the share of each district in the
+total is a composition: a pie chart.
+
+41
+00:02:51.070 --> 00:02:56.490
+Same data, four questions, four different
+charts: start from your question.
+
+42
+00:02:58.500 --> 00:03:02.200
+A chooser suggests a chart type, but the
+choice remains yours.
+
+43
+00:03:02.920 --> 00:03:04.620
+So justify it in one sentence:
+
+44
+00:03:05.260 --> 00:03:08.200
+what you want to show, and why this chart
+shows it.
+
+45
+00:03:08.720 --> 00:03:13.120
+When a chooser names a chart you have not
+met, go back to Module 3:
+
+46
+00:03:13.120 --> 00:03:15.940
+it grouped chart types by purpose, with
+examples of each.
+
+47
+00:03:16.590 --> 00:03:22.010
+As one of the choosers warns, its own system is
+not perfect, but it still works as a
+
+48
+00:03:22.010 --> 00:03:26.850
+useful guide. Your question, your data and
+your reader decide.

@@ -1,0 +1,163 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.780
+In the course materials, a dataset will
+often have missing values in some cells.
+
+2
+00:00:10.580 --> 00:00:12.675
+You met them in the checklist, at item
+four.
+
+3
+00:00:13.060 --> 00:00:17.540
+This pill does two things: it helps you
+recognise how a missing value is written,
+
+4
+00:00:18.070 --> 00:00:19.832
+and decide how to show it on a chart.
+
+5
+00:00:21.530 --> 00:00:24.387
+You met five ways to write a missing value
+in the checklist:
+
+6
+00:00:24.770 --> 00:00:29.270
+NULL, N/A, an empty cell, a zero and a
+dash.
+
+7
+00:00:30.360 --> 00:00:33.120
+One of them needs more care than the
+others: the zero.
+
+8
+00:00:34.960 --> 00:00:41.440
+An invented example: the visitors of a small
+gallery, Hill Gallery, in thousands per
+
+9
+00:00:41.440 --> 00:00:45.570
+year. In 2020 the file says N/A: clearly
+missing.
+
+10
+00:00:46.450 --> 00:00:52.730
+In 2019 it says zero. Did nobody visit the
+gallery, or was the number simply not
+
+11
+00:00:52.730 --> 00:00:53.730
+recorded?
+
+12
+00:00:53.900 --> 00:00:58.260
+In our reading, a zero can be a true value
+or a missing one, and the cell alone
+
+13
+00:00:58.260 --> 00:01:03.180
+cannot tell you. Look for the answer in the data
+dictionary or in the documentation.
+
+14
+00:01:04.140 --> 00:01:09.120
+Here, the invented documentation says the
+gallery was open every year, but the data
+
+15
+00:01:09.120 --> 00:01:11.540
+for 2019 and 2020 was not collected.
+
+16
+00:01:12.220 --> 00:01:13.506
+So both values are missing.
+
+17
+00:01:15.300 --> 00:01:20.080
+If you chart the file as it is, the zero
+becomes a real value, and the line falls
+
+18
+00:01:20.080 --> 00:01:24.680
+from 31 thousand in 2018 to zero in 2019.
+
+19
+00:01:25.370 --> 00:01:28.910
+If your tool also skips the N/A, the chart
+tells a false story:
+
+20
+00:01:29.670 --> 00:01:31.575
+the gallery emptied, and then recovered.
+
+21
+00:01:31.990 --> 00:01:33.650
+Now remove the two missing years.
+
+22
+00:01:34.410 --> 00:01:36.610
+The line goes straight from 31 to 34.
+
+23
+00:01:37.310 --> 00:01:40.310
+It looks better, but it hides that two
+years are missing.
+
+24
+00:01:40.960 --> 00:01:42.674
+The third choice is to show the gap:
+
+25
+00:01:43.400 --> 00:01:47.440
+break the line, and mark the years with no
+data on the chart, so the reader sees
+
+26
+00:01:47.440 --> 00:01:48.440
+what is missing.
+
+27
+00:01:49.830 --> 00:01:54.070
+In our example, hiding the gap makes a
+smoother chart, but the reader cannot see
+
+28
+00:01:54.070 --> 00:01:58.320
+that two years are missing. The course
+materials suggest the other way:
+
+29
+00:01:59.040 --> 00:02:02.960
+plotting the missing values tells your audience
+that you are dealing with data, not
+
+30
+00:02:02.960 --> 00:02:04.420
+with some absolute truth.
+
+31
+00:02:05.080 --> 00:02:07.794
+It is a way to be honest and transparent
+about your work.
+
+32
+00:02:08.440 --> 00:02:10.059
+How to do it depends on your data.
+
+33
+00:02:11.910 --> 00:02:17.190
+So: when you clean, use one format for
+missing values, and check every zero.
+
+34
+00:02:17.770 --> 00:02:21.850
+When you chart the data, mark what is missing, and
+write it in your cleaning report.
+
+35
+00:02:22.750 --> 00:02:25.190
+Module 7 comes back to charts.

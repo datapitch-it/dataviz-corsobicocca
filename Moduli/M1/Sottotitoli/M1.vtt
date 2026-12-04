@@ -1,0 +1,1902 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.860
+Your exam in Data Visualization is a
+single project work.
+
+2
+00:00:09.680 --> 00:00:13.100
+It is individual, and you submit it as a
+PDF.
+
+3
+00:00:14.040 --> 00:00:17.120
+The PDF includes a link to a repository:
+
+4
+00:00:18.140 --> 00:00:21.960
+a GitHub repository, a Drive folder or
+anything else.
+
+5
+00:00:23.160 --> 00:00:26.920
+There, the instructor must be able to
+check how you built the PDF.
+
+6
+00:00:27.800 --> 00:00:33.220
+This pill shows the whole path of the project
+work, from the first question to the
+
+7
+00:00:33.220 --> 00:00:34.220
+submission.
+
+8
+00:00:35.540 --> 00:00:40.040
+In the course materials, you typically start a
+project by asking yourself questions.
+
+9
+00:00:40.980 --> 00:00:44.680
+One of them: what research question should
+your dataset answer?
+
+10
+00:00:45.220 --> 00:00:50.960
+And thus, what variables should the dataset
+contain, so that you can formulate an
+
+11
+00:00:50.960 --> 00:00:56.480
+answer? And how close can you get to the
+ideal dataset?
+
+12
+00:00:56.480 --> 00:01:01.480
+In the course materials, your choices are,
+inevitably, shaped by the data you can
+
+13
+00:01:01.480 --> 00:01:05.720
+get access to. So your question and your
+data go together.
+
+14
+00:01:06.420 --> 00:01:09.960
+In the course rules, Eurostat datasets are
+offered as examples.
+
+15
+00:01:10.860 --> 00:01:15.260
+You are encouraged to look for other data,
+on Eurostat or from other sources.
+
+16
+00:01:17.360 --> 00:01:22.320
+The course follows the path of a data
+story, and your project work can follow it
+
+17
+00:01:22.320 --> 00:01:25.020
+too. Step one is the question:
+
+18
+00:01:25.520 --> 00:01:26.568
+what you want to know.
+
+19
+00:01:27.020 --> 00:01:34.320
+Step two, Find: where your data come from,
+how you verify them, and their licences.
+
+20
+00:01:34.320 --> 00:01:40.360
+Step three, Clean: the quality of the data,
+cleaning them, and documenting what you
+
+21
+00:01:40.360 --> 00:01:45.420
+did. Step four, Analyze: you find the
+story in the data.
+
+22
+00:01:46.420 --> 00:01:49.540
+Step five, Visualize: you design the
+chart.
+
+23
+00:01:50.210 --> 00:01:56.350
+Step six, Present: you tell the story,
+honestly and accessibly.
+
+24
+00:01:56.350 --> 00:02:00.890
+Each step, from Find to Present, has its
+own module in this course.
+
+25
+00:02:02.830 --> 00:02:04.690
+Here is an invented example.
+
+26
+00:02:05.530 --> 00:02:09.310
+In an imaginary town there are four sports
+centres.
+
+27
+00:02:09.310 --> 00:02:14.490
+A student asks: which one has the most
+visits, for each resident of its area?
+
+28
+00:02:15.080 --> 00:02:19.840
+Find: the student needs two datasets, the
+visits and the residents.
+
+29
+00:02:20.840 --> 00:02:23.554
+Each one has a licence, and the student
+takes note of it.
+
+30
+00:02:23.900 --> 00:02:29.180
+Clean: the two files write the centre names in
+different ways, so the student makes
+
+31
+00:02:29.180 --> 00:02:31.580
+them the same, and documents this step.
+
+32
+00:02:32.780 --> 00:02:35.360
+Analyze: the visits are divided by the
+residents.
+
+33
+00:02:36.150 --> 00:02:40.350
+Visualize: the chart has one bar for each
+centre.
+
+34
+00:02:40.350 --> 00:02:46.490
+Present: the title gives the answer to the
+question, and a short text states the two
+
+35
+00:02:46.490 --> 00:02:47.490
+licences.
+
+36
+00:02:49.030 --> 00:02:52.930
+Whatever your question is, the course
+rules ask for these things.
+
+37
+00:02:53.830 --> 00:02:59.230
+First, a link to your repository, with
+your methodology, your raw data and the
+
+38
+00:02:59.230 --> 00:03:00.563
+transformations you applied.
+
+39
+00:03:01.160 --> 00:03:03.040
+Second, the licence of your data.
+
+40
+00:03:03.940 --> 00:03:05.720
+Each source must allow reuse:
+
+41
+00:03:06.600 --> 00:03:09.460
+you must find the licence, and state it in
+your PDF.
+
+42
+00:03:10.220 --> 00:03:14.920
+If the licence does not allow reuse, you
+may use those data only with a clear,
+
+43
+00:03:14.920 --> 00:03:16.587
+written permission from the author.
+
+44
+00:03:17.320 --> 00:03:20.320
+You state it in your PDF, and keep it in
+your repository.
+
+45
+00:03:21.200 --> 00:03:24.540
+Third, a Creative Commons licence for your
+own work.
+
+46
+00:03:25.220 --> 00:03:28.980
+You choose it, but it must be compatible
+with the licence of your data.
+
+47
+00:03:29.800 --> 00:03:32.740
+A wrong licence is an error, and it
+affects the grading.
+
+48
+00:03:33.450 --> 00:03:36.430
+The course template shows the sections
+your PDF must have.
+
+49
+00:03:37.350 --> 00:03:42.070
+And the details of the rules on AI are in
+the module on using AI, and in the
+
+50
+00:03:42.070 --> 00:03:43.070
+Learning Agreement.
+
+51
+00:03:44.670 --> 00:03:50.190
+First comes a draft. The exam follows a
+mandatory process, with a pre-assessment
+
+52
+00:03:50.190 --> 00:03:55.810
+phase: if you register for an exam session, you
+must send a draft of your project
+
+53
+00:03:55.810 --> 00:03:59.840
+work first. The draft is a PDF with the
+link to your repository.
+
+54
+00:04:00.800 --> 00:04:04.020
+You send it on the e-Learning page of the
+exam session.
+
+55
+00:04:04.680 --> 00:04:08.780
+Your repository must be ready with it,
+even if it is not complete.
+
+56
+00:04:09.490 --> 00:04:12.270
+Then the instructor gives you feedback,
+within seven days.
+
+57
+00:04:13.090 --> 00:04:15.042
+There is no fixed last day for the draft:
+
+58
+00:04:15.770 --> 00:04:17.650
+send it early enough to make the fixes.
+
+59
+00:04:18.490 --> 00:04:20.090
+Module 0 shows how to plan it.
+
+60
+00:04:20.630 --> 00:04:23.110
+Third, you adapt the draft to the
+feedback.
+
+61
+00:04:24.270 --> 00:04:27.470
+Fourth, you upload your project work to
+the e-Learning page.
+
+62
+00:04:28.130 --> 00:04:30.330
+The deadline is the date of the exam
+session.
+
+63
+00:04:30.930 --> 00:04:35.710
+If the pre-assessment is not completed, the
+instructor may lower your grade, at the
+
+64
+00:04:35.710 --> 00:04:36.853
+instructor's discretion.
+
+65
+00:04:38.500 --> 00:04:40.440
+To sum up, the path has two parts.
+
+66
+00:04:41.580 --> 00:04:43.104
+First, from a question to a PDF:
+
+67
+00:04:43.740 --> 00:04:49.000
+you find data with a licence that allows
+reuse, clean and analyse them, design your
+
+68
+00:04:49.000 --> 00:04:50.660
+charts, and tell your story.
+
+69
+00:04:51.230 --> 00:04:53.370
+Then, from a draft to the upload:
+
+70
+00:04:54.150 --> 00:04:59.770
+you send the draft, receive feedback, adapt your
+work, and upload it by the date of
+
+71
+00:04:59.770 --> 00:05:03.540
+the exam session. You can start with the
+first step now:
+
+72
+00:05:04.140 --> 00:05:07.100
+write down one question, in one sentence.
+
+73
+00:05:07.700 --> 00:05:09.400
+Keep what shows how you worked:
+
+74
+00:05:09.900 --> 00:05:11.260
+you may have to explain it.
+
+75
+00:05:23.100 --> 00:05:25.640
+For your PDF, the course has a template:
+
+76
+00:05:26.200 --> 00:05:30.180
+a slide file that you fill in, and then
+export to PDF.
+
+77
+00:05:31.000 --> 00:05:32.476
+You find it on the course page.
+
+78
+00:05:32.930 --> 00:05:37.410
+The template gives the sections of your
+project work, and says what each section
+
+79
+00:05:37.410 --> 00:05:43.170
+must contain. Your draft and the project
+work you upload have the same sections,
+
+80
+00:05:43.170 --> 00:05:45.790
+with the same titles, in the same order.
+
+81
+00:05:46.380 --> 00:05:51.940
+On each slide to fill in, the instructions
+are in a pink box marked delete before
+
+82
+00:05:51.940 --> 00:05:56.160
+upload. The examples come from the
+invented sports centres of this module.
+
+83
+00:05:56.820 --> 00:06:01.500
+This pill shows what the template asks
+for, section by section, so that you can
+
+84
+00:06:01.500 --> 00:06:02.940
+check your draft against it.
+
+85
+00:06:04.730 --> 00:06:09.310
+First, what is free. You do not have to
+use the graphics of the template.
+
+86
+00:06:09.310 --> 00:06:14.890
+Colours, typefaces, the layout, and the
+design of your slides or pages are your
+
+87
+00:06:14.890 --> 00:06:18.580
+choice. You may start from another
+template, or make your own.
+
+88
+00:06:19.710 --> 00:06:24.970
+What is not free: in the course rules, your
+project work must have the sections of
+
+89
+00:06:24.970 --> 00:06:28.410
+the course template, with the same titles,
+and in the same order.
+
+90
+00:06:29.400 --> 00:06:31.320
+Here is the first page of the template.
+
+91
+00:06:32.180 --> 00:06:34.260
+On the right, the sections in their order:
+
+92
+00:06:34.260 --> 00:06:37.700
+from the cover to the two appendices at
+the end.
+
+93
+00:06:38.270 --> 00:06:42.450
+So: any design you like, but the same
+sections, in the same order.
+
+94
+00:06:44.280 --> 00:06:49.040
+The cover has the title of your project work,
+your name, your student ID and e-mail
+
+95
+00:06:49.040 --> 00:06:54.320
+address, one link to your repository, and
+one line with the licence of your work.
+
+96
+00:06:54.910 --> 00:06:56.710
+Section one, Research questions:
+
+97
+00:06:57.710 --> 00:07:03.170
+one primary question, in one sentence,
+that your data can answer, and two or more
+
+98
+00:07:03.170 --> 00:07:05.890
+secondary questions that help you answer
+it.
+
+99
+00:07:06.450 --> 00:07:13.370
+Number them: Q1 is the primary question;
+Q2, Q3 and so on are the secondary ones.
+
+100
+00:07:13.970 --> 00:07:15.890
+Section two, About the data:
+
+101
+00:07:15.890 --> 00:07:22.170
+for each dataset, who publishes it and
+what it measures; then its quality and
+
+102
+00:07:22.170 --> 00:07:23.950
+limits, and how you cleaned it.
+
+103
+00:07:24.390 --> 00:07:27.670
+Section three, Sources and licences:
+
+104
+00:07:27.670 --> 00:07:32.210
+for each source, its licence, the terms of
+use with a link, and a written
+
+105
+00:07:32.210 --> 00:07:33.570
+permission, if you need one.
+
+106
+00:07:34.070 --> 00:07:40.470
+Section four, Methodology: how you got the
+data, the transformations in order, and
+
+107
+00:07:40.470 --> 00:07:42.450
+where each part is in your repository.
+
+108
+00:07:44.580 --> 00:07:49.820
+Section five, Findings: short statements,
+with their numbers, and the question each
+
+109
+00:07:49.820 --> 00:07:53.650
+one answers. Section six, Visualisations
+and story:
+
+110
+00:07:54.470 --> 00:07:59.750
+for each chart, a title that says the result, and
+a line, Answers, with the number
+
+111
+00:07:59.750 --> 00:08:04.470
+of the question it answers. Under the chart, one
+line with the source of the data,
+
+112
+00:08:05.030 --> 00:08:06.810
+its licence and the tool you used.
+
+113
+00:08:07.490 --> 00:08:09.810
+Section seven, Answer and limits:
+
+114
+00:08:10.650 --> 00:08:14.750
+the answer to your primary question, with
+its numbers, then to your other questions,
+
+115
+00:08:15.190 --> 00:08:17.930
+one by one, and what your data cannot
+tell.
+
+116
+00:08:18.790 --> 00:08:21.730
+The template suggests that your pitch
+tells a story:
+
+117
+00:08:22.450 --> 00:08:25.970
+each chart and each text answers one of
+your research questions.
+
+118
+00:08:26.770 --> 00:08:32.150
+Section eight, Exercises: one row for each
+exercise you did, with the link to its
+
+119
+00:08:32.150 --> 00:08:37.490
+proof. In the course rules, if a mandatory
+exercise is missing, your project work is
+
+120
+00:08:37.490 --> 00:08:40.750
+not graded. Section nine, Licence of this
+work:
+
+121
+00:08:41.450 --> 00:08:46.230
+a Creative Commons licence, compatible with the
+licence of your data, and why it is
+
+122
+00:08:46.230 --> 00:08:47.230
+compatible.
+
+123
+00:08:48.500 --> 00:08:54.880
+Then two appendices. Appendix A, Generative AI
+Usage, is mandatory, even if you used
+
+124
+00:08:54.880 --> 00:08:57.740
+no generative AI: in that case, you state
+it explicitly.
+
+125
+00:08:58.680 --> 00:09:02.960
+It has one row for each AI interaction
+that had consequences on your work.
+
+126
+00:09:03.600 --> 00:09:07.140
+The module on using AI has a model
+appendix, with complete rows.
+
+127
+00:09:07.800 --> 00:09:11.120
+Appendix B, Changes after the feedback, is
+optional.
+
+128
+00:09:11.820 --> 00:09:15.940
+You use it only in the project work you
+upload after the feedback on your draft.
+
+129
+00:09:16.650 --> 00:09:19.590
+The template suggests one row for each
+point of the feedback:
+
+130
+00:09:20.230 --> 00:09:22.130
+what you changed, or why you did not.
+
+131
+00:09:22.720 --> 00:09:26.300
+So, whatever you did with AI, Appendix A
+is always there.
+
+132
+00:09:28.080 --> 00:09:29.920
+Look at one slide of the template:
+
+133
+00:09:30.420 --> 00:09:31.944
+the first chart, in section six.
+
+134
+00:09:32.620 --> 00:09:34.287
+On the left, the parts you fill in.
+
+135
+00:09:34.800 --> 00:09:37.038
+On the right, a pink box with the
+instructions.
+
+136
+00:09:37.570 --> 00:09:38.951
+Each instruction has a label.
+
+137
+00:09:39.610 --> 00:09:43.590
+Rule: it comes from the course rules, from
+the Learning Agreement, or from the
+
+138
+00:09:43.590 --> 00:09:44.923
+instructions of an exercise.
+
+139
+00:09:45.470 --> 00:09:46.850
+It applies whatever you do.
+
+140
+00:09:47.400 --> 00:09:51.980
+Template: it is a requirement of the
+template, like the line under each chart.
+
+141
+00:09:52.840 --> 00:09:55.650
+Suggested: it is our advice, and you may
+do it differently.
+
+142
+00:09:56.300 --> 00:09:59.000
+When a slide is done, delete its pink box.
+
+143
+00:09:59.800 --> 00:10:02.880
+Delete also every slide marked delete
+before upload:
+
+144
+00:10:03.540 --> 00:10:05.020
+they are instructions for you.
+
+145
+00:10:06.780 --> 00:10:08.840
+Some requirements are about the whole PDF.
+
+146
+00:10:10.100 --> 00:10:14.880
+One link to your repository, the same
+everywhere in the PDF, and it must open.
+
+147
+00:10:15.520 --> 00:10:19.940
+In the course rules, you use at least two
+different visualization tools.
+
+148
+00:10:20.740 --> 00:10:23.620
+The line under each chart says which tool
+you used.
+
+149
+00:10:24.250 --> 00:10:29.430
+The template also asks for numbered
+slides, and for a project work written in
+
+150
+00:10:29.430 --> 00:10:34.430
+English. It suggests from 15 to 25 pages,
+appendices excluded.
+
+151
+00:10:35.190 --> 00:10:37.150
+It is a suggestion, not a limit.
+
+152
+00:10:39.020 --> 00:10:44.760
+Now an invented example. A student has a
+first draft on the sports centres of the
+
+153
+00:10:44.760 --> 00:10:49.460
+imaginary town, and checks it against the
+template, one requirement at a time.
+
+154
+00:10:49.970 --> 00:10:53.790
+The cover and the nine sections are all
+there, with their titles and in order.
+
+155
+00:10:54.590 --> 00:10:59.730
+But Appendix A is missing: the student
+used no AI, and left it out.
+
+156
+00:11:00.390 --> 00:11:04.170
+It is mandatory anyway: one sentence that
+says so is enough.
+
+157
+00:11:04.840 --> 00:11:09.340
+The cover has a link to the repository,
+but section four has a different one.
+
+158
+00:11:10.080 --> 00:11:12.366
+The student keeps one link, the same
+everywhere.
+
+159
+00:11:12.960 --> 00:11:16.980
+Each chart has its line with source,
+licence and tool.
+
+160
+00:11:17.540 --> 00:11:20.100
+But that line shows the same tool for both
+charts:
+
+161
+00:11:20.800 --> 00:11:22.705
+at least two different tools are needed.
+
+162
+00:11:22.950 --> 00:11:28.910
+Last, no pink box is left. So three checks
+are OK, and three things are to fix,
+
+163
+00:11:29.270 --> 00:11:30.910
+found before the draft is sent.
+
+164
+00:11:32.720 --> 00:11:36.940
+To sum up: the template gives the sections
+of your PDF, and what each one must
+
+165
+00:11:36.940 --> 00:11:41.800
+contain. Your design is free; the sections,
+their titles and their order are not.
+
+166
+00:11:42.480 --> 00:11:44.520
+To check your draft, ask three questions.
+
+167
+00:11:45.360 --> 00:11:47.780
+Is every section there, with its title, in
+order?
+
+168
+00:11:48.660 --> 00:11:51.184
+Does each section contain what the
+template asks for?
+
+169
+00:11:51.640 --> 00:11:53.592
+Does the whole PDF meet its requirements?
+
+170
+00:11:54.400 --> 00:11:58.360
+Start your PDF from the template now, and
+fill it in at every step.
+
+171
+00:11:58.940 --> 00:12:01.840
+Before you send your draft, ask these
+three questions again:
+
+172
+00:12:02.400 --> 00:12:03.760
+Module 9 comes back to them.
+
+173
+00:12:15.567 --> 00:12:19.447
+You may work on the same data, or the same
+dataset, as other students:
+
+174
+00:12:20.147 --> 00:12:21.385
+the course rules allow it.
+
+175
+00:12:21.727 --> 00:12:25.247
+But your project work must be different,
+with different analyses.
+
+176
+00:12:26.237 --> 00:12:30.617
+This pill shows three ways to turn a
+shared dataset into your own project.
+
+177
+00:12:31.457 --> 00:12:33.600
+All three are examples from the course
+rules.
+
+178
+00:12:35.487 --> 00:12:37.547
+The first way: different indicators.
+
+179
+00:12:38.467 --> 00:12:44.107
+An indicator is what you measure, for example a
+total, or the share of a group in
+
+180
+00:12:44.107 --> 00:12:46.757
+the total. The second way: a different
+focus.
+
+181
+00:12:47.497 --> 00:12:50.657
+You use the same dataset, but you look at
+one part of it:
+
+182
+00:12:50.977 --> 00:12:53.597
+for example, one place, over several
+years.
+
+183
+00:12:54.257 --> 00:12:58.417
+The third way: the same dataset, crossed
+with different data.
+
+184
+00:12:58.977 --> 00:13:02.997
+You add a second dataset, and you ask a
+question that needs both.
+
+185
+00:13:04.967 --> 00:13:08.647
+Let us see the three ways on an invented
+dataset.
+
+186
+00:13:08.647 --> 00:13:12.607
+An imaginary town counts the visits to its
+four sports centres:
+
+187
+00:13:12.607 --> 00:13:15.087
+Hill, River, Station and Lake.
+
+188
+00:13:15.707 --> 00:13:21.527
+For each centre, it gives the visits in 2025, and
+how many were made by people under
+
+189
+00:13:21.527 --> 00:13:27.757
+18. Hill has 40,000 visits, and 8,000 of
+them by under-18s.
+
+190
+00:13:28.107 --> 00:13:32.327
+The dataset also covers the years from
+2021 to 2024.
+
+191
+00:13:33.607 --> 00:13:35.727
+Imagine four students who all choose it.
+
+192
+00:13:37.477 --> 00:13:40.191
+The first student asks: which centre has
+the most visits?
+
+193
+00:13:41.057 --> 00:13:46.417
+The indicator is the total number of visits, and
+the answer is Hill, with 40,000.
+
+194
+00:13:46.767 --> 00:13:49.287
+Lake comes last, with 12,000.
+
+195
+00:13:49.287 --> 00:13:54.027
+This is one project. Now look at what the
+other three students do with the same
+
+196
+00:13:54.027 --> 00:13:55.027
+dataset.
+
+197
+00:13:56.377 --> 00:14:00.917
+The second student asks: which centre has
+the highest share of visits by people
+
+198
+00:14:00.917 --> 00:14:03.717
+under 18? This is another indicator.
+
+199
+00:14:03.717 --> 00:14:07.757
+For Hill, it is 8,000 of 40,000:
+
+200
+00:14:07.757 --> 00:14:09.257
+20 percent, the lowest.
+
+201
+00:14:09.947 --> 00:14:13.507
+For Station, it is 9,000 of 18,000:
+
+202
+00:14:13.507 --> 00:14:18.427
+50 percent. Station is only third by total
+visits, but it is first here.
+
+203
+00:14:18.997 --> 00:14:23.457
+Same dataset, another indicator, another
+question: a different project.
+
+204
+00:14:25.357 --> 00:14:30.077
+The third student changes the focus, and
+looks at one part of the dataset:
+
+205
+00:14:30.077 --> 00:14:32.297
+one centre, Lake, year by year.
+
+206
+00:14:32.837 --> 00:14:35.037
+The question is: how did its visits
+change?
+
+207
+00:14:35.747 --> 00:14:38.767
+In 2021, Lake had 20,000 visits.
+
+208
+00:14:39.447 --> 00:14:45.067
+In 2025, it had 12,000. It lost 8,000
+visits, 40 percent.
+
+209
+00:14:45.417 --> 00:14:49.097
+The first two projects compare the four
+centres in 2025:
+
+210
+00:14:49.877 --> 00:14:51.077
+they could not show this.
+
+211
+00:14:52.947 --> 00:14:56.947
+The fourth student crosses the visits with
+a second dataset:
+
+212
+00:14:56.947 --> 00:15:00.027
+the residents of the area of each centre,
+from another source.
+
+213
+00:15:00.747 --> 00:15:03.137
+Both datasets have the name of the centre.
+
+214
+00:15:03.487 --> 00:15:08.587
+The question is: which centre has the most
+visits for each resident of its area?
+
+215
+00:15:09.467 --> 00:15:12.227
+Hill has 40,000 visits and 20,000
+residents:
+
+216
+00:15:12.227 --> 00:15:13.967
+2 visits per resident.
+
+217
+00:15:14.547 --> 00:15:17.967
+Lake has 12,000 visits, but only 3,000
+residents:
+
+218
+00:15:17.967 --> 00:15:19.727
+4 visits per resident.
+
+219
+00:15:21.747 --> 00:15:26.187
+As a chart, project four has one bar for
+each centre, ordered by visits per
+
+220
+00:15:26.187 --> 00:15:30.667
+resident. Lake was last in the first
+project: here it is first.
+
+221
+00:15:32.587 --> 00:15:36.267
+So the four students share one dataset,
+and they have four questions.
+
+222
+00:15:36.947 --> 00:15:38.661
+The first one looks at total visits.
+
+223
+00:15:39.097 --> 00:15:43.417
+The second one changed the indicator, the
+third one the focus, and the fourth one
+
+224
+00:15:43.417 --> 00:15:44.417
+added other data.
+
+225
+00:15:46.277 --> 00:15:48.177
+The course rules also give a limit.
+
+226
+00:15:49.017 --> 00:15:53.497
+Changing only the colours, the title or the chart
+type, or any combination of them,
+
+227
+00:15:53.497 --> 00:15:55.137
+is not a different analysis.
+
+228
+00:15:56.007 --> 00:15:57.817
+Take the first invented project again.
+
+229
+00:15:58.447 --> 00:16:03.107
+With dots instead of bars, it still shows
+the same numbers, and it still answers the
+
+230
+00:16:03.107 --> 00:16:05.867
+same question: which centre has the most
+visits?
+
+231
+00:16:07.837 --> 00:16:11.457
+When you cross your data with a second
+dataset, check the licence again.
+
+232
+00:16:12.017 --> 00:16:16.497
+In the course rules, each source must
+allow reuse, or you need a clear, written
+
+233
+00:16:16.497 --> 00:16:19.737
+permission from its author, which you keep
+in your repository.
+
+234
+00:16:20.797 --> 00:16:24.477
+And you state its licence in your PDF,
+like the first one.
+
+235
+00:16:24.957 --> 00:16:30.237
+And the Creative Commons licence of your
+own work must be compatible with the
+
+236
+00:16:30.237 --> 00:16:33.367
+licence of your data: now, of both
+datasets.
+
+237
+00:16:34.967 --> 00:16:38.887
+To turn a shared dataset into your own
+project, we suggest four steps.
+
+238
+00:16:39.687 --> 00:16:41.306
+Look at what the dataset contains:
+
+239
+00:16:41.867 --> 00:16:42.987
+columns, places, years.
+
+240
+00:16:43.667 --> 00:16:47.707
+Choose one way: another indicator, another
+focus, or other data.
+
+241
+00:16:48.467 --> 00:16:50.747
+Then write your own question, in one
+sentence.
+
+242
+00:16:51.587 --> 00:16:55.227
+Last, check: are your analyses different
+from the ones you know of?
+
+243
+00:16:55.647 --> 00:16:59.747
+The rule asks for a different project
+work, with different analyses.
+
+244
+00:17:11.800 --> 00:17:13.740
+Three things go in your repository:
+
+245
+00:17:14.760 --> 00:17:18.800
+your raw data, the transformations you
+applied, and your methodology.
+
+246
+00:17:19.880 --> 00:17:21.620
+Your PDF includes a link to it.
+
+247
+00:17:22.055 --> 00:17:26.315
+It can be a GitHub repository, a Drive
+folder or anything else.
+
+248
+00:17:27.135 --> 00:17:31.275
+The instructor must be able to open it,
+and to check how you built the PDF.
+
+249
+00:17:32.155 --> 00:17:37.295
+If you want, you may use the same repository for
+the exercises and for the project
+
+250
+00:17:37.295 --> 00:17:38.295
+work.
+
+251
+00:17:39.465 --> 00:17:41.385
+What do these three terms mean?
+
+252
+00:17:42.285 --> 00:17:47.305
+In our explanation, the raw data are the
+files as you got them from the source.
+
+253
+00:17:48.055 --> 00:17:53.375
+The transformations are every change you make,
+from the raw data to the data of your
+
+254
+00:17:53.375 --> 00:17:57.735
+charts: for example, a filter, a
+correction, or a calculation.
+
+255
+00:17:58.645 --> 00:18:01.385
+And the methodology says how you worked:
+
+256
+00:18:01.925 --> 00:18:05.325
+your question, your sources, and the
+choices you made.
+
+257
+00:18:07.125 --> 00:18:09.744
+The course materials give three tips for
+data cleaning.
+
+258
+00:18:10.505 --> 00:18:12.785
+The biggest danger is the loss of
+information:
+
+259
+00:18:13.425 --> 00:18:16.585
+when the cleaned data replaces the
+original data.
+
+260
+00:18:17.285 --> 00:18:20.745
+So, first, keep the originals, as much as
+needed.
+
+261
+00:18:21.355 --> 00:18:23.495
+Second, document your steps.
+
+262
+00:18:24.315 --> 00:18:28.835
+It is a must if you want to be transparent
+about your work, and it helps you to
+
+263
+00:18:28.835 --> 00:18:30.615
+replicate the process in the future.
+
+264
+00:18:31.165 --> 00:18:33.305
+Third, consider coding your cleaning:
+
+265
+00:18:34.045 --> 00:18:38.125
+it adds documentation and replication,
+without extra steps.
+
+266
+00:18:38.685 --> 00:18:42.425
+Code is outside the scope of this course,
+so it is your choice.
+
+267
+00:18:43.105 --> 00:18:48.225
+The module on cleaning data shows how to keep the
+originals and document your steps.
+
+268
+00:18:50.165 --> 00:18:51.594
+How can you organise all this?
+
+269
+00:18:52.445 --> 00:18:54.445
+The course rules do not fix a structure:
+
+270
+00:18:55.285 --> 00:19:01.065
+this is our suggestion. Start with a README, a
+short text that says what is where.
+
+271
+00:19:01.685 --> 00:19:03.605
+One folder for the raw data:
+
+272
+00:19:04.065 --> 00:19:07.505
+the original files, unchanged. One for the
+transformations:
+
+273
+00:19:08.525 --> 00:19:11.205
+your steps, your formulas or your code.
+
+274
+00:19:11.865 --> 00:19:14.465
+One for the data behind each chart.
+
+275
+00:19:14.465 --> 00:19:19.065
+And one for the method: your question,
+your sources, and your choices.
+
+276
+00:19:21.145 --> 00:19:25.385
+Here is a test: choose one number in your
+PDF, and follow it back.
+
+277
+00:19:26.245 --> 00:19:28.485
+Take the invented sports centres:
+
+278
+00:19:28.485 --> 00:19:30.785
+Lake has 4 visits per resident.
+
+279
+00:19:31.425 --> 00:19:34.765
+The file with the chart data says where
+the number comes from:
+
+280
+00:19:34.765 --> 00:19:38.285
+12,000 visits, divided by 3,000 residents.
+
+281
+00:19:39.115 --> 00:19:41.155
+The transformations say what was done:
+
+282
+00:19:41.895 --> 00:19:47.775
+the centre names made the same, only the
+year 2025 kept, the residents of each area
+
+283
+00:19:47.775 --> 00:19:52.015
+added. And the raw data are the two
+original files.
+
+284
+00:19:52.725 --> 00:19:58.065
+If someone who does not know your work can
+go from the number to the raw data, your
+
+285
+00:19:58.065 --> 00:19:59.265
+project is checkable.
+
+286
+00:20:01.045 --> 00:20:02.985
+Compare two invented repositories.
+
+287
+00:20:04.145 --> 00:20:07.505
+In the first one, there is one final file,
+already cleaned.
+
+288
+00:20:08.265 --> 00:20:13.345
+There is no note of what changed, there is
+no method, and only the author can open
+
+289
+00:20:13.345 --> 00:20:14.325
+the link.
+
+290
+00:20:14.325 --> 00:20:19.765
+In the second one, there are the original
+files and the chart data, one line for
+
+291
+00:20:19.765 --> 00:20:23.845
+each step, a page on the method, and a
+link that the instructor can open.
+
+292
+00:20:24.465 --> 00:20:26.885
+The question behind the comparison is
+simple:
+
+293
+00:20:27.745 --> 00:20:31.865
+can someone else repeat your steps? Only
+in the second one.
+
+294
+00:20:33.585 --> 00:20:37.565
+Before you put the link in the PDF, do
+these four checks:
+
+295
+00:20:38.345 --> 00:20:39.821
+two come from the course rules.
+
+296
+00:20:40.585 --> 00:20:44.025
+Open the link: the instructor must be able
+to open it, not only you.
+
+297
+00:20:44.665 --> 00:20:46.765
+The course rules say how to give access.
+
+298
+00:20:47.515 --> 00:20:49.229
+Look at the raw data and the method:
+
+299
+00:20:49.655 --> 00:20:55.095
+the original files must be there, unchanged,
+with your question, your sources and
+
+300
+00:20:55.095 --> 00:20:59.975
+your choices. Then follow one number back,
+from a chart, through the
+
+301
+00:20:59.975 --> 00:21:01.875
+transformations, to the raw data.
+
+302
+00:21:02.485 --> 00:21:07.645
+Last, read your PDF again: the licence of
+each source must be stated.
+
+303
+00:21:09.615 --> 00:21:14.535
+To sum up: your raw data, your
+transformations and your method go in your
+
+304
+00:21:14.535 --> 00:21:20.355
+repository, and your PDF links to it, so that the
+instructor can check how you built
+
+305
+00:21:20.355 --> 00:21:25.775
+the PDF. Your repository must be ready
+with the draft, even if it is not
+
+306
+00:21:26.355 --> 00:21:30.235
+So we suggest that you create it now, and
+add to it at every step.
+
+307
+00:21:42.033 --> 00:21:46.553
+In this pill, you look at five project works by
+students who took this course in a
+
+308
+00:21:46.553 --> 00:21:47.553
+previous year.
+
+309
+00:21:47.783 --> 00:21:53.243
+For each one, you see what worked, one or
+two things to improve, and one lesson for
+
+310
+00:21:53.243 --> 00:21:54.423
+your own project work.
+
+311
+00:21:55.033 --> 00:21:57.462
+We describe them without the names of the
+students.
+
+312
+00:21:57.973 --> 00:22:01.193
+The full PDFs are in the deep-dive page of
+this module:
+
+313
+00:22:01.933 --> 00:22:04.553
+the page numbers on screen help you find
+each point.
+
+314
+00:22:06.433 --> 00:22:10.873
+Before the examples, four questions to ask
+of each project work.
+
+315
+00:22:11.933 --> 00:22:13.504
+First: is there a clear question?
+
+316
+00:22:14.333 --> 00:22:18.773
+In the course materials, the question
+decides which data and which variables you
+
+317
+00:22:18.773 --> 00:22:23.523
+need. Second: does each source have a
+licence?
+
+318
+00:22:23.523 --> 00:22:28.063
+In the course rules, each source must
+allow reuse, or you need a clear, written
+
+319
+00:22:28.063 --> 00:22:31.015
+permission from its author, which you keep
+in your repository.
+
+320
+00:22:31.983 --> 00:22:34.083
+And you state its licence in your PDF.
+
+321
+00:22:34.983 --> 00:22:38.023
+Third: can someone else check the steps?
+
+322
+00:22:38.883 --> 00:22:44.043
+The rules ask for a repository with your
+raw data, your transformations and your
+
+323
+00:22:44.043 --> 00:22:45.043
+methodology.
+
+324
+00:22:45.823 --> 00:22:51.243
+Fourth: do the charts answer the question,
+and do the words say how far the data can
+
+325
+00:22:51.243 --> 00:22:55.993
+go? These project works followed the rules
+of their year, which were different.
+
+326
+00:22:56.833 --> 00:22:58.881
+We read them with the current course
+rules.
+
+327
+00:23:00.263 --> 00:23:06.283
+Example A looks at crime recorded by the
+police in Los Angeles, from 2020 to 2024.
+
+328
+00:23:07.303 --> 00:23:10.583
+The data come from the city, with a CC0
+licence.
+
+329
+00:23:10.583 --> 00:23:15.663
+The project work states the licence, and
+it also says what the data cannot tell.
+
+330
+00:23:16.733 --> 00:23:21.213
+Its question is not only where crime
+happens, but where it does the most harm.
+
+331
+00:23:22.073 --> 00:23:27.213
+So the student built a score from 1 to 4,
+from the legal severity and the use of
+
+332
+00:23:27.213 --> 00:23:30.803
+weapons. Then each area of the city goes
+on a matrix:
+
+333
+00:23:31.583 --> 00:23:34.703
+how many incidents on one axis, how
+serious on the other.
+
+334
+00:23:35.363 --> 00:23:39.243
+Some areas look safe by count, but sit
+high on harm.
+
+335
+00:23:39.843 --> 00:23:45.003
+One thing to improve: the code is linked,
+but the dashboards behind the maps can be
+
+336
+00:23:45.003 --> 00:23:49.823
+seen only on request. With the current course
+rules, the instructor must be able to
+
+337
+00:23:49.823 --> 00:23:52.763
+check how you built the PDF, from the link
+in it.
+
+338
+00:23:53.283 --> 00:23:57.383
+The lesson of example A: your question can
+change what you measure.
+
+339
+00:23:59.213 --> 00:24:05.353
+Example B asks what share of households in
+Europe have internet access at home, and
+
+340
+00:24:05.353 --> 00:24:07.113
+how this changed over the years.
+
+341
+00:24:07.773 --> 00:24:13.713
+The data are from Eurostat. The project
+work states the licence, CC BY 4.0, and
+
+342
+00:24:13.713 --> 00:24:15.993
+links the legal notice of the European
+Union.
+
+343
+00:24:16.633 --> 00:24:21.253
+Then it reads the metadata. The values
+come from a survey, so they are estimates,
+
+344
+00:24:22.073 --> 00:24:23.853
+and some are flagged as unreliable.
+
+345
+00:24:24.743 --> 00:24:27.163
+In one chart, the average drops in 2004.
+
+346
+00:24:28.143 --> 00:24:32.963
+The student explains why: that year, several
+countries with low values enter the
+
+347
+00:24:32.963 --> 00:24:34.106
+data for the first time.
+
+348
+00:24:34.563 --> 00:24:39.763
+To improve: one sentence, about the curiosity of
+children, has no data behind it.
+
+349
+00:24:40.403 --> 00:24:44.283
+The lesson of example B: read the metadata
+before you read the numbers.
+
+350
+00:24:46.213 --> 00:24:52.693
+Example C follows prison capacity and
+prison population in Europe, from 2014 to
+
+351
+00:24:52.693 --> 00:24:55.233
+2023, with Eurostat data.
+
+352
+00:24:56.203 --> 00:24:59.143
+It starts from one main question and three
+secondary ones.
+
+353
+00:24:59.923 --> 00:25:01.743
+Then it gives one chart to each claim:
+
+354
+00:25:02.523 --> 00:25:06.843
+small line charts, ranked bars, a map of
+four regions, box plots.
+
+355
+00:25:07.523 --> 00:25:11.783
+The licence of the data and the licence of
+the work are stated, the use of ChatGPT
+
+356
+00:25:11.783 --> 00:25:16.543
+is declared, and the code is on GitHub,
+where someone else can check the steps.
+
+357
+00:25:17.223 --> 00:25:20.863
+One thing to watch: each small chart has
+its own scale.
+
+358
+00:25:21.363 --> 00:25:30.943
+Malta goes from about 620 to 950 places,
+Türkiye from about 160,000 to 300,000.
+
+359
+00:25:30.943 --> 00:25:36.783
+Side by side, in boxes of the same size, both
+lines climb from the bottom to the top
+
+360
+00:25:36.783 --> 00:25:41.663
+of their box. When charts sit side by
+side, read the scale of each one.
+
+361
+00:25:42.153 --> 00:25:45.813
+The lesson of example C: one chart for
+each claim you make.
+
+362
+00:25:47.623 --> 00:25:53.343
+Example D asks whether the economic growth
+of the 20 largest economies goes with
+
+363
+00:25:53.343 --> 00:25:58.063
+more carbon dioxide emissions, from 2003
+to 2023.
+
+364
+00:25:59.003 --> 00:26:02.283
+The World Bank data missed recent years,
+so the student switched to the
+
+365
+00:26:02.283 --> 00:26:07.343
+International Monetary Fund, and took the
+emissions from Our World in Data.
+
+366
+00:26:07.923 --> 00:26:10.013
+Each source has its licence.
+
+367
+00:26:10.363 --> 00:26:15.143
+One chart was hard to read: the United
+States and China were so large that the
+
+368
+00:26:15.143 --> 00:26:16.524
+others were crowded together.
+
+369
+00:26:17.143 --> 00:26:22.163
+The student redid it with a logarithmic
+scale; then left out those two, and kept
+
+370
+00:26:22.163 --> 00:26:25.063
+four countries in colour and the others in
+grey.
+
+371
+00:26:25.413 --> 00:26:27.733
+The course materials give the same advice:
+
+372
+00:26:28.553 --> 00:26:33.433
+when in doubt, start in grey, then use
+colour to highlight what matters.
+
+373
+00:26:34.583 --> 00:26:38.083
+To improve: some sentences say more than
+the charts.
+
+374
+00:26:38.903 --> 00:26:43.503
+One says that the fall in emissions of a
+few European countries proves that growth
+
+375
+00:26:43.503 --> 00:26:45.363
+can be separated from emissions.
+
+376
+00:26:46.443 --> 00:26:48.543
+Ask how far your data can answer that.
+
+377
+00:26:49.093 --> 00:26:53.993
+The lesson of example D: if a chart is
+hard to read, redo it.
+
+378
+00:26:55.773 --> 00:27:02.313
+Example E asks whether Europe is converging on
+renewable energy, or whether the
+
+379
+00:27:02.313 --> 00:27:04.473
+North is pulling away from the rest.
+
+380
+00:27:05.153 --> 00:27:07.813
+It uses three sources, and says why:
+
+381
+00:27:08.893 --> 00:27:15.053
+Eurostat for the main indicators, UNECE
+for a map that covers more countries, Our
+
+382
+00:27:15.053 --> 00:27:17.773
+World in Data for a long series on Italy.
+
+383
+00:27:18.403 --> 00:27:20.083
+It lists the limits of the data:
+
+384
+00:27:20.723 --> 00:27:26.763
+a break in a series after a change of method,
+extreme values for Norway, a break for
+
+385
+00:27:26.763 --> 00:27:28.723
+the United Kingdom after Brexit.
+
+386
+00:27:29.413 --> 00:27:33.233
+And it names the AI tools it used, and
+what each one did.
+
+387
+00:27:33.763 --> 00:27:38.063
+To improve: one sentence covers the
+licences of all three sources.
+
+388
+00:27:38.863 --> 00:27:43.743
+The current course rules ask you to find
+the licence of each source, and state it.
+
+389
+00:27:44.663 --> 00:27:49.583
+And the PDF has two links to the repository,
+which point to two different places:
+
+390
+00:27:50.383 --> 00:27:52.478
+the reader does not know which one to
+check.
+
+391
+00:27:52.543 --> 00:27:58.723
+The lesson of example E: give each source
+its reason and its licence.
+
+392
+00:28:00.803 --> 00:28:02.663
+Can you recall the five lessons?
+
+393
+00:28:03.743 --> 00:28:06.383
+Here they are together. Crime in Los
+Angeles:
+
+394
+00:28:07.083 --> 00:28:09.083
+your question can change what you measure.
+
+395
+00:28:09.433 --> 00:28:11.793
+Internet access: read the metadata.
+
+396
+00:28:13.053 --> 00:28:15.773
+Prisons: one chart for each claim.
+
+397
+00:28:16.293 --> 00:28:20.733
+Growth and emissions: if a chart is hard
+to read, redo it.
+
+398
+00:28:21.553 --> 00:28:26.263
+Renewable energy: each source with its
+reason and its licence.
+
+399
+00:28:27.863 --> 00:28:31.223
+None of the five is perfect, and none has
+to be.
+
+400
+00:28:31.923 --> 00:28:34.828
+Each one shows something you can do in
+your own project work.
+
+401
+00:28:35.013 --> 00:28:37.993
+A clear question, and charts that answer
+it.
+
+402
+00:28:38.733 --> 00:28:42.933
+A licence for each source. Steps that
+someone else can check.
+
+403
+00:28:43.553 --> 00:28:45.133
+And remember the course rule:
+
+404
+00:28:45.533 --> 00:28:50.553
+you may use the same data as other students, but
+your analyses must be different.
+
+405
+00:28:51.203 --> 00:28:56.983
+Open the five PDFs in the deep-dive page,
+and look at the charts on the pages we
+
+406
+00:28:56.983 --> 00:28:59.343
+cited: words cannot show them.

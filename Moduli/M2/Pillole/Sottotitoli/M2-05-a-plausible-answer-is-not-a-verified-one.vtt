@@ -1,0 +1,258 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:07.580
+The course rules say: verify answers
+independently.
+
+2
+00:00:08.800 --> 00:00:12.660
+This pill shows how, with three checks on
+an invented example.
+
+3
+00:00:13.330 --> 00:00:16.550
+Do the sources exist? Can you recompute
+the numbers?
+
+4
+00:00:17.490 --> 00:00:19.633
+Can you defend the claims with your own
+data?
+
+5
+00:00:21.500 --> 00:00:26.460
+You have a dataset of bike trips in the four
+districts of Almera, an invented town.
+
+6
+00:00:27.260 --> 00:00:31.500
+It is a small table with no personal data,
+and you have checked its licence.
+
+7
+00:00:31.850 --> 00:00:36.730
+Your question needs the numbers, so you
+give the table to an external AI service.
+
+8
+00:00:37.470 --> 00:00:41.530
+You ask which district has the largest
+share of trips in 2025.
+
+9
+00:00:42.200 --> 00:00:47.620
+Note two things. Giving a dataset to an
+external AI service, and using a number
+
+10
+00:00:47.620 --> 00:00:52.040
+computed by AI, are both Restricted uses
+in the Learning Agreement.
+
+11
+00:00:52.540 --> 00:00:53.778
+So their conditions apply.
+
+12
+00:00:55.490 --> 00:00:57.871
+The answer is plausible, that is, it
+sounds right:
+
+13
+00:00:58.830 --> 00:01:02.830
+South has 45 percent of all trips, because
+of its new bike lanes.
+
+14
+00:01:03.730 --> 00:01:07.230
+It even names a source, the Almera
+Mobility Report 2025.
+
+15
+00:01:08.300 --> 00:01:10.680
+This answer contains three things to
+verify:
+
+16
+00:01:11.560 --> 00:01:14.600
+a source, a number, and a claim about the
+cause.
+
+17
+00:01:16.570 --> 00:01:19.730
+Check one: the source. The course rules
+warn you:
+
+18
+00:01:20.450 --> 00:01:24.930
+AI can invent sources. Verify each source
+before you cite it.
+
+19
+00:01:25.460 --> 00:01:27.980
+So you ask three things. Does the source
+exist?
+
+20
+00:01:28.720 --> 00:01:31.340
+Can you open it? Which licence does it
+have?
+
+21
+00:01:32.220 --> 00:01:36.700
+In our example, you search the open data
+portal of the town, and you find no report
+
+22
+00:01:36.700 --> 00:01:40.570
+with this title. There is no page to open,
+and no licence to read.
+
+23
+00:01:41.250 --> 00:01:45.210
+You cannot open this source, so you do not
+cite it in your project work.
+
+24
+00:01:47.090 --> 00:01:50.630
+Check two: the number. Here is your
+dataset:
+
+25
+00:01:50.630 --> 00:01:55.930
+the bike trips of 2025, in thousands, for
+North, East, South and West.
+
+26
+00:01:56.560 --> 00:01:59.840
+Recompute the share yourself, in a
+spreadsheet or with code.
+
+27
+00:02:00.700 --> 00:02:03.680
+The total is 400. South has 160.
+
+28
+00:02:04.370 --> 00:02:08.590
+160 divided by 400 is 40 percent, not 45.
+
+29
+00:02:09.850 --> 00:02:12.136
+South has the largest share, as the answer
+says.
+
+30
+00:02:12.650 --> 00:02:14.570
+But the number in the answer is wrong.
+
+31
+00:02:15.210 --> 00:02:19.550
+The course rules say: a number that you
+cannot reproduce is not a result.
+
+32
+00:02:20.390 --> 00:02:22.961
+So you write 40 percent, the number that
+you computed.
+
+33
+00:02:24.930 --> 00:02:29.810
+Check three: the claim. The AI says that
+South has a high share because of its new
+
+34
+00:02:29.810 --> 00:02:34.530
+bike lanes. Look at your data: two
+columns, district and trips.
+
+35
+00:02:35.390 --> 00:02:37.110
+Nothing in it is about bike lanes.
+
+36
+00:02:37.990 --> 00:02:40.930
+The claim may be true, but your data
+cannot show it.
+
+37
+00:02:41.430 --> 00:02:46.330
+The course rules ask you to explain and defend
+every conclusion with your own data.
+
+38
+00:02:47.070 --> 00:02:49.630
+This one you cannot defend, so you leave
+it out.
+
+39
+00:02:51.850 --> 00:02:56.570
+One shortcut is to ask the same AI, or another
+one, whether the answer is correct.
+
+40
+00:02:57.410 --> 00:03:01.390
+The course rules say that this is not, by
+itself, a sufficient verification.
+
+41
+00:03:02.550 --> 00:03:04.930
+A verification is a check that you do
+yourself:
+
+42
+00:03:05.830 --> 00:03:10.550
+you open the source, you recompute the number, you
+compare the claim with your data.
+
+43
+00:03:11.140 --> 00:03:16.500
+In last year's project works, very few
+declarations on the use of AI said how the
+
+44
+00:03:16.500 --> 00:03:22.080
+result was verified. In this course, the
+verification is a part of every row of the
+
+45
+00:03:22.080 --> 00:03:23.080
+appendix.
+
+46
+00:03:24.440 --> 00:03:26.392
+The checks follow you through the phases.
+
+47
+00:03:26.880 --> 00:03:30.140
+In Find, check that the source exists and
+that you can open it.
+
+48
+00:03:30.720 --> 00:03:34.320
+In Clean, check the result on the data,
+before and after.
+
+49
+00:03:34.880 --> 00:03:39.240
+In Analyze, recompute the numbers and
+defend every conclusion with your data.
+
+50
+00:03:40.060 --> 00:03:42.727
+In Visualize, check that the chart shows
+the right data.
+
+51
+00:03:43.380 --> 00:03:47.000
+In Present, read the text again and verify
+every claim.
+
+52
+00:03:47.590 --> 00:03:49.170
+Then write down what you checked.
+
+53
+00:03:49.870 --> 00:03:53.610
+The next pill shows how, in the Generative
+AI Usage appendix.

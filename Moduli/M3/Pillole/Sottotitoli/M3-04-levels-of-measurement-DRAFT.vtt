@@ -1,0 +1,364 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.920
+In the course materials, variables can be
+studied based on the scale by which they
+
+2
+00:00:09.920 --> 00:00:10.920
+are measured.
+
+3
+00:00:10.930 --> 00:00:15.750
+These levels of measurement, or data
+types, reflect the accuracy with which a
+
+4
+00:00:15.750 --> 00:00:17.370
+variable has been quantified.
+
+5
+00:00:18.250 --> 00:00:22.290
+And they determine the methods you can use
+to extract insight from the data.
+
+6
+00:00:23.350 --> 00:00:25.510
+There are four levels, in a hierarchy:
+
+7
+00:00:26.350 --> 00:00:27.969
+each one builds on the one before.
+
+8
+00:00:28.870 --> 00:00:34.230
+The course materials add that the differences
+between variables also influence how
+
+9
+00:00:34.230 --> 00:00:36.810
+you represent them in a visualisation.
+
+10
+00:00:38.410 --> 00:00:43.410
+Nominal: the data is put in categories
+without any order or ranking.
+
+11
+00:00:44.510 --> 00:00:49.550
+Ordinal: the categories have a clear order
+or ranking, but the intervals between
+
+12
+00:00:49.550 --> 00:00:50.670
+them are not uniform.
+
+13
+00:00:51.480 --> 00:00:56.220
+Interval: the intervals are uniform, but
+there is no true zero point.
+
+14
+00:00:56.930 --> 00:01:00.690
+Ratio: uniform intervals, and a true zero
+point.
+
+15
+00:01:01.770 --> 00:01:04.930
+Let's look at each level with an invented
+class survey.
+
+16
+00:01:07.240 --> 00:01:08.960
+Twenty students answer a survey.
+
+17
+00:01:09.800 --> 00:01:12.420
+First question: how do you travel to
+campus?
+
+18
+00:01:13.060 --> 00:01:15.180
+Bus, train, bike or car.
+
+19
+00:01:15.800 --> 00:01:22.160
+This is nominal data: the course materials
+call it qualitative, or categorical.
+
+20
+00:01:23.100 --> 00:01:28.240
+The categories are labels: mutually exclusive,
+purely descriptive, and no category
+
+21
+00:01:28.240 --> 00:01:29.900
+is worth more than another.
+
+22
+00:01:30.530 --> 00:01:35.490
+With nominal data, the same materials list
+a frequency distribution and the mode:
+
+23
+00:01:36.010 --> 00:01:38.410
+here, the bus, with eight students.
+
+24
+00:01:39.010 --> 00:01:41.770
+It is the simplest, least precise level.
+
+25
+00:01:43.470 --> 00:01:46.930
+Second question: the lectures are clear.
+
+26
+00:01:47.850 --> 00:01:52.510
+Strongly disagree, disagree, neutral,
+agree or strongly agree.
+
+27
+00:01:53.650 --> 00:01:57.350
+The course materials say that survey
+questions with this kind of answer scale
+
+28
+00:01:57.350 --> 00:01:59.410
+collect ordinal data.
+
+29
+00:01:59.990 --> 00:02:04.030
+The categories are ranked on a hierarchical
+scale, so their order is fixed.
+
+30
+00:02:04.710 --> 00:02:07.530
+But the intervals between them are not
+uniform:
+
+31
+00:02:08.470 --> 00:02:11.670
+the step from neutral to agree has no
+fixed size.
+
+32
+00:02:12.430 --> 00:02:17.790
+Ordinal data allow you to calculate a frequency
+distribution, the mode, the median
+
+33
+00:02:18.110 --> 00:02:22.610
+and the range. The mode is strongly agree,
+with eight answers.
+
+34
+00:02:23.340 --> 00:02:26.020
+For the median, put the twenty answers in
+order:
+
+35
+00:02:26.700 --> 00:02:30.240
+the tenth and the eleventh both fall in
+agree.
+
+36
+00:02:31.220 --> 00:02:32.760
+So the median is agree.
+
+37
+00:02:34.590 --> 00:02:39.090
+Third question: the outside temperature,
+in degrees Celsius, when you left home.
+
+38
+00:02:39.630 --> 00:02:41.570
+Here are the answers of five students:
+
+39
+00:02:42.210 --> 00:02:46.390
+minus two, zero, five, ten and twenty.
+
+40
+00:02:47.010 --> 00:02:50.950
+The course materials give temperature as
+an example of interval data.
+
+41
+00:02:51.550 --> 00:02:54.530
+The values are ordered, and separated by
+an equal distance:
+
+42
+00:02:55.070 --> 00:02:56.650
+one degree is always one degree.
+
+43
+00:02:57.620 --> 00:03:02.000
+But there is no true zero: zero degrees
+does not mean no temperature.
+
+44
+00:03:02.840 --> 00:03:05.660
+Without a true zero, you cannot multiply
+or divide.
+
+45
+00:03:06.340 --> 00:03:08.880
+So twenty degrees is not twice ten
+degrees.
+
+46
+00:03:09.560 --> 00:03:11.780
+The course materials give a second
+example:
+
+47
+00:03:12.260 --> 00:03:17.620
+IQ scores. Like temperature, they have no
+true zero, because you can't measure zero
+
+48
+00:03:17.620 --> 00:03:18.620
+intelligence.
+
+49
+00:03:20.270 --> 00:03:22.570
+Fourth question: your commute time, in
+minutes.
+
+50
+00:03:23.570 --> 00:03:29.190
+Again, five students: zero, ten, twenty,
+forty and fifty-five.
+
+51
+00:03:29.190 --> 00:03:30.970
+Commute time is ratio data.
+
+52
+00:03:31.870 --> 00:03:34.990
+The course materials say that ratio data
+has a true zero:
+
+53
+00:03:35.770 --> 00:03:40.190
+zero represents the absence of the variable,
+and there are no negative values.
+
+54
+00:03:41.030 --> 00:03:43.506
+A student who lives on campus has no
+commute at all.
+
+55
+00:03:43.850 --> 00:03:47.530
+So ratio data can be added, subtracted,
+multiplied and divided:
+
+56
+00:03:47.530 --> 00:03:50.170
+forty minutes is twice twenty minutes.
+
+57
+00:03:50.690 --> 00:03:53.130
+It is the most complex level of the four.
+
+58
+00:03:54.980 --> 00:03:58.028
+Now it's your turn. Here are six variables
+from the same survey.
+
+59
+00:03:58.460 --> 00:04:00.480
+Pause the video and classify each one:
+
+60
+00:04:00.940 --> 00:04:03.420
+nominal, ordinal, interval or ratio.
+
+61
+00:04:04.130 --> 00:04:07.630
+Transport mode is nominal: categories
+without order.
+
+62
+00:04:08.250 --> 00:04:12.750
+So is the locker number. The course materials
+note that nominal categories can be
+
+63
+00:04:12.750 --> 00:04:16.210
+represented by numbers, but here the
+numbers are only labels.
+
+64
+00:04:16.880 --> 00:04:18.360
+The lecture rating is ordinal.
+
+65
+00:04:18.820 --> 00:04:23.280
+To tell ordinal from interval, the same materials
+say to look for fixed measurement
+
+66
+00:04:23.280 --> 00:04:26.200
+units, with known and consistent
+intervals.
+
+67
+00:04:26.820 --> 00:04:29.740
+Between neutral and agree there is no
+fixed unit.
+
+68
+00:04:30.380 --> 00:04:33.880
+Temperature in degrees has a fixed unit
+but no true zero:
+
+69
+00:04:34.500 --> 00:04:38.540
+interval. Commute time has a true zero,
+the absence of the variable:
+
+70
+00:04:39.020 --> 00:04:43.200
+ratio. A count, like lectures attended,
+has a true zero too:
+
+71
+00:04:43.680 --> 00:04:46.080
+we treat it as ratio, even if it is
+discrete.
+
+72
+00:04:48.140 --> 00:04:51.340
+To classify a variable, ask three
+questions in order.
+
+73
+00:04:52.080 --> 00:04:54.260
+Is there an order? If not, it is nominal.
+
+74
+00:04:55.100 --> 00:04:56.940
+Is there a fixed unit of measurement?
+
+75
+00:04:57.740 --> 00:04:59.960
+If not, it is ordinal.
+
+76
+00:05:00.540 --> 00:05:03.260
+Does zero mean the absence of the
+variable?
+
+77
+00:05:04.260 --> 00:05:08.360
+If not, it is interval. If it does, it is
+ratio.
+
+78
+00:05:09.660 --> 00:05:12.540
+In the next pill, you will see the anatomy
+of a graphic.

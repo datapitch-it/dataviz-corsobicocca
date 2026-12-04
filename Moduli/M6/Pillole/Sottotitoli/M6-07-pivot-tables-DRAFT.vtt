@@ -1,0 +1,179 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.300
+In the last pill you summarised each district
+with a filter, one group at a time.
+
+2
+00:00:09.850 --> 00:00:14.470
+The course materials say that these per-
+group summaries are very easy to do with
+
+3
+00:00:14.470 --> 00:00:15.470
+pivot tables.
+
+4
+00:00:15.870 --> 00:00:21.330
+A pivot table takes the initial dataset as
+an input, and outputs a new table that
+
+5
+00:00:21.330 --> 00:00:23.150
+summarises the initial data.
+
+6
+00:00:24.290 --> 00:00:26.890
+It is a feature present in any spreadsheet
+software:
+
+7
+00:00:27.350 --> 00:00:29.550
+Excel, Google Sheets, LibreOffice.
+
+8
+00:00:31.490 --> 00:00:34.430
+In the course materials, you make two
+choices.
+
+9
+00:00:35.250 --> 00:00:38.510
+The first is the function that summarises
+the starting data:
+
+10
+00:00:38.930 --> 00:00:41.890
+counting values, summing values, averaging
+values.
+
+11
+00:00:42.520 --> 00:00:47.920
+The second is the groups: you select which
+column of the initial dataset generates
+
+12
+00:00:47.920 --> 00:00:51.280
+the rows of the pivot, and which generates
+its columns.
+
+13
+00:00:53.700 --> 00:00:56.420
+In Google Sheets, the help pages give
+these steps.
+
+14
+00:00:57.280 --> 00:01:01.120
+In the menu at the top, click Insert, then
+Pivot table.
+
+15
+00:01:01.700 --> 00:01:06.220
+In the side panel, next to Rows, click
+Add, then choose a value:
+
+16
+00:01:07.000 --> 00:01:08.952
+this is the column that makes the groups.
+
+17
+00:01:09.560 --> 00:01:10.941
+Columns work in the same way.
+
+18
+00:01:11.240 --> 00:01:16.540
+Next to Values, click Add, then choose the
+value you want to see over your rows.
+
+19
+00:01:17.380 --> 00:01:20.666
+In the course materials, you also choose
+the function of the summary:
+
+20
+00:01:20.860 --> 00:01:23.740
+count, sum or average. Our advice:
+
+21
+00:01:24.480 --> 00:01:27.337
+check which function is selected before
+you read the result.
+
+22
+00:01:29.140 --> 00:01:32.380
+For the Almera dataset, the rows are the
+districts.
+
+23
+00:01:33.220 --> 00:01:35.553
+The pivot will have one row for each of
+the four.
+
+24
+00:01:35.710 --> 00:01:38.370
+Then three values. The stations, counted.
+
+25
+00:01:39.130 --> 00:01:42.590
+The rentals, summed. And the rentals
+again, averaged.
+
+26
+00:01:44.570 --> 00:01:48.530
+This is the output: a new table, with one
+row per district.
+
+27
+00:01:49.290 --> 00:01:52.790
+It is the same summary as in the last
+pill, in one step.
+
+28
+00:01:53.340 --> 00:01:55.860
+The count says how many stations are in
+each group.
+
+29
+00:01:56.620 --> 00:01:58.096
+The sum is their total rentals.
+
+30
+00:01:58.800 --> 00:02:00.840
+The average is the rentals per station.
+
+31
+00:02:01.490 --> 00:02:06.890
+One check of ours: the counts add up to
+20, the number of rows in the dataset, and
+
+32
+00:02:06.890 --> 00:02:09.990
+the sums to 2,020. No station was left
+out.
+
+33
+00:02:11.800 --> 00:02:15.100
+With rows and columns together, you cross
+two variables.
+
+34
+00:02:16.120 --> 00:02:20.240
+The course materials use a pivot table to
+discover the male and female Oscar
+
+35
+00:02:20.240 --> 00:02:22.080
+nominees in each award category.
+
+36
+00:02:23.500 --> 00:02:26.119
+One warning before you compare the
+districts of Almera:
+
+37
+00:02:26.280 --> 00:02:28.180
+they do not have the same size.
+
+38
+00:02:28.980 --> 00:02:31.100
+The next pill is about that.

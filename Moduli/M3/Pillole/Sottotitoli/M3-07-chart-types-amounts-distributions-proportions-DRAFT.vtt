@@ -1,0 +1,595 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:09.520
+In the course materials, choosing a graph
+begins with a clear understanding of what
+
+2
+00:00:09.520 --> 00:00:13.780
+you want to communicate. They list six
+common visual communications:
+
+3
+00:00:14.480 --> 00:00:20.300
+amounts and comparisons, distribution,
+whole-part relationships, associations,
+
+4
+00:00:21.320 --> 00:00:24.240
+geospatial data, and variation over time.
+
+5
+00:00:24.800 --> 00:00:26.920
+This pill covers the first three.
+
+6
+00:00:27.400 --> 00:00:32.500
+The next pill covers associations and
+geospatial data, with the line chart for
+
+7
+00:00:32.500 --> 00:00:35.120
+variation over time, and adds uncertainty.
+
+8
+00:00:35.840 --> 00:00:38.760
+Under each chart type, the same materials
+state its function:
+
+9
+00:00:39.580 --> 00:00:42.532
+the role the chart serves, such as
+comparison or distribution.
+
+10
+00:00:43.300 --> 00:00:44.586
+We give it for every chart.
+
+11
+00:00:46.360 --> 00:00:50.780
+The course materials say that amounts are
+the numerical values shown for some set of
+
+12
+00:00:50.780 --> 00:00:53.920
+categories, and the most common way to
+show them is with bars.
+
+13
+00:00:54.610 --> 00:00:58.690
+Here, with invented data, the bikes rented
+in one day at five stations.
+
+14
+00:00:59.610 --> 00:01:02.830
+The emphasis is on the magnitude of the
+values:
+
+15
+00:01:03.370 --> 00:01:08.030
+University has the most, 150, and Harbour
+the fewest, 45.
+
+16
+00:01:08.910 --> 00:01:12.910
+Bar charts show categorical data,
+organised into distinct groups.
+
+17
+00:01:13.630 --> 00:01:15.011
+Their function is comparison.
+
+18
+00:01:15.890 --> 00:01:20.710
+They are not histograms: they do not show
+continuous developments over an interval.
+
+19
+00:01:21.390 --> 00:01:24.152
+The same materials add that the order of
+the bars matters.
+
+20
+00:01:24.910 --> 00:01:28.050
+When bars are arranged by size, the
+display is more intuitive.
+
+21
+00:01:28.830 --> 00:01:32.850
+When the categories have their own order,
+such as the days of the week, it may be
+
+22
+00:01:32.850 --> 00:01:33.990
+better to follow it.
+
+23
+00:01:35.750 --> 00:01:40.250
+After bar charts, the course materials
+describe the rose chart, used by Florence
+
+24
+00:01:40.250 --> 00:01:44.770
+Nightingale to illustrate the preventable
+deaths of soldiers during the Crimean War.
+
+25
+00:01:45.340 --> 00:01:47.900
+The data are plotted on a polar coordinate
+grid.
+
+26
+00:01:48.540 --> 00:01:52.900
+Each category is a segment, and the distance
+each segment extends from the centre
+
+27
+00:01:52.900 --> 00:01:54.740
+corresponds to its magnitude.
+
+28
+00:01:55.490 --> 00:02:00.550
+Its key drawback: the outer segments are
+exaggerated by their larger surface area.
+
+29
+00:02:01.290 --> 00:02:05.370
+Its function is comparison, proportion and
+change over time.
+
+30
+00:02:07.160 --> 00:02:11.060
+Distribution refers to the way in which
+values are spread across a scale.
+
+31
+00:02:11.880 --> 00:02:14.356
+The course materials compare two families
+of charts.
+
+32
+00:02:14.830 --> 00:02:20.130
+Histograms and density plots are intuitive, but
+they require arbitrary parameter
+
+33
+00:02:20.130 --> 00:02:22.110
+choices and can be misleading.
+
+34
+00:02:22.830 --> 00:02:28.450
+Cumulative densities and quantile-quantile
+plots represent the data faithfully, but
+
+35
+00:02:28.450 --> 00:02:29.974
+they are difficult to interpret.
+
+36
+00:02:30.540 --> 00:02:34.260
+Other options include box plots, violins
+and strip charts.
+
+37
+00:02:35.020 --> 00:02:39.620
+In this pill you see the histogram and the
+box plot drawn; the density plot is
+
+38
+00:02:39.620 --> 00:02:40.620
+described in words.
+
+39
+00:02:42.510 --> 00:02:49.010
+A histogram visualises the distribution of
+data among bins, or intervals, displayed
+
+40
+00:02:49.010 --> 00:02:53.670
+as segmented columns. Its function, in the
+course materials, is distribution.
+
+41
+00:02:54.650 --> 00:03:00.630
+Here, with invented data, the waiting times of 40
+visitors at a help desk, in bins
+
+42
+00:03:00.630 --> 00:03:01.630
+of ten minutes.
+
+43
+00:03:02.240 --> 00:03:07.640
+You see two groups: 13 visitors waited less than
+ten minutes, and a second peak of
+
+44
+00:03:07.640 --> 00:03:11.100
+11 visitors waited between 20 and 30
+minutes.
+
+45
+00:03:11.780 --> 00:03:14.923
+The course materials say that the choice
+of bin width is critical.
+
+46
+00:03:15.920 --> 00:03:18.760
+If the bins are too large, smaller
+features may disappear:
+
+47
+00:03:19.680 --> 00:03:24.560
+with twenty-minute bins, both bars hold 20
+visitors, and the second peak is gone.
+
+48
+00:03:25.180 --> 00:03:30.020
+If the bins are too small, the histogram
+becomes peaky and visually busy, and the
+
+49
+00:03:30.020 --> 00:03:31.480
+main trends may be obscured.
+
+50
+00:03:31.480 --> 00:03:35.100
+Five-minute bins already show more ups and
+downs.
+
+51
+00:03:36.980 --> 00:03:41.860
+The density plot is a variation of the
+histogram that uses smoothing techniques.
+
+52
+00:03:42.640 --> 00:03:44.480
+Its function is also distribution.
+
+53
+00:03:45.250 --> 00:03:49.750
+The course materials call density plots
+better at determining the shape of a
+
+54
+00:03:49.750 --> 00:03:53.570
+distribution, because they are not
+affected by the number of bins used.
+
+55
+00:03:54.210 --> 00:03:58.890
+They tend to be more reliable for large
+data sets, but can be misleading for data
+
+56
+00:03:58.890 --> 00:04:00.250
+sets of only a few points.
+
+57
+00:04:00.930 --> 00:04:06.410
+And smoothing may produce the appearance of data
+where none exists, in particular in
+
+58
+00:04:06.410 --> 00:04:10.690
+the tails: the course materials give the
+example of an age below zero.
+
+59
+00:04:12.560 --> 00:04:17.800
+In the course materials, the box plot,
+devised by John Tukey, displays the
+
+60
+00:04:17.800 --> 00:04:20.360
+distribution of data through its
+quartiles.
+
+61
+00:04:21.160 --> 00:04:23.300
+Here, invented test scores in three
+groups.
+
+62
+00:04:23.990 --> 00:04:30.250
+Quartiles divide the distribution into
+quarters.
+
+63
+00:04:31.130 --> 00:04:35.170
+One value in four lies below the first
+quartile, the bottom of the box:
+
+64
+00:04:35.650 --> 00:04:42.030
+in group A, 62. Two in four lie below the
+second quartile, the line inside the box:
+
+65
+00:04:42.730 --> 00:04:46.610
+68. It is the median, from the pill on
+levels of measurement.
+
+66
+00:04:47.390 --> 00:04:53.410
+The interquartile range, or IQR, is the
+difference between the third and the first
+
+67
+00:04:53.410 --> 00:04:58.770
+quartiles: in group A, 74 minus 62, so 12.
+
+68
+00:04:59.800 --> 00:05:05.560
+The whiskers extend at most 1.5 times the
+IQR, here 18 points.
+
+69
+00:05:06.400 --> 00:05:10.540
+Values beyond are outliers, often drawn as
+individual dots:
+
+70
+00:05:11.460 --> 00:05:12.920
+group A has one, at 30.
+
+71
+00:05:13.510 --> 00:05:18.330
+The spacings between the parts of the box
+show spread and skewness.
+
+72
+00:05:18.950 --> 00:05:23.230
+Group C has the narrowest box, so its
+middle scores are the least spread.
+
+73
+00:05:24.110 --> 00:05:28.690
+In group B, the line sits near the top of
+the box: the scores are skewed.
+
+74
+00:05:29.450 --> 00:05:34.490
+Box plots take up less space than histograms and
+density plots, and are especially
+
+75
+00:05:34.490 --> 00:05:37.862
+useful for comparing distributions across
+groups.
+
+76
+00:05:37.862 --> 00:05:41.250
+Their function: comparison and
+distribution.
+
+77
+00:05:43.290 --> 00:05:46.990
+For proportions, the course materials
+compare two options.
+
+78
+00:05:47.910 --> 00:05:52.550
+Pie charts emphasise that the individual parts add
+up to a whole, and they highlight
+
+79
+00:05:52.550 --> 00:05:53.550
+simple fractions.
+
+80
+00:05:54.390 --> 00:05:59.590
+Stacked bars look awkward for a single set
+of proportions, but they are useful when
+
+81
+00:05:59.590 --> 00:06:00.950
+you compare multiple sets.
+
+82
+00:06:01.630 --> 00:06:06.230
+For multiple sets, the course materials
+also list other charts, such as grouped
+
+83
+00:06:06.230 --> 00:06:08.980
+bars, mosaic plots and treemaps.
+
+84
+00:06:10.580 --> 00:06:15.640
+The course materials say that a pie chart
+breaks a circle into slices, so that their
+
+85
+00:06:15.640 --> 00:06:18.860
+area is proportional to the fraction of
+the total.
+
+86
+00:06:19.560 --> 00:06:24.020
+Its function: comparison, whole-part
+relationship and distribution.
+
+87
+00:06:24.770 --> 00:06:29.110
+Here is the class of 20 students from the
+pill on levels of measurement, and how
+
+88
+00:06:29.110 --> 00:06:34.950
+they travel. Bus is 40 percent; bus and
+train together are 70 percent.
+
+89
+00:06:35.300 --> 00:06:40.620
+Pie charts may work well for simple fractions,
+such as one-half or one-quarter, or
+
+90
+00:06:40.620 --> 00:06:43.520
+for very small data sets, like these four
+categories.
+
+91
+00:06:44.240 --> 00:06:49.060
+Now the same students name their favourite
+place to study, among six options.
+
+92
+00:06:49.900 --> 00:06:54.360
+The course materials note that pie charts
+cannot show more than a few values:
+
+93
+00:06:55.080 --> 00:06:58.640
+as the number of values increases, each
+slice becomes smaller.
+
+94
+00:07:00.540 --> 00:07:05.220
+Pie charts divide opinion. The course
+materials quote the design theorist Edward
+
+95
+00:07:05.220 --> 00:07:10.360
+Tufte: the only worse design than a pie
+chart is several of them.
+
+96
+00:07:10.890 --> 00:07:16.050
+Many authors categorically reject pie charts and
+argue for side-by-side or stacked
+
+97
+00:07:16.050 --> 00:07:19.610
+bars. Others defend pie charts in some
+applications.
+
+98
+00:07:21.710 --> 00:07:25.470
+Here are the same six places as bars,
+sorted by size.
+
+99
+00:07:26.050 --> 00:07:30.190
+As you saw in the previous pill, the course
+materials say that it is easier to make
+
+100
+00:07:30.190 --> 00:07:35.330
+an accurate estimate with length or
+position than with area or angle.
+
+101
+00:07:36.110 --> 00:07:41.250
+Now you see at once that garden, train and
+park are equal, and that café is one
+
+102
+00:07:41.250 --> 00:07:45.220
+student more. The same materials add two
+more downsides:
+
+103
+00:07:45.980 --> 00:07:50.320
+pie charts take up more space than their
+alternatives, and accurate comparisons
+
+104
+00:07:50.320 --> 00:07:53.660
+between different pie charts are not easy.
+
+105
+00:07:55.610 --> 00:07:58.110
+The course materials describe three more
+charts.
+
+106
+00:07:59.010 --> 00:08:03.710
+The 100% stacked bar chart displays the
+part-to-whole relationship in each group.
+
+107
+00:08:04.260 --> 00:08:08.980
+Its problem is that the location of the
+internal bars shifts along the sequence.
+
+108
+00:08:09.700 --> 00:08:12.900
+The problem disappears if there are only
+two bars in each stack.
+
+109
+00:08:13.540 --> 00:08:18.780
+To show how proportions change along a
+continuous variable, such as age, you can
+
+110
+00:08:18.780 --> 00:08:20.680
+switch to a stacked area chart.
+
+111
+00:08:21.200 --> 00:08:25.760
+It is fine when the point is not an accurate
+comparison, but to show that the values
+
+112
+00:08:25.760 --> 00:08:26.760
+form a whole.
+
+113
+00:08:27.310 --> 00:08:31.570
+Sankey diagrams display flows and their
+quantities in proportion to one another,
+
+114
+00:08:31.830 --> 00:08:33.970
+typically of energy, money or materials:
+
+115
+00:08:34.930 --> 00:08:37.740
+the thickness of the arrows and lines
+shows the quantities.
+
+116
+00:08:39.670 --> 00:08:42.390
+To sum up, start from what you want to
+communicate.
+
+117
+00:08:43.330 --> 00:08:47.790
+For amounts and comparisons, bars are the
+most common approach; the course materials
+
+118
+00:08:47.790 --> 00:08:49.730
+also describe the rose chart.
+
+119
+00:08:50.370 --> 00:08:55.330
+For distributions: the histogram, the
+density plot, and the box plot, which is
+
+120
+00:08:55.330 --> 00:08:57.190
+especially useful for comparing groups.
+
+121
+00:08:57.880 --> 00:08:59.520
+For whole-part relationships:
+
+122
+00:09:00.220 --> 00:09:04.580
+pie charts for simple fractions and very
+small data sets, and stacked bars to
+
+123
+00:09:04.580 --> 00:09:10.520
+compare several sets. Along a continuous
+variable, stacked areas; for flows, Sankey
+
+124
+00:09:10.520 --> 00:09:16.640
+diagrams. In the next pill: associations,
+geospatial data and uncertainty.
