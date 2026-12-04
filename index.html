@@ -131,7 +131,7 @@ function open(it, el) {
       const t = document.createElement("track"); t.kind = "subtitles"; t.srclang = "en"; t.label = "English"; t.default = true;
       t.src = URL.createObjectURL(new Blob([D.vtt[it.path]], { type: "text/vtt" })); v.appendChild(t);
     }
-    v.onpause = () => { if (!$("#time").value) { $("#time").value = fmt(v.currentTime); save(); } };
+    v.onpause = () => { if (cur && cur.path === it.path && v.isConnected && !$("#time").value) { $("#time").value = fmt(v.currentTime); save(); } };
     pv.appendChild(v);
   } else if (it.kind === "pdf" || it.kind === "html") {
     const f = document.createElement("iframe"); f.src = fileUrl(it.path); pv.appendChild(f);
