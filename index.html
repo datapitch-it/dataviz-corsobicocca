@@ -59,7 +59,7 @@
         <option>Image, chart or layout</option><option>Unclear for a student</option><option>Broken link</option><option>Other</option>
       </select>
     </div>
-    <textarea id="text" placeholder="Cosa hai notato? La bozza si salva da sola in questo browser." disabled></textarea>
+    <textarea id="text" placeholder="Cosa hai notato?" disabled></textarea>
     <div class="row" style="align-items:center">
       <div id="msg"></div>
       <button id="publish" style="margin-left:auto" disabled>Pubblica issue</button>
@@ -155,7 +155,13 @@ function open(it, el) {
 function save() {
   if (!cur) return;
   const d = { title: $("#title").value, time: $("#time").value, kind: $("#kind").value, text: $("#text").value };
-  if (d.text.trim() || d.time.trim()) store.set("draft:" + cur.path, d); else store.del("draft:" + cur.path);
+  if (d.text.trim() || d.time.trim()) {
+    store.set("draft:" + cur.path, d);
+    const ok = JSON.stringify(store.get("draft:" + cur.path)) === JSON.stringify(d);   // riletta, non presunta
+    $("#msg").className = ok ? "" : "err";
+    $("#msg").textContent = ok ? "Bozza salvata alle " + new Date().toLocaleTimeString().slice(0, 5) + ", solo in questo browser (non su GitHub)."
+                               : "Bozza NON salvata: il browser blocca la memoria locale. Copia il testo prima di chiudere.";
+  } else store.del("draft:" + cur.path);
   marks(cur.el);
 }
 ["#title", "#time", "#kind", "#text"].forEach(s => $(s).addEventListener("input", save));
