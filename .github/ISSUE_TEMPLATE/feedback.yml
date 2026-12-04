@@ -1,19 +1,19 @@
 name: Feedback on a course item
 description: Report a problem or a suggestion about one video, slide set, subtitle file or reading.
 title: "[item] "
-labels: ["feedback"]
 body:
-  - type: input
-    id: item
+  - type: markdown
     attributes:
-      label: Item
-      description: Filled in by the link in the index.
-    validations:
-      required: true
-  - type: input
-    id: file
+      value: "The item you are reporting on is already in the title. If you opened this form without the link in the index, write the item in the title."
+  - type: dropdown
+    id: what
     attributes:
-      label: File
+      label: Which file
+      options:
+        - Video
+        - Slides (PDF)
+        - Subtitles
+        - Reading or page
   - type: input
     id: time
     attributes:
