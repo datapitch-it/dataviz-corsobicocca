@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>DV 2026-27 · visore del test</title>
+<script src="viewer-data.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { font: 14px/1.45 system-ui, sans-serif; color: #1f2328; display: grid; grid-template-columns: var(--left, 50%) 6px 1fr; }
+  #split { cursor: col-resize; background: #d0d7de; } #split:hover, #split.drag { background: #0969da; }
+  body.dragging, body.dragging * { user-select: none; } body.dragging iframe, body.dragging video { pointer-events: none; }
+  #left { overflow: auto; padding: 12px 14px; min-width: 0; }
+  #right { display: flex; flex-direction: column; min-height: 0; min-width: 0; height: 100vh; }
+  h1 { font-size: 16px; margin: 0 0 8px; }
+  #filter { width: 100%; padding: 6px 8px; border: 1px solid #d0d7de; border-radius: 6px; margin-bottom: 8px; }
+  details { margin: 2px 0; }
+  summary { cursor: pointer; font-weight: 600; padding: 4px 2px; }
+  .st { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 10px; margin-left: 6px; }
+  .st.APPROVED { background: #dafbe1; color: #116329; } .st.DRAFT { background: #fff8c5; color: #7d4e00; }
+  .it { display: flex; gap: 6px; align-items: center; padding: 3px 6px 3px 18px; cursor: pointer; border-radius: 4px; }
+  .it:hover { background: #f6f8fa; } .it.sel { background: #ddf4ff; }
+  .k { font-size: 10px; color: #57606a; border: 1px solid #d0d7de; border-radius: 3px; padding: 0 4px; min-width: 38px; text-align: center; }
+  .mark { margin-left: auto; font-size: 11px; color: #57606a; }
+  .mark.draft { color: #9a6700; } .mark.sent { color: #116329; }
+  #preview { flex: 1 1 auto; min-height: 0; background: #0d1117; display: flex; align-items: center; justify-content: center; }
+  #preview video, #preview iframe { width: 100%; height: 100%; border: 0; background: #fff; }
+  #preview video { background: #000; }
+  #preview .md { width: 100%; height: 100%; overflow: auto; background: #fff; padding: 16px 22px; }
+  #preview .empty { color: #8b949e; }
+  #form { flex: 0 0 auto; border-top: 1px solid #d0d7de; padding: 10px 12px; display: grid; gap: 6px; background: #f6f8fa; }
+  #form .row { display: flex; gap: 6px; }
+  #form input, #form select, #form textarea { font: inherit; padding: 5px 8px; border: 1px solid #d0d7de; border-radius: 6px; background: #fff; }
+  #title { flex: 1; } #time { width: 110px; }
+  #text { width: 100%; height: 110px; resize: vertical; }
+  button { font: inherit; padding: 5px 12px; border-radius: 6px; border: 1px solid #d0d7de; background: #fff; cursor: pointer; }
+  #publish { background: #1f883d; color: #fff; border-color: #1f883d; font-weight: 600; }
+  #publish:disabled { opacity: .5; cursor: default; }
+  #msg { font-size: 12px; color: #57606a; min-height: 1.2em; }
+  #msg.err { color: #cf222e; }
+</style>
+</head>
+<body>
+<div id="left">
+  <h1>Data Visualization 2026-27 · contenuti per gli studenti</h1>
+  <input id="filter" placeholder="Filtra (es. M3, licence, slides)">
+  <div id="tree"></div>
+</div>
+<div id="split" title="Trascina per cambiare le larghezze; doppio clic: 50%"></div>
+<div id="right">
+  <div id="preview"><span class="empty">Scegli un elemento a sinistra.</span></div>
+  <div id="form">
+    <div class="row">
+      <input id="title" placeholder="Titolo dell'issue" disabled>
+      <input id="time" placeholder="mm:ss o pagina" disabled>
+      <button id="now" title="Inserisce il minuto attuale del video" disabled>⏱ adesso</button>
+      <select id="kind" disabled>
+        <option>Error in the content</option><option>Audio or voice</option><option>Subtitles</option>
+        <option>Image, chart or layout</option><option>Unclear for a student</option><option>Broken link</option><option>Other</option>
+      </select>
+    </div>
+    <textarea id="text" placeholder="Cosa hai notato? La bozza si salva da sola in questo browser." disabled></textarea>
+    <div class="row" style="align-items:center">
+      <div id="msg"></div>
+      <button id="publish" style="margin-left:auto" disabled>Pubblica issue</button>
+    </div>
+  </div>
+</div>
+<script>
+// Versione statica (docente, 2026-12-04): nessun server. Dati in viewer-data.js (window.DV), generato da
+// produzione/tools/repo_test.py. I file si aprono con percorsi relativi, anche da file://.
+const $ = s => document.querySelector(s);
+let cur = null;
+const D = window.DV || { tree: [], md: {}, vtt: {}, repo: "" };
+const store = {
+  get: k => JSON.parse(localStorage.getItem("dvtest:" + k) || "null"),
+  set: (k, v) => localStorage.setItem("dvtest:" + k, JSON.stringify(v)),
+  del: k => localStorage.removeItem("dvtest:" + k),
+};
+const fileUrl = p => p.split("/").map(encodeURIComponent).join("/");
+const fmt = s => { s = Math.floor(s); return String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); };
+
+// divisore trascinabile
+(() => {
+  const sp = $("#split"), root = document.documentElement;
+  const w = store.get("split"); if (w) root.style.setProperty("--left", w + "px");
+  sp.onmousedown = e => {
+    e.preventDefault(); sp.classList.add("drag"); document.body.classList.add("dragging");
+    const mv = ev => { const x = Math.min(Math.max(ev.clientX, 200), window.innerWidth - 300); root.style.setProperty("--left", x + "px"); store.set("split", x); };
+    const up = () => { sp.classList.remove("drag"); document.body.classList.remove("dragging"); removeEventListener("mousemove", mv); removeEventListener("mouseup", up); };
+    addEventListener("mousemove", mv); addEventListener("mouseup", up);
+  };
+  sp.ondblclick = () => { root.style.removeProperty("--left"); store.del("split"); };
+})();
+
+function load() {
+  const box = $("#tree"); box.innerHTML = "";
+  if (!D.tree.length) { box.textContent = "Dati mancanti: viewer-data.js non trovato accanto a index.html."; return; }
+  for (const g of D.tree) {
+    const d = document.createElement("details");
+    d.innerHTML = `<summary>${g.label}${g.status ? `<span class="st ${g.status}">${g.status}</span>` : ""}</summary>`;
+    for (const it of g.children) {
+      const e = document.createElement("div");
+      e.className = "it"; e.dataset.path = it.path; e.dataset.search = (g.label + " " + it.label).toLowerCase();
+      e.innerHTML = `<span class="k">${{video:"video",pdf:"pdf",md:"text",html:"page"}[it.kind]}</span><span>${it.label}</span><span class="mark"></span>`;
+      e.onclick = () => open(it, e);
+      d.appendChild(e); marks(e);
+    }
+    box.appendChild(d);
+  }
+  $("#msg").textContent = "«Pubblica issue» apre GitHub con l'issue già compilata: lì la confermi.";
+}
+
+function marks(e) {
+  const p = e.dataset.path, m = e.querySelector(".mark");
+  const sent = store.get("sent:" + p) || 0, dr = store.get("draft:" + p);
+  m.className = "mark"; m.textContent = "";
+  if (dr && dr.text) { m.textContent = "bozza"; m.classList.add("draft"); }
+  if (sent) { m.textContent += (m.textContent ? " · " : "") + sent + " aperte su GitHub"; m.classList.add("sent"); }
+}
+
+function open(it, el) {
+  save();
+  document.querySelectorAll(".it.sel").forEach(x => x.classList.remove("sel"));
+  el.classList.add("sel"); cur = { ...it, el };
+  const pv = $("#preview"); pv.innerHTML = "";
+  if (it.kind === "video") {
+    const v = document.createElement("video");
+    v.controls = true; v.src = (D.videoBase || "") + fileUrl(it.path); v.preload = "metadata";
+    if (D.vtt[it.path]) {   // sottotitoli da blob: da file:// Chrome non carica un <track> esterno
+      const t = document.createElement("track"); t.kind = "subtitles"; t.srclang = "en"; t.label = "English"; t.default = true;
+      t.src = URL.createObjectURL(new Blob([D.vtt[it.path]], { type: "text/vtt" })); v.appendChild(t);
+    }
+    v.onpause = () => { if (!$("#time").value) { $("#time").value = fmt(v.currentTime); save(); } };
+    pv.appendChild(v);
+  } else if (it.kind === "pdf" || it.kind === "html") {
+    const f = document.createElement("iframe"); f.src = fileUrl(it.path); pv.appendChild(f);
+  } else if (it.kind === "md") {
+    const div = document.createElement("div"); div.className = "md"; div.innerHTML = D.md[it.path] || "";
+    div.querySelectorAll("a").forEach(a => {
+      const h = a.getAttribute("href") || "";
+      if (!/^[a-z]+:/.test(h) && !h.startsWith("#")) a.setAttribute("href", fileUrl(it.path.replace(/[^/]+$/, "") + h));
+      a.target = "_blank";
+    });
+    pv.appendChild(div);
+  }
+  const dr = store.get("draft:" + it.path) || {};
+  $("#title").value = dr.title || `[${it.item}] `;
+  $("#time").value = dr.time || ""; $("#kind").value = dr.kind || "Error in the content"; $("#text").value = dr.text || "";
+  ["#title", "#time", "#kind", "#text", "#publish"].forEach(s => $(s).disabled = false);
+  $("#now").disabled = it.kind !== "video";
+  $("#msg").className = ""; $("#msg").textContent = "";
+}
+
+function save() {
+  if (!cur) return;
+  const d = { title: $("#title").value, time: $("#time").value, kind: $("#kind").value, text: $("#text").value };
+  if (d.text.trim() || d.time.trim()) store.set("draft:" + cur.path, d); else store.del("draft:" + cur.path);
+  marks(cur.el);
+}
+["#title", "#time", "#kind", "#text"].forEach(s => $(s).addEventListener("input", save));
+$("#now").onclick = () => { const v = $("#preview video"); if (v) { $("#time").value = fmt(v.currentTime); save(); } };
+$("#filter").oninput = e => {
+  const q = e.target.value.trim().toLowerCase();
+  document.querySelectorAll(".it").forEach(x => x.style.display = !q || x.dataset.search.includes(q) ? "" : "none");
+  document.querySelectorAll("details").forEach(d => d.open = !!q && [...d.querySelectorAll(".it")].some(x => x.style.display === ""));
+};
+
+$("#publish").onclick = () => {
+  if (!cur) return;
+  const title = $("#title").value.trim(), text = $("#text").value.trim();
+  if (!text) { $("#msg").className = "err"; $("#msg").textContent = "Scrivi cosa hai notato prima di pubblicare."; return; }
+  const body = `**Item:** ${cur.item}\n**File:** ${cur.path}\n**Time or page:** ${$("#time").value.trim() || "-"}\n**Kind:** ${$("#kind").value}\n\n${text}`;
+  window.open(`https://github.com/${D.repo}/issues/new?` + new URLSearchParams({ title, body }), "_blank");
+  store.set("sent:" + cur.path, (store.get("sent:" + cur.path) || 0) + 1); marks(cur.el);
+  $("#msg").className = ""; $("#msg").textContent = "Ho aperto GitHub con l'issue compilata: premi «Create» lì per pubblicarla. Quando l'hai pubblicata, svuota il testo qui e la bozza sparisce.";
+};
+load();
+</script>
+</body>
+</html>

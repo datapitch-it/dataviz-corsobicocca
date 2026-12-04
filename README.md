@@ -4,7 +4,11 @@ This repository holds the materials of the Data Visualization course (University
 that students will see, so they can be tested before and after publication. Modules marked
 DRAFT are not yet approved by the instructor and may change.
 
-How to give feedback: next to each item there is a **Report an issue** link. It opens a short
+**Easiest way to test:** download the repository (Code → Download ZIP, or git clone) and open `index.html`
+with a double click. On the left you pick an item, on the right you watch the video or read the slides, and
+below you write the issue; «Pubblica issue» opens GitHub with the issue filled in. No installation needed.
+
+Or, from this page: next to each item there is a **Report an issue** link. It opens a short
 form with the item already in the title. For a video, add the time (mm:ss) where you noticed the problem.
 
 Each module has one video per pill: click «video» to open it on GitHub, then «View raw» or the
