@@ -7,7 +7,7 @@
 <style>
   * { box-sizing: border-box; }
   html, body { height: 100%; margin: 0; }
-  body { font: 14px/1.45 system-ui, sans-serif; color: #1f2328; display: grid; grid-template-columns: var(--left, 50%) 6px 1fr; }
+  body { font: 14px/1.45 system-ui, sans-serif; color: #1f2328; display: grid; grid-template-columns: var(--left, 28%) 6px 1fr; }
   #split { cursor: col-resize; background: #d0d7de; } #split:hover, #split.drag { background: #0969da; }
   body.dragging, body.dragging * { user-select: none; } body.dragging iframe, body.dragging video { pointer-events: none; }
   #left { overflow: auto; padding: 12px 14px; min-width: 0; }
@@ -46,7 +46,7 @@
   <input id="filter" placeholder="Filtra (es. M3, licence, slides)">
   <div id="tree"></div>
 </div>
-<div id="split" title="Trascina per cambiare le larghezze; doppio clic: 50%"></div>
+<div id="split" title="Trascina per cambiare le larghezze; doppio clic: posizione iniziale"></div>
 <div id="right">
   <div id="preview"><span class="empty">Scegli un elemento a sinistra.</span></div>
   <div id="form">
