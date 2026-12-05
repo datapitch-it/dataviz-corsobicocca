@@ -15,6 +15,8 @@
   h1 { font-size: 16px; margin: 0 0 8px; }
   #filter { width: 100%; padding: 6px 8px; border: 1px solid #d0d7de; border-radius: 6px; margin-bottom: 8px; }
   details { margin: 2px 0; }
+  .sec { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #57606a; margin: 14px 2px 4px; border-top: 1px solid #d0d7de; padding-top: 8px; }
+  .sec:first-child { margin-top: 2px; border-top: 0; padding-top: 0; }
   summary { cursor: pointer; font-weight: 600; padding: 4px 2px; }
   .st { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 10px; margin-left: 6px; }
   .st.APPROVED { background: #dafbe1; color: #116329; } .st.DRAFT { background: #fff8c5; color: #7d4e00; }
@@ -96,7 +98,11 @@ const fmt = s => { s = Math.floor(s); return String(Math.floor(s / 60)).padStart
 function load() {
   const box = $("#tree"); box.innerHTML = "";
   if (!D.tree.length) { box.textContent = "Dati mancanti: viewer-data.js non trovato accanto a index.html."; return; }
+  let sec = null;
   for (const g of D.tree) {
+    if (g.section && g.section !== sec) {  // 2026-12-05: sezioni Modules / Deep dives / Course page
+      const h = document.createElement("div"); h.className = "sec"; h.textContent = g.section; box.appendChild(h); sec = g.section;
+    }
     const d = document.createElement("details");
     d.innerHTML = `<summary>${g.label}${g.status ? `<span class="st ${g.status}">${g.status}</span>` : ""}</summary>`;
     for (const it of g.children) {

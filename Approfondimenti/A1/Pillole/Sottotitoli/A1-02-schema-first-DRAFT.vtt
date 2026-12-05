@@ -1,0 +1,297 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:10.560
+In module 3, you described charts with a
+familiar form, such as a line chart or a
+
+2
+00:00:10.560 --> 00:00:14.320
+map. Some charts use a form you have never
+met.
+
+3
+00:00:15.060 --> 00:00:17.727
+For these less conventional charts, there
+is a strategy.
+
+4
+00:00:18.460 --> 00:00:23.600
+It starts from a schema: an understanding
+of how the information is encoded in the
+
+5
+00:00:23.600 --> 00:00:25.840
+chart, so that you know how to decode it.
+
+6
+00:00:26.400 --> 00:00:30.580
+First you form the schema; only then do
+you interpret the chart.
+
+7
+00:00:32.440 --> 00:00:34.400
+Forming the schema takes two steps.
+
+8
+00:00:35.480 --> 00:00:40.560
+First, read the semantic layer, the text
+of the chart, also called the accessible
+
+9
+00:00:40.560 --> 00:00:46.740
+components: the title, legends, axes,
+annotations, and any other text.
+
+10
+00:00:47.680 --> 00:00:50.520
+Connect what they say to the other
+elements of the chart.
+
+11
+00:00:51.090 --> 00:00:53.890
+Second, look for visual metaphors and
+conventions:
+
+12
+00:00:54.730 --> 00:00:57.850
+do parts of the chart remind you of a
+related concept?
+
+13
+00:00:58.750 --> 00:01:01.610
+Then check them against the schema you
+have built so far.
+
+14
+00:01:02.140 --> 00:01:04.378
+With a good schema, you are ready to
+interpret:
+
+15
+00:01:05.020 --> 00:01:09.180
+look for patterns, and then combine the
+patterns with the schema to form your
+
+16
+00:01:09.180 --> 00:01:10.180
+takeaways.
+
+17
+00:01:11.520 --> 00:01:15.780
+Let's try it on a chart you may not have
+met, made with invented data.
+
+18
+00:01:16.580 --> 00:01:18.400
+Step one: the accessible components.
+
+19
+00:01:19.240 --> 00:01:23.640
+The title: the most borrowed book genres
+in an imaginary library.
+
+20
+00:01:24.580 --> 00:01:26.220
+The subtitle explains the numbers:
+
+21
+00:01:26.860 --> 00:01:31.620
+the rank by number of loans each year,
+where 1 means the most loans.
+
+22
+00:01:32.330 --> 00:01:36.610
+The vertical axis is that rank, from 1 at
+the top to 5 at the bottom.
+
+23
+00:01:37.070 --> 00:01:42.270
+The horizontal axis shows the years, from
+2021 to 2025.
+
+24
+00:01:43.090 --> 00:01:44.423
+There is no separate legend:
+
+25
+00:01:45.090 --> 00:01:47.470
+each line ends with the name of its genre.
+
+26
+00:01:48.390 --> 00:01:52.070
+The last item, any other text, is a safety
+net for what you missed:
+
+27
+00:01:52.890 --> 00:01:54.870
+here, a note says the data are invented.
+
+28
+00:01:55.670 --> 00:02:01.950
+So the schema so far: position is a rank,
+with 1 at the top, and each line is one
+
+29
+00:02:01.950 --> 00:02:04.850
+genre. This kind of chart is called a bump
+chart.
+
+30
+00:02:06.740 --> 00:02:09.440
+Step two: visual metaphors and
+conventions.
+
+31
+00:02:10.620 --> 00:02:15.460
+One convention: a line implies continuity,
+one thing moving over time.
+
+32
+00:02:16.180 --> 00:02:20.300
+Here, that holds: each line is one genre,
+year after year.
+
+33
+00:02:20.790 --> 00:02:25.530
+Another metaphor: steep lines, like these
+two, look like big changes.
+
+34
+00:02:26.430 --> 00:02:30.730
+But don't take a metaphor for granted, not
+even a familiar one such as longer bars
+
+35
+00:02:30.730 --> 00:02:33.550
+mean more: check it against the schema.
+
+36
+00:02:34.600 --> 00:02:36.820
+Our schema says that position is a rank.
+
+37
+00:02:37.660 --> 00:02:43.360
+Higher still means more loans than the
+lines below, but one step is one place:
+
+38
+00:02:44.140 --> 00:02:48.020
+a jump of two places may mean many more
+loans, or just a few.
+
+39
+00:02:48.950 --> 00:02:51.670
+So don't dive into a new chart with
+preconceived notions:
+
+40
+00:02:52.370 --> 00:02:55.390
+keep a metaphor only if the schema
+confirms it.
+
+41
+00:02:57.560 --> 00:03:04.940
+Step three: patterns. Fantasy climbs from
+fourth place in 2021 to first in 2023, and
+
+42
+00:03:04.940 --> 00:03:12.000
+stays there. Comics went from fourth place
+in 2024 to second in 2025.
+
+43
+00:03:12.800 --> 00:03:15.500
+Step four: combine the patterns with the
+schema.
+
+44
+00:03:16.520 --> 00:03:22.520
+In this imaginary library, fantasy has been the
+most borrowed genre since 2023, and
+
+45
+00:03:22.520 --> 00:03:24.960
+comics reached second place in 2025.
+
+46
+00:03:26.050 --> 00:03:29.050
+And the schema also tells you what the
+chart cannot say:
+
+47
+00:03:29.790 --> 00:03:34.630
+how many loans each genre had, or how big
+a jump of two places really was.
+
+48
+00:03:36.560 --> 00:03:38.580
+So, with an unfamiliar chart:
+
+49
+00:03:39.180 --> 00:03:40.894
+first the schema, then the patterns.
+
+50
+00:03:41.580 --> 00:03:45.920
+Read the accessible components, check the
+metaphors and conventions against the
+
+51
+00:03:45.920 --> 00:03:49.520
+schema, and only then look for patterns
+and takeaways.
+
+52
+00:03:50.210 --> 00:03:55.350
+In our reading, compared with module 3, the
+accessible components are close to what
+
+53
+00:03:55.350 --> 00:04:00.370
+module 3 calls the context and the scale,
+and patterns and takeaways are close to
+
+54
+00:04:00.370 --> 00:04:03.890
+what the data say. What this strategy adds
+is one check:
+
+55
+00:04:04.750 --> 00:04:07.550
+metaphors and conventions, tested against
+the schema.
+
+56
+00:04:09.480 --> 00:04:14.340
+The ideas in this deep dive come from How
+to Read Charts, a free course by Enrico
+
+57
+00:04:14.340 --> 00:04:16.700
+Bertini and Racquel Fygenson.
+
+58
+00:04:16.700 --> 00:04:21.240
+It is part of the Open Visualization Academy, a
+free library on information design
+
+59
+00:04:21.240 --> 00:04:24.620
+and data visualisation, created by Alberto
+Cairo.
+
+60
+00:04:25.540 --> 00:04:29.300
+It takes about two and a half hours, and
+it also has a chapter on conventional
+
+61
+00:04:29.300 --> 00:04:31.760
+charts, which this deep dive did not
+cover.
+
+62
+00:04:32.380 --> 00:04:35.388
+If you want to go further, you find the
+link on our course page.

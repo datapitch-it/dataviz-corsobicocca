@@ -15,6 +15,9 @@ Each module has one video per pill: click «video» to open it on GitHub, then �
 download button to watch it. The slides of a module are on the «(whole module)» row.
 
 
+# Modules
+
+
 ## M0 · v1 · APPROVED
 
 | Item | Open | Feedback |
@@ -186,6 +189,17 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | M9-05-using-the-feedback | [video](Moduli/M9/Pillole/M9-05-using-the-feedback-DRAFT.mp4) · [subtitles](Moduli/M9/Pillole/Sottotitoli/M9-05-using-the-feedback-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM9-05-using-the-feedback%5D%20) |
 | M9-06-the-oral-discussion | [video](Moduli/M9/Pillole/M9-06-the-oral-discussion-DRAFT.mp4) · [subtitles](Moduli/M9/Pillole/Sottotitoli/M9-06-the-oral-discussion-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM9-06-the-oral-discussion%5D%20) |
 | M9-07-the-final-checklist | [video](Moduli/M9/Pillole/M9-07-the-final-checklist-DRAFT.mp4) · [subtitles](Moduli/M9/Pillole/Sottotitoli/M9-07-the-final-checklist-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM9-07-the-final-checklist%5D%20) |
+
+# Deep dives
+
+
+## A1 · v2 · DRAFT
+
+| Item | Open | Feedback |
+|---|---|---|
+| A1 (whole module) | [slides](Approfondimenti/A1/A1-DRAFT.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1%20%28whole%20module%29%5D%20) |
+| A1-01-learning-to-read-charts | [video](Approfondimenti/A1/Pillole/A1-01-learning-to-read-charts-DRAFT.mp4) · [subtitles](Approfondimenti/A1/Pillole/Sottotitoli/A1-01-learning-to-read-charts-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1-01-learning-to-read-charts%5D%20) |
+| A1-02-schema-first | [video](Approfondimenti/A1/Pillole/A1-02-schema-first-DRAFT.mp4) · [subtitles](Approfondimenti/A1/Pillole/Sottotitoli/A1-02-schema-first-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1-02-schema-first%5D%20) |
 
 ## Course page
 
