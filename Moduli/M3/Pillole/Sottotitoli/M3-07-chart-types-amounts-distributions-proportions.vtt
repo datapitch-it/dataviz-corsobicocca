@@ -292,304 +292,304 @@ Here, invented test scores in three
 groups.
 
 62
-00:04:23.990 --> 00:04:30.250
+00:04:23.990 --> 00:04:26.530
 Quartiles divide the distribution into
 quarters.
 
 63
-00:04:31.130 --> 00:04:35.170
+00:04:27.510 --> 00:04:31.510
 One value in four lies below the first
 quartile, the bottom of the box:
 
 64
-00:04:35.650 --> 00:04:42.030
+00:04:32.010 --> 00:04:38.390
 in group A, 62. Two in four lie below the
 second quartile, the line inside the box:
 
 65
-00:04:42.730 --> 00:04:46.610
+00:04:38.830 --> 00:04:42.950
 68. It is the median, from the pill on
 levels of measurement.
 
 66
-00:04:47.390 --> 00:04:53.410
+00:04:43.740 --> 00:04:49.760
 The interquartile range, or IQR, is the
 difference between the third and the first
 
 67
-00:04:53.410 --> 00:04:58.770
+00:04:49.760 --> 00:04:55.120
 quartiles: in group A, 74 minus 62, so 12.
 
 68
-00:04:59.800 --> 00:05:05.560
+00:04:56.150 --> 00:05:01.910
 The whiskers extend at most 1.5 times the
 IQR, here 18 points.
 
 69
-00:05:06.400 --> 00:05:10.540
+00:05:02.750 --> 00:05:06.890
 Values beyond are outliers, often drawn as
 individual dots:
 
 70
-00:05:11.460 --> 00:05:12.920
+00:05:07.810 --> 00:05:09.270
 group A has one, at 30.
 
 71
-00:05:13.510 --> 00:05:18.330
+00:05:09.860 --> 00:05:14.680
 The spacings between the parts of the box
 show spread and skewness.
 
 72
-00:05:18.950 --> 00:05:23.230
+00:05:15.300 --> 00:05:19.580
 Group C has the narrowest box, so its
 middle scores are the least spread.
 
 73
-00:05:24.110 --> 00:05:28.690
+00:05:20.460 --> 00:05:25.040
 In group B, the line sits near the top of
 the box: the scores are skewed.
 
 74
-00:05:29.450 --> 00:05:34.490
+00:05:25.800 --> 00:05:30.840
 Box plots take up less space than histograms and
 density plots, and are especially
 
 75
-00:05:34.490 --> 00:05:37.862
+00:05:30.840 --> 00:05:34.212
 useful for comparing distributions across
 groups.
 
 76
-00:05:37.862 --> 00:05:41.250
+00:05:34.212 --> 00:05:37.600
 Their function: comparison and
 distribution.
 
 77
-00:05:43.290 --> 00:05:46.990
+00:05:39.640 --> 00:05:43.340
 For proportions, the course materials
 compare two options.
 
 78
-00:05:47.910 --> 00:05:52.550
+00:05:44.260 --> 00:05:48.900
 Pie charts emphasise that the individual parts add
 up to a whole, and they highlight
 
 79
-00:05:52.550 --> 00:05:53.550
+00:05:48.900 --> 00:05:49.900
 simple fractions.
 
 80
-00:05:54.390 --> 00:05:59.590
+00:05:50.740 --> 00:05:55.940
 Stacked bars look awkward for a single set
 of proportions, but they are useful when
 
 81
-00:05:59.590 --> 00:06:00.950
+00:05:55.940 --> 00:05:57.300
 you compare multiple sets.
 
 82
-00:06:01.630 --> 00:06:06.230
+00:05:57.980 --> 00:06:02.580
 For multiple sets, the course materials
 also list other charts, such as grouped
 
 83
-00:06:06.230 --> 00:06:08.980
+00:06:02.580 --> 00:06:05.330
 bars, mosaic plots and treemaps.
 
 84
-00:06:10.580 --> 00:06:15.640
+00:06:06.930 --> 00:06:11.990
 The course materials say that a pie chart
 breaks a circle into slices, so that their
 
 85
-00:06:15.640 --> 00:06:18.860
+00:06:11.990 --> 00:06:15.210
 area is proportional to the fraction of
 the total.
 
 86
-00:06:19.560 --> 00:06:24.020
+00:06:15.910 --> 00:06:20.370
 Its function: comparison, whole-part
 relationship and distribution.
 
 87
-00:06:24.770 --> 00:06:29.110
+00:06:21.120 --> 00:06:25.460
 Here is the class of 20 students from the
 pill on levels of measurement, and how
 
 88
-00:06:29.110 --> 00:06:34.950
+00:06:25.460 --> 00:06:31.300
 they travel. Bus is 40 percent; bus and
 train together are 70 percent.
 
 89
-00:06:35.300 --> 00:06:40.620
+00:06:31.650 --> 00:06:36.970
 Pie charts may work well for simple fractions,
 such as one-half or one-quarter, or
 
 90
-00:06:40.620 --> 00:06:43.520
+00:06:36.970 --> 00:06:39.870
 for very small data sets, like these four
 categories.
 
 91
-00:06:44.240 --> 00:06:49.060
+00:06:40.590 --> 00:06:45.410
 Now the same students name their favourite
 place to study, among six options.
 
 92
-00:06:49.900 --> 00:06:54.360
+00:06:46.250 --> 00:06:50.710
 The course materials note that pie charts
 cannot show more than a few values:
 
 93
-00:06:55.080 --> 00:06:58.640
+00:06:51.430 --> 00:06:54.990
 as the number of values increases, each
 slice becomes smaller.
 
 94
-00:07:00.540 --> 00:07:05.220
+00:06:56.890 --> 00:07:01.570
 Pie charts divide opinion. The course
 materials quote the design theorist Edward
 
 95
-00:07:05.220 --> 00:07:10.360
+00:07:01.570 --> 00:07:06.710
 Tufte: the only worse design than a pie
 chart is several of them.
 
 96
-00:07:10.890 --> 00:07:16.050
+00:07:07.240 --> 00:07:12.400
 Many authors categorically reject pie charts and
 argue for side-by-side or stacked
 
 97
-00:07:16.050 --> 00:07:19.610
+00:07:12.400 --> 00:07:15.960
 bars. Others defend pie charts in some
 applications.
 
 98
-00:07:21.710 --> 00:07:25.470
+00:07:18.060 --> 00:07:21.820
 Here are the same six places as bars,
 sorted by size.
 
 99
-00:07:26.050 --> 00:07:30.190
+00:07:22.400 --> 00:07:26.540
 As you saw in the previous pill, the course
 materials say that it is easier to make
 
 100
-00:07:30.190 --> 00:07:35.330
+00:07:26.540 --> 00:07:31.680
 an accurate estimate with length or
 position than with area or angle.
 
 101
-00:07:36.110 --> 00:07:41.250
+00:07:32.460 --> 00:07:37.600
 Now you see at once that garden, train and
 park are equal, and that café is one
 
 102
-00:07:41.250 --> 00:07:45.220
+00:07:37.600 --> 00:07:41.570
 student more. The same materials add two
 more downsides:
 
 103
-00:07:45.980 --> 00:07:50.320
+00:07:42.330 --> 00:07:46.670
 pie charts take up more space than their
 alternatives, and accurate comparisons
 
 104
-00:07:50.320 --> 00:07:53.660
+00:07:46.670 --> 00:07:50.010
 between different pie charts are not easy.
 
 105
-00:07:55.610 --> 00:07:58.110
+00:07:51.960 --> 00:07:54.460
 The course materials describe three more
 charts.
 
 106
-00:07:59.010 --> 00:08:03.710
+00:07:55.360 --> 00:08:00.060
 The 100% stacked bar chart displays the
 part-to-whole relationship in each group.
 
 107
-00:08:04.260 --> 00:08:08.980
+00:08:00.610 --> 00:08:05.330
 Its problem is that the location of the
 internal bars shifts along the sequence.
 
 108
-00:08:09.700 --> 00:08:12.900
+00:08:06.050 --> 00:08:09.250
 The problem disappears if there are only
 two bars in each stack.
 
 109
-00:08:13.540 --> 00:08:18.780
+00:08:09.890 --> 00:08:15.130
 To show how proportions change along a
 continuous variable, such as age, you can
 
 110
-00:08:18.780 --> 00:08:20.680
+00:08:15.130 --> 00:08:17.050
 switch to a stacked area chart.
 
 111
-00:08:21.200 --> 00:08:25.760
+00:08:17.510 --> 00:08:22.130
 It is fine when the point is not an accurate
 comparison, but to show that the values
 
 112
-00:08:25.760 --> 00:08:26.760
+00:08:22.130 --> 00:08:23.130
 form a whole.
 
 113
-00:08:27.310 --> 00:08:31.570
+00:08:23.660 --> 00:08:27.920
 Sankey diagrams display flows and their
 quantities in proportion to one another,
 
 114
-00:08:31.830 --> 00:08:33.970
+00:08:28.180 --> 00:08:30.320
 typically of energy, money or materials:
 
 115
-00:08:34.930 --> 00:08:37.740
+00:08:31.280 --> 00:08:34.090
 the thickness of the arrows and lines
 shows the quantities.
 
 116
-00:08:39.670 --> 00:08:42.390
+00:08:36.020 --> 00:08:38.740
 To sum up, start from what you want to
 communicate.
 
 117
-00:08:43.330 --> 00:08:47.790
+00:08:39.680 --> 00:08:44.160
 For amounts and comparisons, bars are the
 most common approach; the course materials
 
 118
-00:08:47.790 --> 00:08:49.730
+00:08:44.160 --> 00:08:46.080
 also describe the rose chart.
 
 119
-00:08:50.370 --> 00:08:55.330
+00:08:46.720 --> 00:08:51.680
 For distributions: the histogram, the
 density plot, and the box plot, which is
 
 120
-00:08:55.330 --> 00:08:57.190
+00:08:51.680 --> 00:08:53.540
 especially useful for comparing groups.
 
 121
-00:08:57.880 --> 00:08:59.520
+00:08:54.230 --> 00:08:55.870
 For whole-part relationships:
 
 122
-00:09:00.220 --> 00:09:04.580
+00:08:56.570 --> 00:09:00.930
 pie charts for simple fractions and very
 small data sets, and stacked bars to
 
 123
-00:09:04.580 --> 00:09:10.520
+00:09:00.930 --> 00:09:06.870
 compare several sets. Along a continuous
 variable, stacked areas; for flows, Sankey
 
 124
-00:09:10.520 --> 00:09:16.640
+00:09:06.870 --> 00:09:12.990
 diagrams. In the next pill: associations,
 geospatial data and uncertainty.
