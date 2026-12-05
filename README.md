@@ -15,6 +15,9 @@ Each module has one video per pill: click «video» to open it on GitHub, then �
 download button to watch it. The slides of a module are on the «(whole module)» row.
 
 
+# Modules
+
+
 ## M0 · v1 · APPROVED
 
 | Item | Open | Feedback |
@@ -31,28 +34,28 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | Item | Open | Feedback |
 |---|---|---|
 | M1 (whole module) | [slides](Moduli/M1/M1.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM1%20%28whole%20module%29%5D%20) |
-| 01-five-project-works | [reading](Moduli/M1/Approfondimenti/01-five-project-works.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-five-project-works%5D%20) |
-| 02-project-template | [reading](Moduli/M1/Approfondimenti/02-project-template.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-project-template%5D%20) |
+| 01-five-project-works | [reading](Moduli/M1/Materiali/01-five-project-works.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-five-project-works%5D%20) |
+| 02-project-template | [reading](Moduli/M1/Materiali/02-project-template.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-project-template%5D%20) |
 | M1-01-from-a-question-to-a-pdf | [video](Moduli/M1/Pillole/M1-01-from-a-question-to-a-pdf.mp4) · [subtitles](Moduli/M1/Pillole/Sottotitoli/M1-01-from-a-question-to-a-pdf.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM1-01-from-a-question-to-a-pdf%5D%20) |
 | M1-02-what-your-pdf-must-contain | [video](Moduli/M1/Pillole/M1-02-what-your-pdf-must-contain.mp4) · [subtitles](Moduli/M1/Pillole/Sottotitoli/M1-02-what-your-pdf-must-contain.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM1-02-what-your-pdf-must-contain%5D%20) |
 | M1-03-same-data-a-different-project | [video](Moduli/M1/Pillole/M1-03-same-data-a-different-project.mp4) · [subtitles](Moduli/M1/Pillole/Sottotitoli/M1-03-same-data-a-different-project.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM1-03-same-data-a-different-project%5D%20) |
 | M1-04-a-checkable-project-your-repository | [video](Moduli/M1/Pillole/M1-04-a-checkable-project-your-repository.mp4) · [subtitles](Moduli/M1/Pillole/Sottotitoli/M1-04-a-checkable-project-your-repository.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM1-04-a-checkable-project-your-repository%5D%20) |
 | M1-05-how-other-students-did-their-project-works | [video](Moduli/M1/Pillole/M1-05-how-other-students-did-their-project-works.mp4) · [subtitles](Moduli/M1/Pillole/Sottotitoli/M1-05-how-other-students-did-their-project-works.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM1-05-how-other-students-did-their-project-works%5D%20) |
-| example-A-crime-in-los-angeles | [slides](Moduli/M1/Approfondimenti/esempi/example-A-crime-in-los-angeles.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5Bexample-A-crime-in-los-angeles%5D%20) |
-| example-B-internet-access-at-home-in-europe | [slides](Moduli/M1/Approfondimenti/esempi/example-B-internet-access-at-home-in-europe.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5Bexample-B-internet-access-at-home-in-europe%5D%20) |
-| example-C-prisons-in-europe | [slides](Moduli/M1/Approfondimenti/esempi/example-C-prisons-in-europe.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5Bexample-C-prisons-in-europe%5D%20) |
-| example-D-economic-growth-and-co2-emissions | [slides](Moduli/M1/Approfondimenti/esempi/example-D-economic-growth-and-co2-emissions.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5Bexample-D-economic-growth-and-co2-emissions%5D%20) |
-| example-E-renewable-energy-in-europe | [slides](Moduli/M1/Approfondimenti/esempi/example-E-renewable-energy-in-europe.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5Bexample-E-renewable-energy-in-europe%5D%20) |
+| example-A-crime-in-los-angeles | [slides](Moduli/M1/Materiali/esempi/example-A-crime-in-los-angeles.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5Bexample-A-crime-in-los-angeles%5D%20) |
+| example-B-internet-access-at-home-in-europe | [slides](Moduli/M1/Materiali/esempi/example-B-internet-access-at-home-in-europe.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5Bexample-B-internet-access-at-home-in-europe%5D%20) |
+| example-C-prisons-in-europe | [slides](Moduli/M1/Materiali/esempi/example-C-prisons-in-europe.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5Bexample-C-prisons-in-europe%5D%20) |
+| example-D-economic-growth-and-co2-emissions | [slides](Moduli/M1/Materiali/esempi/example-D-economic-growth-and-co2-emissions.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5Bexample-D-economic-growth-and-co2-emissions%5D%20) |
+| example-E-renewable-energy-in-europe | [slides](Moduli/M1/Materiali/esempi/example-E-renewable-energy-in-europe.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5Bexample-E-renewable-energy-in-europe%5D%20) |
 
 ## M2 · v2 · APPROVED
 
 | Item | Open | Feedback |
 |---|---|---|
 | M2 (whole module) | [slides](Moduli/M2/M2.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM2%20%28whole%20module%29%5D%20) |
-| 01-personal-statement-template | [reading](Moduli/M2/Approfondimenti/01-personal-statement-template.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-personal-statement-template%5D%20) |
-| 02-learning-agreement | [reading](Moduli/M2/Approfondimenti/02-learning-agreement.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-learning-agreement%5D%20) |
-| 03-model-appendix | [reading](Moduli/M2/Approfondimenti/03-model-appendix.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-model-appendix%5D%20) |
-| 04-example-appendix | [slides](Moduli/M2/Approfondimenti/04-example-appendix.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B04-example-appendix%5D%20) |
+| 01-personal-statement-template | [reading](Moduli/M2/Materiali/01-personal-statement-template.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-personal-statement-template%5D%20) |
+| 02-learning-agreement | [reading](Moduli/M2/Materiali/02-learning-agreement.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-learning-agreement%5D%20) |
+| 03-model-appendix | [reading](Moduli/M2/Materiali/03-model-appendix.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-model-appendix%5D%20) |
+| 04-example-appendix | [slides](Moduli/M2/Materiali/04-example-appendix.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B04-example-appendix%5D%20) |
 | M2-01-why-a-learning-agreement | [video](Moduli/M2/Pillole/M2-01-why-a-learning-agreement.mp4) · [subtitles](Moduli/M2/Pillole/Sottotitoli/M2-01-why-a-learning-agreement.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM2-01-why-a-learning-agreement%5D%20) |
 | M2-02-the-fixed-rules | [video](Moduli/M2/Pillole/M2-02-the-fixed-rules.mp4) · [subtitles](Moduli/M2/Pillole/Sottotitoli/M2-02-the-fixed-rules.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM2-02-the-fixed-rules%5D%20) |
 | M2-03-what-you-may-do-phase-by-phase | [video](Moduli/M2/Pillole/M2-03-what-you-may-do-phase-by-phase.mp4) · [subtitles](Moduli/M2/Pillole/Sottotitoli/M2-03-what-you-may-do-phase-by-phase.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM2-03-what-you-may-do-phase-by-phase%5D%20) |
@@ -66,7 +69,7 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | Item | Open | Feedback |
 |---|---|---|
 | M3 (whole module) | [slides](Moduli/M3/M3.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM3%20%28whole%20module%29%5D%20) |
-| 01-reading-lists | [reading](Moduli/M3/Approfondimenti/01-reading-lists.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-reading-lists%5D%20) |
+| 01-reading-lists | [reading](Moduli/M3/Letture/01-reading-lists.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-reading-lists%5D%20) |
 | M3-01-what-a-visualisation-is-for | [video](Moduli/M3/Pillole/M3-01-what-a-visualisation-is-for.mp4) · [subtitles](Moduli/M3/Pillole/Sottotitoli/M3-01-what-a-visualisation-is-for.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM3-01-what-a-visualisation-is-for%5D%20) |
 | M3-02-short-history-of-data-visualisation | [video](Moduli/M3/Pillole/M3-02-short-history-of-data-visualisation.mp4) · [subtitles](Moduli/M3/Pillole/Sottotitoli/M3-02-short-history-of-data-visualisation.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM3-02-short-history-of-data-visualisation%5D%20) |
 | M3-03-hypotheses-and-variables | [video](Moduli/M3/Pillole/M3-03-hypotheses-and-variables.mp4) · [subtitles](Moduli/M3/Pillole/Sottotitoli/M3-03-hypotheses-and-variables.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM3-03-hypotheses-and-variables%5D%20) |
@@ -82,9 +85,9 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | Item | Open | Feedback |
 |---|---|---|
 | M4 (whole module) | [slides](Moduli/M4/M4-DRAFT.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM4%20%28whole%20module%29%5D%20) |
-| 01-where-to-start-looking-for-data | [reading](Moduli/M4/Approfondimenti/01-where-to-start-looking-for-data.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-where-to-start-looking-for-data%5D%20) |
-| 02-data-licences-at-a-glance | [reading](Moduli/M4/Approfondimenti/02-data-licences-at-a-glance.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-data-licences-at-a-glance%5D%20) |
-| 03-right-of-access | [reading](Moduli/M4/Approfondimenti/03-right-of-access.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-right-of-access%5D%20) |
+| 01-where-to-start-looking-for-data | [reading](Moduli/M4/Letture/01-where-to-start-looking-for-data.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-where-to-start-looking-for-data%5D%20) |
+| 02-data-licences-at-a-glance | [reading](Moduli/M4/Letture/02-data-licences-at-a-glance.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-data-licences-at-a-glance%5D%20) |
+| 03-right-of-access | [reading](Moduli/M4/Letture/03-right-of-access.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-right-of-access%5D%20) |
 | M4-01-story-driven-or-data-driven | [video](Moduli/M4/Pillole/M4-01-story-driven-or-data-driven-DRAFT.mp4) · [subtitles](Moduli/M4/Pillole/Sottotitoli/M4-01-story-driven-or-data-driven-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM4-01-story-driven-or-data-driven%5D%20) |
 | M4-02-data-you-can-use-machine-readable-formats | [video](Moduli/M4/Pillole/M4-02-data-you-can-use-machine-readable-formats-DRAFT.mp4) · [subtitles](Moduli/M4/Pillole/Sottotitoli/M4-02-data-you-can-use-machine-readable-formats-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM4-02-data-you-can-use-machine-readable-formats%5D%20) |
 | M4-03-metadata-read-the-label | [video](Moduli/M4/Pillole/M4-03-metadata-read-the-label-DRAFT.mp4) · [subtitles](Moduli/M4/Pillole/Sottotitoli/M4-03-metadata-read-the-label-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM4-03-metadata-read-the-label%5D%20) |
@@ -101,9 +104,9 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | Item | Open | Feedback |
 |---|---|---|
 | M5 (whole module) | [slides](Moduli/M5/M5-DRAFT.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM5%20%28whole%20module%29%5D%20) |
-| 01-resources-on-cleaning | [reading](Moduli/M5/Approfondimenti/01-resources-on-cleaning.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-resources-on-cleaning%5D%20) |
-| 02-cleaning-in-google-sheets | [reading](Moduli/M5/Approfondimenti/02-cleaning-in-google-sheets.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-cleaning-in-google-sheets%5D%20) |
-| 03-templates-for-exercise-4 | [reading](Moduli/M5/Approfondimenti/03-templates-for-exercise-4.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-templates-for-exercise-4%5D%20) |
+| 01-resources-on-cleaning | [reading](Moduli/M5/Letture/01-resources-on-cleaning.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-resources-on-cleaning%5D%20) |
+| 02-cleaning-in-google-sheets | [reading](Moduli/M5/Letture/02-cleaning-in-google-sheets.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-cleaning-in-google-sheets%5D%20) |
+| 03-templates-for-exercise-4 | [reading](Moduli/M5/Materiali/03-templates-for-exercise-4.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-templates-for-exercise-4%5D%20) |
 | M5-01-readable-not-understandable | [video](Moduli/M5/Pillole/M5-01-readable-not-understandable-DRAFT.mp4) · [subtitles](Moduli/M5/Pillole/Sottotitoli/M5-01-readable-not-understandable-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM5-01-readable-not-understandable%5D%20) |
 | M5-02-cleaning-checklist | [video](Moduli/M5/Pillole/M5-02-cleaning-checklist-DRAFT.mp4) · [subtitles](Moduli/M5/Pillole/Sottotitoli/M5-02-cleaning-checklist-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM5-02-cleaning-checklist%5D%20) |
 | M5-03-before-you-start | [video](Moduli/M5/Pillole/M5-03-before-you-start-DRAFT.mp4) · [subtitles](Moduli/M5/Pillole/Sottotitoli/M5-03-before-you-start-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM5-03-before-you-start%5D%20) |
@@ -120,7 +123,7 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | Item | Open | Feedback |
 |---|---|---|
 | M6 (whole module) | [slides](Moduli/M6/M6-DRAFT.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM6%20%28whole%20module%29%5D%20) |
-| 01-stories-videos-and-help-pages | [reading](Moduli/M6/Approfondimenti/01-stories-videos-and-help-pages.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-stories-videos-and-help-pages%5D%20) |
+| 01-stories-videos-and-help-pages | [reading](Moduli/M6/Letture/01-stories-videos-and-help-pages.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-stories-videos-and-help-pages%5D%20) |
 | M6-01-analysis-for-a-story | [video](Moduli/M6/Pillole/M6-01-analysis-for-a-story-DRAFT.mp4) · [subtitles](Moduli/M6/Pillole/Sottotitoli/M6-01-analysis-for-a-story-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM6-01-analysis-for-a-story%5D%20) |
 | M6-02-distributions | [video](Moduli/M6/Pillole/M6-02-distributions-DRAFT.mp4) · [subtitles](Moduli/M6/Pillole/Sottotitoli/M6-02-distributions-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM6-02-distributions%5D%20) |
 | M6-03-mean-median-mode-range | [video](Moduli/M6/Pillole/M6-03-mean-median-mode-range-DRAFT.mp4) · [subtitles](Moduli/M6/Pillole/Sottotitoli/M6-03-mean-median-mode-range-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM6-03-mean-median-mode-range%5D%20) |
@@ -137,9 +140,9 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | Item | Open | Feedback |
 |---|---|---|
 | M7 (whole module) | [slides](Moduli/M7/M7-DRAFT.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM7%20%28whole%20module%29%5D%20) |
-| 01-chart-choosers | [reading](Moduli/M7/Approfondimenti/01-chart-choosers.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-chart-choosers%5D%20) |
-| 02-tools | [reading](Moduli/M7/Approfondimenti/02-tools.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-tools%5D%20) |
-| 03-reading-lists | [reading](Moduli/M7/Approfondimenti/03-reading-lists.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-reading-lists%5D%20) |
+| 01-chart-choosers | [reading](Moduli/M7/Letture/01-chart-choosers.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-chart-choosers%5D%20) |
+| 02-tools | [reading](Moduli/M7/Letture/02-tools.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-tools%5D%20) |
+| 03-reading-lists | [reading](Moduli/M7/Letture/03-reading-lists.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-reading-lists%5D%20) |
 | M7-01-explore-or-communicate | [video](Moduli/M7/Pillole/M7-01-explore-or-communicate-DRAFT.mp4) · [subtitles](Moduli/M7/Pillole/Sottotitoli/M7-01-explore-or-communicate-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM7-01-explore-or-communicate%5D%20) |
 | M7-02-design-for-your-audience | [video](Moduli/M7/Pillole/M7-02-design-for-your-audience-DRAFT.mp4) · [subtitles](Moduli/M7/Pillole/Sottotitoli/M7-02-design-for-your-audience-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM7-02-design-for-your-audience%5D%20) |
 | M7-03-function-and-form | [video](Moduli/M7/Pillole/M7-03-function-and-form-DRAFT.mp4) · [subtitles](Moduli/M7/Pillole/Sottotitoli/M7-03-function-and-form-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM7-03-function-and-form%5D%20) |
@@ -159,9 +162,9 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | Item | Open | Feedback |
 |---|---|---|
 | M8 (whole module) | [slides](Moduli/M8/M8-DRAFT.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM8%20%28whole%20module%29%5D%20) |
-| 01-reading-lists | [reading](Moduli/M8/Approfondimenti/01-reading-lists.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-reading-lists%5D%20) |
-| 02-accessibility-checklist | [reading](Moduli/M8/Approfondimenti/02-accessibility-checklist.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-accessibility-checklist%5D%20) |
-| 03-examples-and-alternative-outputs | [reading](Moduli/M8/Approfondimenti/03-examples-and-alternative-outputs.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-examples-and-alternative-outputs%5D%20) |
+| 01-reading-lists | [reading](Moduli/M8/Letture/01-reading-lists.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-reading-lists%5D%20) |
+| 02-accessibility-checklist | [reading](Moduli/M8/Materiali/02-accessibility-checklist.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B02-accessibility-checklist%5D%20) |
+| 03-examples-and-alternative-outputs | [reading](Moduli/M8/Letture/03-examples-and-alternative-outputs.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-examples-and-alternative-outputs%5D%20) |
 | M8-01-honest-axes | [video](Moduli/M8/Pillole/M8-01-honest-axes-DRAFT.mp4) · [subtitles](Moduli/M8/Pillole/Sottotitoli/M8-01-honest-axes-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM8-01-honest-axes%5D%20) |
 | M8-02-pies-maps-and-projections | [video](Moduli/M8/Pillole/M8-02-pies-maps-and-projections-DRAFT.mp4) · [subtitles](Moduli/M8/Pillole/Sottotitoli/M8-02-pies-maps-and-projections-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM8-02-pies-maps-and-projections%5D%20) |
 | M8-03-how-charts-lie | [video](Moduli/M8/Pillole/M8-03-how-charts-lie-DRAFT.mp4) · [subtitles](Moduli/M8/Pillole/Sottotitoli/M8-03-how-charts-lie-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM8-03-how-charts-lie%5D%20) |
@@ -178,7 +181,7 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | Item | Open | Feedback |
 |---|---|---|
 | M9 (whole module) | [slides](Moduli/M9/M9-DRAFT.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM9%20%28whole%20module%29%5D%20) |
-| 01-submission-checklist | [reading](Moduli/M9/Approfondimenti/01-submission-checklist.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-submission-checklist%5D%20) |
+| 01-submission-checklist | [reading](Moduli/M9/Materiali/01-submission-checklist.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-submission-checklist%5D%20) |
 | M9-01-from-draft-to-submission-your-timeline | [video](Moduli/M9/Pillole/M9-01-from-draft-to-submission-your-timeline-DRAFT.mp4) · [subtitles](Moduli/M9/Pillole/Sottotitoli/M9-01-from-draft-to-submission-your-timeline-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM9-01-from-draft-to-submission-your-timeline%5D%20) |
 | M9-02-assembling-your-draft | [video](Moduli/M9/Pillole/M9-02-assembling-your-draft-DRAFT.mp4) · [subtitles](Moduli/M9/Pillole/Sottotitoli/M9-02-assembling-your-draft-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM9-02-assembling-your-draft%5D%20) |
 | M9-03-your-data-licence-and-your-cc-licence | [video](Moduli/M9/Pillole/M9-03-your-data-licence-and-your-cc-licence-DRAFT.mp4) · [subtitles](Moduli/M9/Pillole/Sottotitoli/M9-03-your-data-licence-and-your-cc-licence-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM9-03-your-data-licence-and-your-cc-licence%5D%20) |
@@ -186,6 +189,17 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | M9-05-using-the-feedback | [video](Moduli/M9/Pillole/M9-05-using-the-feedback-DRAFT.mp4) · [subtitles](Moduli/M9/Pillole/Sottotitoli/M9-05-using-the-feedback-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM9-05-using-the-feedback%5D%20) |
 | M9-06-the-oral-discussion | [video](Moduli/M9/Pillole/M9-06-the-oral-discussion-DRAFT.mp4) · [subtitles](Moduli/M9/Pillole/Sottotitoli/M9-06-the-oral-discussion-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM9-06-the-oral-discussion%5D%20) |
 | M9-07-the-final-checklist | [video](Moduli/M9/Pillole/M9-07-the-final-checklist-DRAFT.mp4) · [subtitles](Moduli/M9/Pillole/Sottotitoli/M9-07-the-final-checklist-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM9-07-the-final-checklist%5D%20) |
+
+# Deep dives
+
+
+## A1 · v2 · DRAFT
+
+| Item | Open | Feedback |
+|---|---|---|
+| A1 (whole module) | [slides](Approfondimenti/A1/A1-DRAFT.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1%20%28whole%20module%29%5D%20) |
+| A1-01-learning-to-read-charts | [video](Approfondimenti/A1/Pillole/A1-01-learning-to-read-charts-DRAFT.mp4) · [subtitles](Approfondimenti/A1/Pillole/Sottotitoli/A1-01-learning-to-read-charts-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1-01-learning-to-read-charts%5D%20) |
+| A1-02-schema-first | [video](Approfondimenti/A1/Pillole/A1-02-schema-first-DRAFT.mp4) · [subtitles](Approfondimenti/A1/Pillole/Sottotitoli/A1-02-schema-first-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1-02-schema-first%5D%20) |
 
 ## Course page
 
