@@ -193,13 +193,13 @@ download button to watch it. The slides of a module are on the «(whole module)�
 # Deep dives
 
 
-## A1 · v2 · DRAFT
+## A1 · v2 · APPROVED
 
 | Item | Open | Feedback |
 |---|---|---|
-| A1 (whole module) | [slides](Approfondimenti/A1/A1-DRAFT.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1%20%28whole%20module%29%5D%20) |
-| A1-01-learning-to-read-charts | [video](Approfondimenti/A1/Pillole/A1-01-learning-to-read-charts-DRAFT.mp4) · [subtitles](Approfondimenti/A1/Pillole/Sottotitoli/A1-01-learning-to-read-charts-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1-01-learning-to-read-charts%5D%20) |
-| A1-02-schema-first | [video](Approfondimenti/A1/Pillole/A1-02-schema-first-DRAFT.mp4) · [subtitles](Approfondimenti/A1/Pillole/Sottotitoli/A1-02-schema-first-DRAFT.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1-02-schema-first%5D%20) |
+| A1 (whole module) | [slides](Approfondimenti/A1/A1.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1%20%28whole%20module%29%5D%20) |
+| A1-01-learning-to-read-charts | [video](Approfondimenti/A1/Pillole/A1-01-learning-to-read-charts.mp4) · [subtitles](Approfondimenti/A1/Pillole/Sottotitoli/A1-01-learning-to-read-charts.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1-01-learning-to-read-charts%5D%20) |
+| A1-02-schema-first | [video](Approfondimenti/A1/Pillole/A1-02-schema-first.mp4) · [subtitles](Approfondimenti/A1/Pillole/Sottotitoli/A1-02-schema-first.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1-02-schema-first%5D%20) |
 
 ## Course page
 
