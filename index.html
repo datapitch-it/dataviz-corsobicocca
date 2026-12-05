@@ -103,7 +103,7 @@ function load() {
       const e = document.createElement("div");
       e.className = "it"; e.dataset.path = it.path; e.dataset.search = (g.label + " " + it.label).toLowerCase();
       e.innerHTML = `<span class="k">${{video:"video",pdf:"pdf",md:"text",html:"page"}[it.kind]}</span><span>${it.label}</span><span class="mark"></span>`;
-      e.onclick = () => open(it, e);
+      e.onclick = () => show(it, e);
       d.appendChild(e); marks(e);
     }
     box.appendChild(d);
@@ -119,10 +119,13 @@ function marks(e) {
   if (sent) { m.textContent += (m.textContent ? " · " : "") + sent + " aperte su GitHub"; m.classList.add("sent"); }
 }
 
-function open(it, el) {
+// «show», non «open»: una funzione globale open() sostituisce window.open e rompeva «Pubblica issue».
+function show(it, el) {
   save();
   document.querySelectorAll(".it.sel").forEach(x => x.classList.remove("sel"));
   el.classList.add("sel"); cur = { ...it, el };
+  el.closest("details").open = true;
+  if (decodeURIComponent(location.hash.slice(1)) !== it.path) history.replaceState(null, "", "#" + fileUrl(it.path));   // link diretto a questo elemento
   const pv = $("#preview"); pv.innerHTML = "";
   if (it.kind === "video") {
     const v = document.createElement("video");
@@ -181,7 +184,14 @@ $("#publish").onclick = () => {
   store.set("sent:" + cur.path, (store.get("sent:" + cur.path) || 0) + 1); marks(cur.el);
   $("#msg").className = ""; $("#msg").textContent = "Ho aperto GitHub con l'issue compilata: premi «Create» lì per pubblicarla. Quando l'hai pubblicata, svuota il testo qui e la bozza sparisce.";
 };
-load();
+// routing: #<percorso del file> apre quell'elemento (link copiabili dalla barra degli indirizzi)
+function route() {
+  const p = decodeURIComponent(location.hash.slice(1)); if (!p) return;
+  const e = [...document.querySelectorAll(".it")].find(x => x.dataset.path === p);
+  if (e && !(cur && cur.path === p)) { e.click(); e.scrollIntoView({ block: "center" }); }
+}
+addEventListener("hashchange", route);
+load(); route();
 </script>
 </body>
 </html>
