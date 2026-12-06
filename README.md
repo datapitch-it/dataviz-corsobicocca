@@ -201,6 +201,14 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | A1-01-learning-to-read-charts | [video](Approfondimenti/A1/Pillole/A1-01-learning-to-read-charts.mp4) · [subtitles](Approfondimenti/A1/Pillole/Sottotitoli/A1-01-learning-to-read-charts.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1-01-learning-to-read-charts%5D%20) |
 | A1-02-schema-first | [video](Approfondimenti/A1/Pillole/A1-02-schema-first.mp4) · [subtitles](Approfondimenti/A1/Pillole/Sottotitoli/A1-02-schema-first.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA1-02-schema-first%5D%20) |
 
+## A2 · v1 · APPROVED
+
+| Item | Open | Feedback |
+|---|---|---|
+| A2 (whole module) | [slides](Approfondimenti/A2/A2.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA2%20%28whole%20module%29%5D%20) |
+| A2-01-worth-the-decoding-cost | [video](Approfondimenti/A2/Pillole/A2-01-worth-the-decoding-cost.mp4) · [subtitles](Approfondimenti/A2/Pillole/Sottotitoli/A2-01-worth-the-decoding-cost.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA2-01-worth-the-decoding-cost%5D%20) |
+| A2-02-checking-ai-charts | [video](Approfondimenti/A2/Pillole/A2-02-checking-ai-charts.mp4) · [subtitles](Approfondimenti/A2/Pillole/Sottotitoli/A2-02-checking-ai-charts.vtt) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BA2-02-checking-ai-charts%5D%20) |
+
 ## Course page
 
 | Item | Open | Feedback |
