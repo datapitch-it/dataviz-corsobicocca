@@ -4,7 +4,7 @@ The course materials show five common cleaning tasks in Google Sheets, each with
 
 ## The shared spreadsheet
 
-- **UNIMI2018 - Data Cleaning** (Google Sheets, view only): https://docs.google.com/spreadsheets/d/1d2ejzL4hQ23qzs_W6lyGHR6cqh-0bqmK5nZBv9Ho37U/edit#gid=0
+- **Data Visualization 2026-27 - Data Cleaning** (Google Sheets, view only): https://docs.google.com/spreadsheets/d/1pGHdYIjDmkyPg_is1LatIjtoqnCNU9pvyMXy4NweDKY/edit#gid=0
   The spreadsheet used in the videos. The course materials suggest making a copy on your own Google Drive, to look at the formulas and test them. For the add-ons and the script to work, you need to install them first.
 
 ## The basics
