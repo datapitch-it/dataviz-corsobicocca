@@ -1,7 +1,5 @@
 # Module 4 · Data licences at a glance
 
-**DRAFT for review, not approved.**
-
 This page collects in one table the licences that pill M4.08 explains. Remember the rule of this course, from the course materials: *whatever the licence, before making a visualization, make sure the licensing allows you to make derivative work out of it (because that's what your visualization is)*. Always read the terms of the licence of each dataset: this table is a summary, not legal advice.
 
 ## The table

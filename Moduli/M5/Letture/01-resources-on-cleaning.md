@@ -1,7 +1,5 @@
 # Module 5 · Resources on data cleaning
 
-**DRAFT for review, not approved.**
-
 These are the resources that the course materials point to in the part on data cleaning. Each line says where it is used in Module 5. The descriptions come from the course materials or, where stated, from the resource itself.
 
 ## A guide to problems in data
