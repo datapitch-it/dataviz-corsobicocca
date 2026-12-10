@@ -1,7 +1,5 @@
 # Module 4 · Where to start looking for data
 
-**DRAFT for review, not approved.**
-
 These are the starting points suggested in the course materials, for Italy and for other countries (only the pages we could verify). Pill M4.04 shows a few of them and explains how to choose where to look, starting from your question. The descriptions come from the course materials. The licence depends on the portal or the publisher: check the licence of each dataset before you use the data (pill M4.08).
 
 ## Italy
@@ -12,9 +10,8 @@ These are the starting points suggested in the course materials, for Italy and f
 - **Open data of the ministries**, for example the Ministry of Health: https://www.dati.salute.gov.it/ and the Ministry of Infrastructure and Transport: http://dati.mit.gov.it/catalog/dataset
 - **Public and government agencies**, for example ISPRA, *the Agency for Environmental Protection and Research*: https://www.isprambiente.gov.it/it/servizi/accesso-ai-dati-ambientali
 - **Cities and regions**: *every city and region will have its own data portal*. For example the City of Milan: https://dati.comune.milano.it/dataset and the Lombardy Region: https://dati.lombardia.it/
-- **Open data on goods confiscated from the Mafia** (Confiscati Bene): https://www.confiscatibene.it/search/type/dataset
 - **OpenCoesione**, *data on beneficiaries of EU cohesion funds in Italy*: https://opencoesione.gov.it/it/
-- **Open data on the 2016-17 earthquake in Central Italy** (Terremoto Centro Italia): http://terremotocentroitalia.info/mappa/
+- **Open data on the 2016-17 earthquake in Central Italy** (Terremoto Centro Italia, in Italian): https://terremotocentroitalia.info/opendata/
 
 ## Other countries and international
 
@@ -26,8 +23,7 @@ These are the starting points suggested in the course materials, for Italy and f
 - **OECD data** (OECD Data Explorer): https://data-explorer.oecd.org/
 - **DataHub**: https://datahub.io/
 - **NASA Open Data Portal**: https://data.nasa.gov/
-- **Kaggle**, *training datasets for data science*: https://www.kaggle.com/
-- **data.world**: https://data.world/
+- **Kaggle**, *training datasets for data science*: https://www.kaggle.com/datasets/
 - **OpenSpending**, *public spending and fiscal data*: https://openspending.org/
 - **OpenCorporates**, *database on companies*: https://opencorporates.com/
 - **World Health Organization**, Global Health Observatory: https://www.who.int/data/gho/

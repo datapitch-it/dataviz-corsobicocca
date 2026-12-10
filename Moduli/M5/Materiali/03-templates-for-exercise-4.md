@@ -1,7 +1,5 @@
 # Module 5 · Templates for Exercise 4
 
-**DRAFT for review, not approved.**
-
 Copy these two tables and fill them in while you work. Their columns follow the fields explained in the videos of this module.
 
 ## 1. Cleaning plan (before changing anything)

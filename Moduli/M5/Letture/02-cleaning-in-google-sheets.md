@@ -1,7 +1,5 @@
 # Module 5 · Cleaning in Google Sheets: the tasks of the course materials
 
-**DRAFT for review, not approved.**
-
 The course materials show five common cleaning tasks in Google Sheets, each with a short video. They use Google Sheets for convenience, because the spreadsheet can be shared online; other spreadsheet software has similar functions, but their names and precise functioning might differ.
 
 ## The shared spreadsheet
