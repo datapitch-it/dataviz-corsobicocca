@@ -1,7 +1,5 @@
 # Module 6 · Data stories, Sheets videos and help pages
 
-**DRAFT for review, not approved.**
-
 These are the links to the data stories that the pills of this module cite, all from the course materials, and to the resources for Google Sheets. The descriptions come from the story pages themselves or from the course materials, as stated. Some newspaper pages may ask you to register or subscribe.
 
 ## Stories built on a distribution (pill M6.02)
@@ -39,11 +37,11 @@ Short videos linked in the course materials, on the YouTube channel of Alice Cor
 
 | Pill | Video | Length |
 |---|---|---|
-| M6.04 | [Data Analysis - Create a Histogram](https://www.youtube.com/watch?v=V5r7fCqnIZI) | 0:28 |
-| M6.04 | [Descriptive Stats in Google Sheets](https://www.youtube.com/watch?v=mGE1VOLm3gM) | 0:48 |
-| M6.06 | [Filter and Sort in Google Sheets](https://www.youtube.com/watch?v=7h_lLQFLEG0) | 0:44 |
-| M6.07 | [Pivot tables in Google Sheets](https://www.youtube.com/watch?v=nFj24tagunA) | 1:12 |
-| M6.09 | [Data Cleaning - Merging two sheets on the basis of common column](https://www.youtube.com/watch?v=A_CTABWV7g0) | 0:40 |
+| M6.04 | <a href="https://www.youtube.com/watch?v=V5r7fCqnIZI" class="nomediaplugin">Data Analysis - Create a Histogram</a> | 0:28 |
+| M6.04 | <a href="https://www.youtube.com/watch?v=mGE1VOLm3gM" class="nomediaplugin">Descriptive Stats in Google Sheets</a> | 0:48 |
+| M6.06 | <a href="https://www.youtube.com/watch?v=7h_lLQFLEG0" class="nomediaplugin">Filter and Sort in Google Sheets</a> | 0:44 |
+| M6.07 | <a href="https://www.youtube.com/watch?v=nFj24tagunA" class="nomediaplugin">Pivot tables in Google Sheets</a> | 1:12 |
+| M6.09 | <a href="https://www.youtube.com/watch?v=A_CTABWV7g0" class="nomediaplugin">Data Cleaning - Merging two sheets on the basis of common column</a> | 0:40 |
 
 ## Google help pages for the pills (Google Docs Editors Help)
 
