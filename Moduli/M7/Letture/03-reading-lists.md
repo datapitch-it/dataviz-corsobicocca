@@ -1,7 +1,5 @@
 # Module 7 · Reading lists
 
-**DRAFT for review, not approved.**
-
 These are the works that the course materials cite for the topics of Module 7. Each line says which pills it goes with. The descriptions come from the course materials or, where stated, from the resource itself. The books are cited without a link.
 
 ## Your audience (pill M7.02)

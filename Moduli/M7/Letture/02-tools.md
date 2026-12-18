@@ -1,7 +1,5 @@
 # Module 7 · Tools for your charts
 
-**DRAFT for review, not approved.**
-
 The course materials name the first, absolute best tool: paper and pencil. Move to software only after you have a sketched prototype of your chart (pill M7.12, «From paper to tools»). This page lists the tools that the course materials suggest, with what each tool says about itself on its official pages.
 
 Plans and prices change, so this page does not describe them. Before you upload any data, read the tool's own pages: where your data go, and what you can export (pill M7.12).
