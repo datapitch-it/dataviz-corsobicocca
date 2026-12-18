@@ -1,7 +1,5 @@
 # Module 9 · The submission checklist
 
-**DRAFT for review, not approved.**
-
 This page collects in one place the checks of this module, from your draft to the upload of your project work. Each check comes from the course rules, from the course template, from the Learning Agreement or from a pill of this module; the checks marked «our advice» are suggestions, not rules of the course. How and where you send the draft and upload your project work is on the course page.
 
 Our advice, from the pill «From draft to submission: your timeline»: plan the path backwards, from the date of your exam session to the date of your draft, and keep the time for each step below.

@@ -1,7 +1,5 @@
 # Evaluation criteria of the project work
 
-**DRAFT for review, not approved.**
-
 These are the criteria of the course. The same criteria guide the feedback on your draft and the evaluation of your project work.
 
 Read them before you send your draft. For each criterion, this page says what it looks at and what work at each level looks like.
