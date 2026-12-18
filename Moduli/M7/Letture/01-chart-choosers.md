@@ -1,7 +1,5 @@
 # Module 7 · Chart choosers
 
-**DRAFT for review, not approved.**
-
 These are the three chart choosers that the course materials show: guides that help you pick a chart type, starting from what you want to show (pill M7.04, «Choosing a chart with a chooser»). The descriptions come from the course materials or, where stated, from the resource itself.
 
 A chooser suggests a chart type; the choice remains yours. Justify it in one sentence: what you want to show, and why this chart shows it (pill M7.04).

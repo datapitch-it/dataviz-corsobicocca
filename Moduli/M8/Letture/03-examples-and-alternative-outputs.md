@@ -1,6 +1,6 @@
 # Module 8 · Examples from the course materials
 
-These are the examples of the course materials that the videos of Module 8 describe in words. Here you can open the originals. The descriptions come from the course materials, from the videos or, where stated, from the page itself.
+These are examples from the course materials, most of them described in words in the videos of Module 8. Here you can open the originals. The descriptions come from the course materials, from the videos or, where stated, from the page itself.
 
 ## Showing uncertainty (pill M8.04, «Showing uncertainty»)
 
