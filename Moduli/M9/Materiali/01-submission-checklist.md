@@ -12,6 +12,7 @@ Our advice, from the pill «From draft to submission: your timeline»: plan the 
 
 - [ ] Your draft is a PDF with the link to your repository, and the link opens.
 - [ ] Your repository is ready with the draft, even if it is not complete.
+- [ ] You receive feedback on one draft for each exam session: send it when all the sections are there, and mark the parts that are not finished yet.
 - [ ] Your draft has the sections of the course template, with the same titles and in the same order. You may use your own design (graphics, typefaces, layout).
 
 ### Each section, with its instructions
@@ -35,6 +36,8 @@ The course template ends with a checklist, before you export your PDF. Run it on
 - [ ] Each chart has a title that says the result, its Answers line, a line with its source, licence and tool, a short text, and its limits.
 - [ ] Your research questions are numbered: each finding and each chart says which one it answers, and the section Answer and limits answers them all.
 - [ ] Your charts use at least two different visualization tools: the line under each chart says which.
+- [ ] Each of the two tools makes at least one chart of your PDF. A tool used only to prepare the data does not count.
+- [ ] If you use the data or the research question of your Data Management project, your charts are different from the ones you use there, and your PDF states what comes from that project, with its link.
 - [ ] The exercises section has a row for every exercise you did, every mandatory one included, and each link opens.
 - [ ] Every chart, table and link you mention in the text is really there.
 

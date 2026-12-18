@@ -214,4 +214,5 @@ download button to watch it. The slides of a module are on the Â«(whole module)Â
 | Item | Open | Feedback |
 |---|---|---|
 | 01-Start-here: course-rules-pubblicata-20261125 | [page text](Pagina/01-Start-here/course-rules-pubblicata-20261125.html) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-Start-here%3A%20course-rules-pubblicata-20261125%5D%20) |
+| 05-Assessment-and-exam: evaluation-criteria-DRAFT | [reading](Pagina/05-Assessment-and-exam/evaluation-criteria-DRAFT.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B05-Assessment-and-exam%3A%20evaluation-criteria-DRAFT%5D%20) |
 | 05-Assessment-and-exam: sezione-05-testo-bozza-eolo19-20261129 | [page text](Pagina/05-Assessment-and-exam/sezione-05-testo-bozza-eolo19-20261129.html) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B05-Assessment-and-exam%3A%20sezione-05-testo-bozza-eolo19-20261129%5D%20) |
