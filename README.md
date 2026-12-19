@@ -226,18 +226,3 @@ download button to watch it. The slides of a module are on the «(whole module)�
 | 01-Start-here: course-rules-pubblicata-20261125 | [page text](Pagina/01-Start-here/course-rules-pubblicata-20261125.html) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-Start-here%3A%20course-rules-pubblicata-20261125%5D%20) |
 | 05-Assessment-and-exam: evaluation-criteria | [reading](Pagina/05-Assessment-and-exam/evaluation-criteria.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B05-Assessment-and-exam%3A%20evaluation-criteria%5D%20) |
 | 05-Assessment-and-exam: sezione-05-testo-bozza-eolo19-20261129 | [page text](Pagina/05-Assessment-and-exam/sezione-05-testo-bozza-eolo19-20261129.html) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B05-Assessment-and-exam%3A%20sezione-05-testo-bozza-eolo19-20261129%5D%20) |
-
-## New slides · under evaluation
-
-| Item | Open | Feedback |
-|---|---|---|
-| M0 new slides | [slides](New-slides/M0.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM0%20new%20slides%5D%20) |
-| M1 new slides | [slides](New-slides/M1.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM1%20new%20slides%5D%20) |
-| M2 new slides | [slides](New-slides/M2.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM2%20new%20slides%5D%20) |
-| M3 new slides | [slides](New-slides/M3.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM3%20new%20slides%5D%20) |
-| M4 new slides | [slides](New-slides/M4.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM4%20new%20slides%5D%20) |
-| M5 new slides | [slides](New-slides/M5.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM5%20new%20slides%5D%20) |
-| M6 new slides | [slides](New-slides/M6.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM6%20new%20slides%5D%20) |
-| M7 new slides | [slides](New-slides/M7.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM7%20new%20slides%5D%20) |
-| M8 new slides | [slides](New-slides/M8.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM8%20new%20slides%5D%20) |
-| M9 new slides | [slides](New-slides/M9.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5BM9%20new%20slides%5D%20) |
