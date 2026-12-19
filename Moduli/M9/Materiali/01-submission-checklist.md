@@ -79,7 +79,7 @@ For each check, fix what you find. Only then, upload.
 ### Inside your PDF
 
 - [ ] The Generative AI Usage appendix is there; if you used no generative AI, it says so explicitly. If you used AI, each row matches what you really did.
-- [ ] The proofs of your exercises are in your PDF, the proof of every mandatory exercise included. The instructions of each exercise say whether it is mandatory; if a mandatory exercise is missing, your project work is not graded.
+- [ ] The evidence of your exercises is in your PDF, for every mandatory exercise too. The instructions of each exercise say whether it is mandatory; if a mandatory exercise is missing, you can still submit your project work, but this has a negative impact on your evaluation.
 - [ ] Check your PDF against the template: every section is there, with its title, in the same order. Then read it from the first page to the last: every chart, table and link you mention is really there.
 
 ## 4. After the upload
