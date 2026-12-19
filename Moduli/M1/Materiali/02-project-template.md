@@ -172,9 +172,9 @@ Template: slide 13. Example: pages 16-17.
 Template: slide 14. Example: page 18.
 
 - [Rule] In your PDF you show that you have done the exercises.
-- [Rule] If a mandatory exercise is missing, your project work is not graded.
-- [Rule] A mandatory exercise is done when its proof is in your repository, is linked from this section and has all the parts its instructions list.
-- [Template] One row for each exercise you did, with the link to its proof. Delete the rows of the optional exercises you did not do.
+- [Rule] If a mandatory exercise is missing, you can still submit your project work, but this has a negative impact on your evaluation.
+- [Rule] A mandatory exercise is done when its evidence is in your repository, is linked from this section and has all the parts its instructions list.
+- [Template] One row for each exercise you did, with the link to its evidence. Delete the rows of the optional exercises you did not do.
 - [Template] Mandatory or optional: as the instructions of each exercise say.
 
 The table of the template already lists the exercises of the course, each marked mandatory or optional.
@@ -281,7 +281,7 @@ The example answers three questions:
 | 9-10 | 5 · Findings | Five findings, each with «Answers: Qn» |
 | 11-15 | 6 · Visualisations and story | Five charts, each with a title that says the result, the line with source, licence and tool, «Answers: Qn» and its limits |
 | 16-17 | 7 · Answer and limits | Q1, Q2, Q3 answered in the words of section 1; limits; what next |
-| 18 | 8 · Exercises | The four mandatory exercises and two optional ones, each with the link to its proof |
+| 18 | 8 · Exercises | The four mandatory exercises and two optional ones, each with the link to its evidence |
 | 19 | 9 · Licence of this work | CC BY-SA 4.0, and why it is compatible with the two sources |
 | 20 | A · Generative AI Usage | Four rows, and a note on what was given to the AI tool |
 | 21 | B · Changes after the feedback | Three points of the feedback: two applied, one not, with the reason |

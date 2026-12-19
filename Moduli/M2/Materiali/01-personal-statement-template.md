@@ -2,7 +2,7 @@
 
 This statement is your own Learning Agreement for this course.
 
-This is the template for Exercise 1. Copy it into your repository (GitHub or a Google Drive folder), fill it in, and keep it there. Your statement, stored in your repository, is the proof of Exercise 1.
+This is the template for Exercise 1. Copy it into your repository (GitHub or a Google Drive folder), fill it in, and keep it there. Your statement, stored in your repository, is the evidence of Exercise 1.
 
 New to GitHub? The official guide [Quickstart for repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories) shows how to create a repository in the browser. Then see [Adding a file to a repository](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository) to upload your files: in the browser, each file can be up to 25 MiB. You do not have to use GitHub: a Google Drive folder is fine too.
 
