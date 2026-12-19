@@ -41,7 +41,11 @@ The template suggests that your pitch tells a story: each chart and each text an
 ## How to read the instructions
 
 
-- Each slide to fill in has a pink box marked DELETE BEFORE UPLOAD. It says what to write. When a slide is done, delete its box.
+- Slides 5 to 17 are the slides you fill in. Slide 17 is optional: delete it if you do not use it. Each of these slides has a pink box marked DELETE BEFORE UPLOAD. The pink box is a note for you: it lists what that slide must contain, often with a short example. It is not part of your project work.
+  1. Read the pink box.
+  2. Write your content in the other parts of the slide, where you see text in [square brackets]. Do not write in the pink box.
+  3. Check your slide against each point of the box.
+  4. Delete the box. Your PDF must have no pink boxes.
 - Replace every text in [square brackets] with your own content.
 - Some slides are instructions only: they are marked DELETE BEFORE UPLOAD, and you delete the whole slide. In the template these are slides 1 to 4 and slide 18.
 - Each instruction has a label:
@@ -185,6 +189,34 @@ Template: slide 15. Example: page 19.
 - [Rule] A wrong licence affects the grading: for example CC BY-SA data and CC BY-ND on your work.
 - [Template] The statement in this form, with a link to the licence: «[Title of your work]» by [Your name] is licensed under [name and version of the licence]. The same licence goes in one line on the cover.
 - [Template] Why your licence is compatible with the licence of your data.
+
+**Which licences can you choose?**
+
+A licence tells other people what they may do with your work. Creative Commons (CC) has six licences, built from four parts:
+
+- **BY** (attribution): people must give you credit. All six licences have it.
+- **SA** (share alike): people who adapt your work must share the result under the same or a compatible licence.
+- **NC** (non-commercial): people may not use your work for commercial purposes.
+- **ND** (no derivatives): people may share your work, but not an adapted version of it.
+
+| Licence | May others adapt your work? | May others use it commercially? |
+|---|---|---|
+| CC BY | Yes | Yes |
+| CC BY-SA | Yes, under the same or a compatible licence | Yes |
+| CC BY-NC | Yes | No |
+| CC BY-NC-SA | Yes, under the same or a compatible licence | No |
+| CC BY-ND | No | Yes |
+| CC BY-NC-ND | No | No |
+
+You are not free to choose any of the six in every case: look at the licence of your data first.
+
+- Data under CC0: you can choose any of the six.
+- Data under CC BY: for example CC BY or CC BY-NC.
+- Data under CC BY-NC: for example CC BY-NC.
+- Data under CC BY-SA or CC BY-NC-SA: the same licence as the data, or one that Creative Commons names as compatible.
+- Data under a licence with ND: you need a written permission from the author to make your chart.
+
+If you have more than one source, check your licence against each of them. Module 4 explains the licences of data. The official descriptions are on the [Creative Commons website](https://creativecommons.org/cc-licenses/).
 
 ### A · Generative AI Usage (appendix)
 

@@ -151,208 +151,208 @@ Pause the video and look at it before we
 start. What would you say is wrong?
 
 33
-00:02:10.960 --> 00:02:13.120
+00:02:20.960 --> 00:02:23.120
 You met this trap earlier in this module.
 
 34
-00:02:13.980 --> 00:02:18.840
+00:02:23.980 --> 00:02:28.840
 June's bar looks two and a half times
 January's, but the y-axis starts at 200:
 
 35
-00:02:19.940 --> 00:02:24.290
+00:02:29.940 --> 00:02:34.290
 sales grew from 210 to 225, about seven
 percent.
 
 36
-00:02:24.640 --> 00:02:26.700
+00:02:34.640 --> 00:02:36.700
 And the axis says only Sales:
 
 37
-00:02:27.500 --> 00:02:29.340
+00:02:37.500 --> 00:02:39.340
 there is no unit, and no source.
 
 38
-00:02:30.140 --> 00:02:33.160
+00:02:40.140 --> 00:02:43.160
 Sales also fell in February and in April.
 
 39
-00:02:35.000 --> 00:02:36.820
+00:02:45.000 --> 00:02:46.820
 Now the informative criteria.
 
 40
-00:02:37.860 --> 00:02:42.640
+00:02:47.860 --> 00:02:52.640
 Few gives each criterion a scale between
 two extremes, from useless to very useful,
 
 41
-00:02:42.880 --> 00:02:45.780
+00:02:52.880 --> 00:02:55.780
 for example. Our scores go from 1 to 5.
 
 42
-00:02:46.380 --> 00:02:52.640
+00:02:56.380 --> 00:03:02.640
 Usefulness, 3: sales by month are useful,
 but there is no target to compare with.
 
 43
-00:02:53.560 --> 00:02:57.100
+00:03:03.560 --> 00:03:07.100
 Completeness, 2: no unit and no source.
 
 44
-00:02:58.700 --> 00:03:02.660
+00:03:08.700 --> 00:03:12.660
 Perceptibility, 4: the six bars are easy
 to compare.
 
 45
-00:03:03.820 --> 00:03:10.280
+00:03:13.820 --> 00:03:20.280
 Truthfulness, 1: the axis starts at 200,
 so the growth looks far bigger than it is.
 
 46
-00:03:10.880 --> 00:03:14.880
+00:03:20.880 --> 00:03:24.880
 Intuitiveness, 5: a bar chart is familiar
 to everyone.
 
 47
-00:03:15.420 --> 00:03:19.460
+00:03:25.420 --> 00:03:29.460
 So the chart is easy to read, but it does
 not tell the truth.
 
 48
-00:03:21.290 --> 00:03:23.970
+00:03:31.290 --> 00:03:33.970
 The emotive criteria, again with our
 scores.
 
 49
-00:03:24.830 --> 00:03:29.830
+00:03:34.830 --> 00:03:39.830
 Aesthetics, 4: the chart is clean, with no
 decoration, and pleasing to look at.
 
 50
-00:03:30.270 --> 00:03:36.530
+00:03:40.270 --> 00:03:46.530
 Engagement, 3: the title invites a look,
 but it promises more than the data show.
 
 51
-00:03:37.070 --> 00:03:42.410
+00:03:47.070 --> 00:03:52.410
 In the course materials, Few's seven criteria are
 drawn one below the other, each on
 
 52
-00:03:42.410 --> 00:03:45.350
+00:03:52.410 --> 00:03:55.350
 its own scale, and a line joins the
 scores:
 
 53
-00:03:46.010 --> 00:03:51.290
+00:03:56.010 --> 00:04:01.290
 a profile. Ours would say: easy to read
 and pleasant, but not truthful.
 
 54
-00:03:53.300 --> 00:03:55.780
+00:04:03.300 --> 00:04:05.780
 The second method is a heuristic review.
 
 55
-00:03:56.660 --> 00:04:01.340
+00:04:06.660 --> 00:04:11.340
 In the course materials, a small group of
 evaluators checks a chart against a set of
 
 56
-00:04:01.340 --> 00:04:06.240
+00:04:11.340 --> 00:04:16.240
 rules, taken from principles, best
 practices and expert knowledge.
 
 57
-00:04:06.890 --> 00:04:10.810
+00:04:16.890 --> 00:04:20.810
 Three example rules. Match with the real
 world:
 
 58
-00:04:11.450 --> 00:04:12.990
+00:04:21.450 --> 00:04:22.990
 familiar concepts and terms.
 
 59
-00:04:13.710 --> 00:04:16.310
+00:04:23.710 --> 00:04:26.310
 Months and sales are familiar, so our
 chart passes.
 
 60
-00:04:17.010 --> 00:04:22.690
+00:04:27.010 --> 00:04:32.690
 Consistency and standards: common conventions,
 such as appropriate scales and axes.
 
 61
-00:04:24.050 --> 00:04:28.890
+00:04:34.050 --> 00:04:38.890
 Bars that do not start at zero break the
 convention, so it fails.
 
 62
-00:04:29.560 --> 00:04:31.660
+00:04:39.560 --> 00:04:41.660
 Aesthetic and minimalist design:
 
 63
-00:04:31.720 --> 00:04:35.240
+00:04:41.720 --> 00:04:45.240
 nothing that distracts from the data. It
 passes.
 
 64
-00:04:35.920 --> 00:04:42.300
+00:04:45.920 --> 00:04:52.300
 So, three fixes of ours: start the axis at
 zero, add the unit and the source, and
 
 65
-00:04:42.300 --> 00:04:46.120
+00:04:52.300 --> 00:04:56.120
 write a title that says what is measured
 and what really changed.
 
 66
-00:04:48.080 --> 00:04:50.840
+00:04:58.080 --> 00:05:00.840
 Here is the same chart with the three
 fixes:
 
 67
-00:04:51.640 --> 00:04:56.380
+00:05:01.640 --> 00:05:06.380
 the axis starts at zero, the unit is on
 the axis, and the title says what is
 
 68
-00:04:56.380 --> 00:04:57.620
+00:05:06.380 --> 00:05:07.620
 measured and what changed.
 
 69
-00:04:58.740 --> 00:05:01.900
+00:05:08.740 --> 00:05:11.900
 Sales grew by about seven percent, with
 two small dips.
 
 70
-00:05:02.640 --> 00:05:05.720
+00:05:12.640 --> 00:05:15.720
 A less exciting chart, but a truthful one.
 
 71
-00:05:07.480 --> 00:05:09.800
+00:05:17.480 --> 00:05:19.800
 One last point from Few himself:
 
 72
-00:05:10.840 --> 00:05:16.100
+00:05:20.840 --> 00:05:26.100
 the effectiveness of a visualisation can
 only be fully judged in light of what its
 
 73
-00:05:16.100 --> 00:05:19.560
+00:05:26.100 --> 00:05:29.560
 creator wanted and what its audience
 needs.
 
 74
-00:05:20.270 --> 00:05:25.290
+00:05:30.270 --> 00:05:35.290
 Our advice: use both methods, on your own
 charts and on other people's.
 
 75
-00:05:25.290 --> 00:05:32.050
+00:05:35.290 --> 00:05:42.050
 Few's criteria give you a profile; the heuristic
 review gives you rules and several
 
 76
-00:05:32.050 --> 00:05:37.310
+00:05:42.050 --> 00:05:47.310
 pairs of eyes. So, before you publish, ask
 someone else to review your chart.

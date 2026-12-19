@@ -6,6 +6,15 @@ This is the text of the Learning Agreement of the course, Data Visualization 202
 
 **About this page (not part of the Learning Agreement).** Any change is announced in the Announcements forum. If a level changes, the text of the Learning Agreement prevails over the video.
 
+**What the levels are for.** Before you use AI for a task, find the task in the tables of section 2. The level tells you whether the course suggests that use (Encouraged), allows it (Allowed), or allows it but does not advise it (Restricted). The Conditions column tells you what you must do if you use AI for that task. You declare every use, whatever its level. For a Restricted use, you also explain in the appendix why you chose to use AI.
+
+**What you write, and when.** You do not fill in this page. You write two other documents:
+
+1. **Before you start: your personal statement (Exercise 1, mandatory).** You list the AI tools you plan to use, for which tasks, and their levels. It is a plan. If you do not plan to use generative AI, you say so.
+2. **In your project work: the Generative AI Usage appendix (mandatory).** You declare what you really did with AI, even if you used none.
+
+If this Learning Agreement is updated after the students' comments, the statement you have already written stays valid. Update it only if you want to use AI in a way that the updated text treats differently.
+
 ## 1. What is fixed (the same rules as Data Management, with the differences marked)
 
 These rules come from the Data Management course and apply to Data Visualization as well. If they change in Data Management, they change here too. The rows adapted or added for Data Visualization are marked «DV» in the last column.
