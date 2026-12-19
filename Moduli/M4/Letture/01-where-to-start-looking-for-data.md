@@ -37,6 +37,8 @@ These are the starting points suggested in the course materials, for Italy and f
 
 Data portals of news organizations: the course materials give the example of FiveThirtyEight, which *shares the data behind its articles*: https://data.fivethirtyeight.com/
 
+**Searching portals with an AI assistant.** MCP (Model Context Protocol) is an open-source standard that connects AI applications to external systems, such as files, databases and search tools. [`ckan-mcp-server`](https://github.com/ondata/ckan-mcp-server) uses it to let an AI assistant search open data portals that run on CKAN. [`opensdmx`](https://github.com/ondata/opensdmx) does a similar job for official statistics, but it is a command-line tool: you can use it with or without AI. The Learning Agreement encourages this kind of search, with three checks: the source exists, you can open it, and you know its licence. More on MCP: [official introduction](https://modelcontextprotocol.io/docs/getting-started/intro).
+
 ## Research data
 
 Pill M4.04 also names two places for research data: **Scientific Data**, a journal by Nature (https://www.nature.com/sdata/), and **re3data**, a registry of research data repositories (https://www.re3data.org/).

@@ -1,382 +1,431 @@
 WEBVTT
 
 1
-00:00:04.800 --> 00:00:08.540
+00:00:04.800 --> 00:00:08.480
 The Learning Agreement of this course
 gives a level to each use of AI.
 
 2
-00:00:09.380 --> 00:00:11.160
-There are three. Encouraged:
+00:00:09.420 --> 00:00:14.940
+What are the levels for? They tell you what the
+course suggests, what it allows, and
 
 3
-00:00:11.400 --> 00:00:15.480
-we suggest it. Allowed: you may use it,
-and you declare it.
+00:00:14.940 --> 00:00:17.120
+what it allows but does not advise.
 
 4
-00:00:16.270 --> 00:00:19.030
-Restricted means allowed, but not advised.
+00:00:17.900 --> 00:00:21.090
+The limits are the fixed rules, which you
+saw in the previous pill.
 
 5
-00:00:19.970 --> 00:00:23.875
+00:00:21.600 --> 00:00:24.420
+They hold for every use of AI, whatever
+its level.
+
+6
+00:00:24.960 --> 00:00:27.140
+Inside these limits, there are five
+phases:
+
+7
+00:00:27.960 --> 00:00:31.940
+Find, Clean, Analyze, Visualize, Present.
+
+8
+00:00:33.320 --> 00:00:38.320
+The main table of the Learning Agreement lists
+eighteen tasks, and each task has its
+
+9
+00:00:38.320 --> 00:00:41.860
+level. So, before you ask AI, find your
+task.
+
+10
+00:00:42.700 --> 00:00:44.340
+Then look at what AI does in it.
+
+11
+00:00:44.900 --> 00:00:46.800
+Then check the level and the condition.
+
+12
+00:00:48.760 --> 00:00:53.800
+Now the three levels. For each one, the
+table shows what AI does in the task, and
+
+13
+00:00:53.800 --> 00:00:55.181
+what the level means for you.
+
+14
+00:00:55.510 --> 00:01:00.190
+Encouraged: AI helps you understand or
+check your work. We suggest it.
+
+15
+00:01:00.710 --> 00:01:05.030
+Allowed: AI produces something in your
+place, and you then verify it.
+
+16
+00:01:05.530 --> 00:01:07.670
+You may use it, and you declare it.
+
+17
+00:01:08.120 --> 00:01:14.000
+Restricted: AI decides in your place, or
+produces data and numbers that you cannot
+
+18
+00:01:14.000 --> 00:01:17.280
+check again. This is allowed, but not
+advised.
+
+19
+00:01:18.060 --> 00:01:22.320
 You use it only with the conditions stated, and
 you reflect on it in the appendix.
 
-6
-00:00:24.410 --> 00:00:26.830
-There is no prohibited level:
+20
+00:01:23.190 --> 00:01:24.610
+There is no prohibited level.
 
-7
-00:00:27.310 --> 00:00:30.500
-the limits are the fixed rules, which you
-saw in the previous pill.
-
-8
-00:00:31.270 --> 00:00:36.390
+21
+00:01:25.330 --> 00:01:30.310
 By default, AI is allowed in every phase,
 and every use is declared in the appendix.
 
-9
-00:00:38.490 --> 00:00:42.350
-How do you read the levels? Look at what
-AI does in the task.
+22
+00:01:31.130 --> 00:01:33.368
+Two uses are restricted for a different
+reason.
 
-10
-00:00:43.040 --> 00:00:47.200
-A use is encouraged when AI helps you
-understand or check your work.
+23
+00:01:34.230 --> 00:01:36.850
+One is giving a dataset to an external AI
+service:
 
-11
-00:00:47.770 --> 00:00:52.350
-It is allowed when AI produces something
-in your place, and you then verify it.
+24
+00:01:37.450 --> 00:01:42.370
+this protects the data. The other is using
+the voice or the image of a real person:
 
-12
-00:00:52.850 --> 00:00:57.870
-And it is restricted when AI decides in
-your place, or produces data and numbers
+25
+00:01:42.930 --> 00:01:46.650
+this protects that person. Now the tasks,
+phase by phase.
 
-13
-00:00:57.870 --> 00:00:59.203
-that you cannot check again.
-
-14
-00:00:59.680 --> 00:01:01.420
-Now the tasks, phase by phase:
-
-15
-00:01:02.120 --> 00:01:06.520
-Find, Clean, Analyze, Visualize, Present.
-
-16
-00:01:08.440 --> 00:01:11.220
+26
+00:01:48.530 --> 00:01:50.890
 Start with Find. One use is encouraged:
 
-17
-00:01:11.740 --> 00:01:14.680
+27
+00:01:51.510 --> 00:01:54.470
 searching for data with AI tools connected
 to data portals.
 
-18
-00:01:15.480 --> 00:01:16.813
+28
+00:01:55.350 --> 00:01:56.683
 The note names two examples.
 
-19
-00:01:17.460 --> 00:01:21.580
+29
+00:01:57.070 --> 00:02:01.030
 Check that the source exists, that you can
 open it, and which licence it has.
 
-20
-00:01:22.200 --> 00:01:26.520
+30
+00:02:01.650 --> 00:02:06.350
 One use is allowed: asking AI where to
 look for data, and for background
 
-21
-00:01:26.520 --> 00:01:30.160
+31
+00:02:06.350 --> 00:02:09.370
 information. But AI can invent sources.
 
-22
-00:01:30.980 --> 00:01:32.820
+32
+00:02:09.810 --> 00:02:12.130
 Verify each source before you cite it.
 
-23
-00:01:33.310 --> 00:01:35.310
+33
+00:02:12.600 --> 00:02:15.160
 Two uses are restricted. The first:
 
-24
-00:01:35.830 --> 00:01:39.670
+34
+00:02:15.520 --> 00:02:20.120
 giving a dataset, or part of it, to an
 external AI service.
 
-25
-00:01:40.490 --> 00:01:44.310
+35
+00:02:20.980 --> 00:02:25.100
 This row is restricted for a different
 reason, not for the criterion that you saw
 
-26
-00:01:44.310 --> 00:01:48.030
+36
+00:02:25.100 --> 00:02:29.640
 before: to protect the data, whatever AI
 then does with it.
 
-27
-00:01:48.560 --> 00:01:50.703
+37
+00:02:30.150 --> 00:02:32.293
 Check the licence and the terms of use
 first.
 
-28
-00:01:51.280 --> 00:01:56.180
+38
+00:02:33.070 --> 00:02:38.670
 When you can, share only the schema, a few
 anonymised records or synthetic examples.
 
-29
-00:01:56.900 --> 00:01:59.980
+39
+00:02:39.410 --> 00:02:42.250
 The second: using data generated by AI.
 
-30
-00:02:01.200 --> 00:02:03.390
+40
+00:02:43.030 --> 00:02:45.410
 Never as the main source of your project
 work.
 
-31
-00:02:03.600 --> 00:02:06.940
+41
+00:02:46.050 --> 00:02:50.110
 Declare it, explain how it was produced,
 and how you verified it.
 
-32
-00:02:08.720 --> 00:02:10.660
+42
+00:02:51.900 --> 00:02:54.260
 In Clean, two uses are encouraged.
 
-33
-00:02:11.480 --> 00:02:16.540
+43
+00:02:55.200 --> 00:03:00.840
 The first: asking AI to explain an error,
 or how a tool works. It has no condition.
 
-34
-00:02:17.250 --> 00:02:22.450
+44
+00:03:01.590 --> 00:03:07.570
 The second: documenting your transformations
 with AI, in code comments or in a
 
-35
-00:02:22.450 --> 00:02:28.230
+45
+00:03:07.570 --> 00:03:12.370
 README. Read it again: the documentation
 must describe what you really did.
 
-36
-00:02:28.790 --> 00:02:34.170
+46
+00:03:12.950 --> 00:03:18.750
 One use is allowed: asking AI to suggest
 cleaning steps, formulas or code.
 
-37
-00:02:34.930 --> 00:02:38.070
+47
+00:03:19.710 --> 00:03:22.210
 Check the result on the data, before and
 after.
 
-38
-00:02:38.710 --> 00:02:42.050
+48
+00:03:23.030 --> 00:03:26.470
 And the transformations must be repeatable
 from your repository.
 
-39
-00:02:42.850 --> 00:02:48.730
+49
+00:03:27.390 --> 00:03:33.350
 One use is restricted: letting AI clean,
 reclassify or recode the data directly.
 
-40
-00:02:48.730 --> 00:02:53.270
+50
+00:03:34.370 --> 00:03:38.470
 State the criteria, verify a sample, and
 say how large it is.
 
-41
-00:02:53.610 --> 00:02:55.930
+51
+00:03:38.770 --> 00:03:41.010
 You must be able to say exactly what
 changed.
 
-42
-00:02:57.900 --> 00:03:00.000
+52
+00:03:43.020 --> 00:03:45.160
 In Analyze, one use is encouraged:
 
-43
-00:03:00.780 --> 00:03:05.980
+53
+00:03:45.980 --> 00:03:52.060
 asking AI to propose alternative questions,
 indicators or methods, so that you can
 
-44
-00:03:05.980 --> 00:03:09.260
+54
+00:03:52.060 --> 00:03:55.900
 compare them. The final choice is yours,
 and you justify it.
 
-45
-00:03:09.700 --> 00:03:13.840
+55
+00:03:56.430 --> 00:04:00.990
 One use is allowed: asking AI to write the
 code of your analysis.
 
-46
-00:03:14.680 --> 00:03:16.660
+56
+00:04:01.930 --> 00:04:03.850
 You must be able to explain every step.
 
-47
-00:03:17.180 --> 00:03:19.780
+57
+00:04:04.370 --> 00:04:06.810
 Two uses are restricted. The first:
 
-48
-00:03:20.000 --> 00:03:21.980
+58
+00:04:07.170 --> 00:04:09.510
 using numbers computed by AI.
 
-49
-00:03:22.760 --> 00:03:25.640
+59
+00:04:10.370 --> 00:04:13.810
 Recompute them yourself, in a spreadsheet
 or with code:
 
-50
-00:03:26.420 --> 00:03:29.000
+60
+00:04:14.650 --> 00:04:17.390
 a number that you cannot reproduce is not
 a result.
 
-51
-00:03:29.670 --> 00:03:32.330
+61
+00:04:18.030 --> 00:04:21.330
 The second: letting AI interpret your
 results.
 
-52
-00:03:32.950 --> 00:03:36.930
+62
+00:04:22.090 --> 00:04:26.050
 You must be able to explain and defend
 every conclusion with your own data.
 
-53
-00:03:38.800 --> 00:03:41.020
+63
+00:04:27.900 --> 00:04:30.560
 In Visualize, two uses are encouraged.
 
-54
-00:03:41.880 --> 00:03:46.520
+64
+00:04:31.480 --> 00:04:36.520
 The first: asking AI to propose alternative
 chart types, so that you can compare
 
-55
-00:03:46.520 --> 00:03:50.100
+65
+00:04:36.520 --> 00:04:40.840
 them. Again, the final choice is yours,
 and you justify it.
 
-56
-00:03:50.540 --> 00:03:53.620
+66
+00:04:41.380 --> 00:04:45.080
 The second: asking AI to critique your
 finished charts.
 
-57
-00:03:54.420 --> 00:03:57.940
+67
+00:04:45.960 --> 00:04:49.960
 But the confirmation of an AI is not, by
 itself, a verification.
 
-58
-00:03:58.790 --> 00:04:03.450
+68
+00:04:50.930 --> 00:04:55.710
 One use is allowed: asking AI to write
 chart code, or to help with the layout.
 
-59
-00:04:03.970 --> 00:04:05.970
+69
+00:04:56.390 --> 00:04:58.470
 Check that the chart shows the right data.
 
-60
-00:04:06.610 --> 00:04:08.330
+70
+00:04:59.250 --> 00:05:01.350
 In this phase, no use is restricted.
 
-61
-00:04:10.270 --> 00:04:12.450
+71
+00:05:03.420 --> 00:05:05.420
 In Present, one use is encouraged:
 
-62
-00:04:13.070 --> 00:04:16.451
+72
+00:05:06.400 --> 00:05:09.781
 correcting the grammar of a text that you
 wrote, and making it clearer.
 
-63
-00:04:16.910 --> 00:04:18.110
+73
+00:05:10.120 --> 00:05:11.700
 The content stays yours.
 
-64
-00:04:18.810 --> 00:04:20.890
+74
+00:05:12.430 --> 00:05:14.450
 Two uses are allowed. The first:
 
-65
-00:04:21.050 --> 00:04:23.990
+75
+00:05:14.750 --> 00:05:17.730
 asking AI to write or structure your
 texts.
 
-66
-00:04:24.690 --> 00:04:26.810
+76
+00:05:18.790 --> 00:05:21.030
 Read it again and verify every claim:
 
-67
-00:04:27.350 --> 00:04:28.636
+77
+00:05:21.530 --> 00:05:22.816
 you answer for the content.
 
-68
-00:04:29.130 --> 00:04:32.170
+78
+00:05:23.670 --> 00:05:26.910
 The second: using images generated by AI.
 
-69
-00:04:33.090 --> 00:04:36.330
+79
+00:05:27.850 --> 00:05:31.250
 State on the slide that the image is
 generated, and with which tool.
 
-70
-00:04:36.990 --> 00:04:38.750
+80
+00:05:31.950 --> 00:05:33.890
 Here too, no use is restricted.
 
-71
-00:04:40.720 --> 00:04:46.920
+81
+00:05:35.910 --> 00:05:40.510
 Now an invented example. You have made a
 chart for your project work, and you think
 
-72
-00:04:46.920 --> 00:04:48.820
+82
+00:05:40.510 --> 00:05:42.110
 of three requests to AI.
 
-73
-00:04:49.560 --> 00:04:53.560
+83
+00:05:42.800 --> 00:05:45.660
 First, you ask AI to critique your
 finished chart.
 
-74
-00:04:54.240 --> 00:04:56.980
+84
+00:05:46.500 --> 00:05:48.833
 AI helps you check your work: this is
 encouraged.
 
-75
-00:04:57.810 --> 00:05:01.350
+85
+00:05:49.600 --> 00:05:52.840
 Second, you ask AI to write the chart
 code.
 
-76
-00:05:02.210 --> 00:05:06.950
+86
+00:05:53.600 --> 00:05:57.800
 AI produces something in your place, and
 you then verify it: this is allowed.
 
-77
-00:05:07.630 --> 00:05:12.390
+87
+00:05:58.490 --> 00:06:01.810
 Third, you let AI interpret the results
 that your chart shows.
 
-78
-00:05:13.370 --> 00:05:16.770
+88
+00:06:02.790 --> 00:06:05.970
 Now AI decides in your place what your
 results mean:
 
-79
-00:05:17.390 --> 00:05:23.170
+89
+00:06:06.690 --> 00:06:11.910
 this is restricted. You must be able to
 explain and defend every conclusion with
 
-80
-00:05:23.170 --> 00:05:24.170
+90
+00:06:11.910 --> 00:06:12.910
 your own data.
 
-81
-00:05:24.690 --> 00:05:30.330
+91
+00:06:13.100 --> 00:06:18.520
 One chart, three levels. So before you
 ask, look at what AI does in the task:
 
-82
-00:05:31.190 --> 00:05:34.730
+92
+00:06:19.360 --> 00:06:22.500
 then check the level and the condition in
 the Learning Agreement.

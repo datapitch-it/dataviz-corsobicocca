@@ -278,87 +278,87 @@ Pause the video and classify each one:
 nominal, ordinal, interval or ratio.
 
 61
-00:04:04.130 --> 00:04:07.630
+00:04:14.130 --> 00:04:17.630
 Transport mode is nominal: categories
 without order.
 
 62
-00:04:08.250 --> 00:04:12.750
+00:04:18.250 --> 00:04:22.750
 So is the locker number. The course materials
 note that nominal categories can be
 
 63
-00:04:12.750 --> 00:04:16.210
+00:04:22.750 --> 00:04:26.210
 represented by numbers, but here the
 numbers are only labels.
 
 64
-00:04:16.880 --> 00:04:18.360
+00:04:26.880 --> 00:04:28.360
 The lecture rating is ordinal.
 
 65
-00:04:18.820 --> 00:04:23.280
+00:04:28.820 --> 00:04:33.280
 To tell ordinal from interval, the same materials
 say to look for fixed measurement
 
 66
-00:04:23.280 --> 00:04:26.200
+00:04:33.280 --> 00:04:36.200
 units, with known and consistent
 intervals.
 
 67
-00:04:26.820 --> 00:04:29.740
+00:04:36.820 --> 00:04:39.740
 Between neutral and agree there is no
 fixed unit.
 
 68
-00:04:30.380 --> 00:04:33.880
+00:04:40.380 --> 00:04:43.880
 Temperature in degrees has a fixed unit
 but no true zero:
 
 69
-00:04:34.500 --> 00:04:38.540
+00:04:44.500 --> 00:04:48.540
 interval. Commute time has a true zero,
 the absence of the variable:
 
 70
-00:04:39.020 --> 00:04:43.200
+00:04:49.020 --> 00:04:53.200
 ratio. A count, like lectures attended,
 has a true zero too:
 
 71
-00:04:43.680 --> 00:04:46.080
+00:04:53.680 --> 00:04:56.080
 we treat it as ratio, even if it is
 discrete.
 
 72
-00:04:48.140 --> 00:04:51.340
+00:04:58.140 --> 00:05:01.340
 To classify a variable, ask three
 questions in order.
 
 73
-00:04:52.080 --> 00:04:54.260
+00:05:02.080 --> 00:05:04.260
 Is there an order? If not, it is nominal.
 
 74
-00:04:55.100 --> 00:04:56.940
+00:05:05.100 --> 00:05:06.940
 Is there a fixed unit of measurement?
 
 75
-00:04:57.740 --> 00:04:59.960
+00:05:07.740 --> 00:05:09.960
 If not, it is ordinal.
 
 76
-00:05:00.540 --> 00:05:03.260
+00:05:10.540 --> 00:05:13.260
 Does zero mean the absence of the
 variable?
 
 77
-00:05:04.260 --> 00:05:08.360
+00:05:14.260 --> 00:05:18.360
 If not, it is interval. If it does, it is
 ratio.
 
 78
-00:05:09.660 --> 00:05:12.540
+00:05:19.660 --> 00:05:22.540
 In the next pill, you will see the anatomy
 of a graphic.

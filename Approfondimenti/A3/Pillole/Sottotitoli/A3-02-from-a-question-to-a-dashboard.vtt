@@ -1,0 +1,320 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:10.300
+Let's design a dashboard. The ideas come
+from texts by Stephen Few, and by Benjamin
+
+2
+00:00:10.300 --> 00:00:14.000
+Bach and his colleagues. The example is
+invented:
+
+3
+00:00:14.460 --> 00:00:17.160
+the street repair office of an imaginary
+town.
+
+4
+00:00:17.770 --> 00:00:21.930
+Our reader is the head of the office, who
+looks at the page every month.
+
+5
+00:00:22.530 --> 00:00:25.850
+The question is: are we repairing the
+streets on time?
+
+6
+00:00:26.380 --> 00:00:30.080
+Our advice: choose one main number that
+answers the question.
+
+7
+00:00:31.080 --> 00:00:33.509
+Everything else on the page is there to
+support it.
+
+8
+00:00:34.950 --> 00:00:41.070
+Which number? «In June we made 144 repairs
+on time.» It is a clear number, but
+
+9
+00:00:41.070 --> 00:00:45.230
+compared to what? Is it good or bad? You
+cannot tell.
+
+10
+00:00:45.790 --> 00:00:51.110
+Now read this: 72 percent of the problems
+that residents reported were repaired
+
+11
+00:00:51.110 --> 00:00:54.590
+within 10 days. The target is 85.
+
+12
+00:00:54.590 --> 00:00:57.630
+The month is June, and in May it was 79.
+
+13
+00:00:58.520 --> 00:01:00.282
+Now the head of the office can judge:
+
+14
+00:01:00.700 --> 00:01:03.200
+we are below the target, and going down.
+
+15
+00:01:04.220 --> 00:01:08.540
+So give your main number a value, a target
+and a period.
+
+16
+00:01:10.460 --> 00:01:12.222
+Next to the number, show its history.
+
+17
+00:01:12.880 --> 00:01:14.737
+A line chart answers the next question:
+
+18
+00:01:15.280 --> 00:01:18.100
+is June an exception, or is it part of a
+trend?
+
+19
+00:01:18.750 --> 00:01:24.130
+It is a trend. The share was 91 percent in
+January, and it has been below the target
+
+20
+00:01:24.130 --> 00:01:30.170
+of 85 since April. June, with 72 percent,
+is the lowest month.
+
+21
+00:01:32.030 --> 00:01:33.870
+Then show where the problem is.
+
+22
+00:01:33.870 --> 00:01:36.310
+Old Town and Station are above the target.
+
+23
+00:01:37.210 --> 00:01:38.810
+Riverside is a little below it.
+
+24
+00:01:38.810 --> 00:01:45.630
+Harbour is far behind: 40 repairs on time
+out of 80 problems, only half.
+
+25
+00:01:46.330 --> 00:01:48.282
+Now the reader knows where to look first.
+
+26
+00:01:49.010 --> 00:01:52.350
+The chart does not say why Harbour is
+slow:
+
+27
+00:01:52.350 --> 00:01:54.445
+that needs more work, outside the
+dashboard.
+
+28
+00:01:56.290 --> 00:01:58.290
+Now put the pieces on one page.
+
+29
+00:01:59.250 --> 00:02:01.570
+Here is a first version. What do you see
+first?
+
+30
+00:02:02.270 --> 00:02:06.010
+The logo, at the top left, and six menus
+next to it.
+
+31
+00:02:06.530 --> 00:02:11.550
+The top left is the most prominent position on
+the page, and here it says nothing
+
+32
+00:02:11.550 --> 00:02:16.790
+about the streets. The main number is small, in
+the last corner that readers reach.
+
+33
+00:02:17.520 --> 00:02:19.663
+And the pie chart shows the types of
+problem.
+
+34
+00:02:20.320 --> 00:02:24.500
+It may be interesting, but it does not
+answer our question: are we on time?
+
+35
+00:02:26.310 --> 00:02:31.190
+Let's put it in order. The logo goes to
+the bottom, and the main number to the top
+
+36
+00:02:31.190 --> 00:02:33.330
+left, where most of our readers start.
+
+37
+00:02:34.110 --> 00:02:37.210
+Above it, a title that says what the page
+is for.
+
+38
+00:02:37.800 --> 00:02:42.740
+The pie chart goes away. The trend sits next to
+the number, because they answer the
+
+39
+00:02:42.740 --> 00:02:47.360
+same question. The districts come below,
+for readers who want to know where.
+
+40
+00:02:47.960 --> 00:02:53.260
+At the bottom, our advice is to add the
+source of the data, and the date when the
+
+41
+00:02:53.260 --> 00:02:58.640
+numbers were last changed. Without a date,
+your reader cannot know if the page is
+
+42
+00:02:58.640 --> 00:03:02.100
+old. When everything stands out, nothing
+stands out.
+
+43
+00:03:02.660 --> 00:03:08.460
+So keep one strong element, the main number, and
+let the others be quieter, as in
+
+44
+00:03:08.460 --> 00:03:09.460
+module 7.
+
+45
+00:03:10.880 --> 00:03:14.500
+Now the filters. Our first page had six
+menus.
+
+46
+00:03:15.220 --> 00:03:17.160
+But a filter also hides data:
+
+47
+00:03:17.540 --> 00:03:20.740
+choose one district from a menu, and the
+other three disappear.
+
+48
+00:03:21.470 --> 00:03:25.250
+If your reader has to compare the
+districts, do not put them behind a menu.
+
+49
+00:03:25.670 --> 00:03:28.150
+Show all four together, as our page does.
+
+50
+00:03:28.730 --> 00:03:33.250
+Our advice: keep a filter only if it
+answers a real question of your reader.
+
+51
+00:03:33.990 --> 00:03:37.470
+Here, the month: was Harbour already
+behind in May?
+
+52
+00:03:38.290 --> 00:03:39.730
+The other five menus can go.
+
+53
+00:03:40.350 --> 00:03:43.010
+And the main number is there before any
+click.
+
+54
+00:03:44.910 --> 00:03:46.958
+Before you share the page, run five
+checks.
+
+55
+00:03:47.830 --> 00:03:51.690
+Does it fit on one screen, so that readers
+can compare without scrolling?
+
+56
+00:03:52.610 --> 00:03:54.350
+Is there more detail than they need?
+
+57
+00:03:54.990 --> 00:03:57.630
+72 percent is enough, without decimals.
+
+58
+00:03:58.240 --> 00:04:00.520
+The next two come from module 8.
+
+59
+00:04:00.520 --> 00:04:05.140
+Some readers cannot tell red from green,
+so add words, such as «below target».
+
+60
+00:04:05.840 --> 00:04:10.440
+And check the contrast: at least 4.5 to 1
+for normal text.
+
+61
+00:04:11.160 --> 00:04:16.080
+Last, the story. A dashboard also needs a
+headline and some context:
+
+62
+00:04:16.820 --> 00:04:19.880
+the reader must understand what the page
+is about without you.
+
+63
+00:04:21.610 --> 00:04:24.710
+To sum up: start from one reader and one
+question.
+
+64
+00:04:25.530 --> 00:04:27.006
+Give the main number a context.
+
+65
+00:04:27.710 --> 00:04:31.250
+And put it where your readers start, for
+most of them at the top left.
+
+66
+00:04:31.890 --> 00:04:37.170
+To read more: two texts by Stephen Few, on
+what a dashboard is and on common
+
+67
+00:04:37.170 --> 00:04:43.930
+mistakes, and a study by Benjamin Bach and
+colleagues, who reviewed 144 dashboards.
+
+68
+00:04:44.530 --> 00:04:46.061
+The links are on our course page.

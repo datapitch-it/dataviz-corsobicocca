@@ -1,327 +1,331 @@
 WEBVTT
 
 1
-00:00:04.800 --> 00:00:07.960
+00:00:04.800 --> 00:00:07.580
 Many think of data visualisation as
 something modern.
 
 2
-00:00:08.840 --> 00:00:13.520
+00:00:08.400 --> 00:00:12.580
 In the course materials, data has been visually
 recorded since writing was invented.
 
 3
-00:00:14.440 --> 00:00:16.380
+00:00:13.540 --> 00:00:15.480
 It started as markings on the wall.
 
 4
-00:00:17.240 --> 00:00:21.180
+00:00:16.300 --> 00:00:19.800
 As data became more complex, people needed
 more than raw counts:
 
 5
-00:00:21.680 --> 00:00:26.400
+00:00:20.140 --> 00:00:24.820
 maps, to know where to find food, and
 almanacs, to know when to plant crops.
 
 6
-00:00:27.170 --> 00:00:30.270
+00:00:25.610 --> 00:00:28.210
 The course materials tell this history as
 a timeline.
 
 7
-00:00:31.290 --> 00:00:35.970
+00:00:29.270 --> 00:00:33.650
 In this pill you will walk through it, and
 then use it to place a chart in history.
 
 8
-00:00:38.350 --> 00:00:43.070
+00:00:35.620 --> 00:00:40.740
 The timeline starts in 15,000 BC, with the
 Lascaux Cave paintings:
 
 9
-00:00:43.530 --> 00:00:46.210
+00:00:41.140 --> 00:00:43.600
 one of the earliest depictions of a star
 map.
 
 10
-00:00:47.030 --> 00:00:54.130
+00:00:44.400 --> 00:00:50.700
 Then, in 1150 BC, the Turin Papyrus Map,
 which the course materials call the oldest
 
 11
-00:00:54.130 --> 00:00:56.640
+00:00:50.700 --> 00:00:53.070
 documented data visualisation.
 
 12
-00:00:56.990 --> 00:01:01.350
+00:00:53.420 --> 00:00:57.760
 In the 10th century, they place the oldest
 known graphical representation of
 
 13
-00:01:01.350 --> 00:01:06.490
+00:00:57.760 --> 00:01:03.080
 changing values: the inclination of
 planetary orbits as a function of time.
 
 14
-00:01:07.290 --> 00:01:12.950
+00:01:03.740 --> 00:01:09.700
 In 1375, the Catalan Atlas, one of the most
 important maps of the medieval period.
 
 15
-00:01:13.640 --> 00:01:19.940
-In 1626, Christopher Scheiner shows the movement
-of sunspots over time, with an idea
+00:01:10.370 --> 00:01:15.490
+In 1612, Christopher Scheiner publishes
+his observations of sunspots.
 
 16
-00:01:19.940 --> 00:01:23.780
-that Edward Tufte would later promote:
-small multiples.
+00:01:16.190 --> 00:01:20.690
+In the course materials, his picture
+introduces an idea that Edward Tufte would
 
 17
-00:01:24.740 --> 00:01:31.160
+00:01:20.690 --> 00:01:22.930
+later promote: small multiples.
+
+18
+00:01:23.540 --> 00:01:29.460
 And in 1644, the astronomer Michael Florent van
 Langren produces what is believed to
 
-18
-00:01:31.160 --> 00:01:35.180
+19
+00:01:29.460 --> 00:01:32.900
 be the first visual representation of
 statistical data.
 
-19
-00:01:36.970 --> 00:01:43.750
+20
+00:01:34.760 --> 00:01:41.120
 In 1701, Halley's map uses isolines to show
 contours of equal value on a coordinate
 
-20
-00:01:43.750 --> 00:01:48.010
+21
+00:01:41.120 --> 00:01:45.760
 grid: in the course materials, one of the
 first thematic cartographies.
 
-21
-00:01:48.750 --> 00:01:55.630
+22
+00:01:46.490 --> 00:01:52.970
 In 1769, Joseph Priestley visualises the
 history of civilisation and empires over
 
-22
-00:01:55.630 --> 00:02:03.510
+23
+00:01:52.970 --> 00:02:00.770
 3000 years. In 1779, Johann Heinrich Lambert
 shows the periodic variation of soil
 
-23
-00:02:03.510 --> 00:02:04.770
+24
+00:02:00.770 --> 00:02:02.330
 temperature with depth.
 
-24
-00:02:05.320 --> 00:02:08.140
+25
+00:02:02.980 --> 00:02:05.660
 Then the Scottish economist William
 Playfair.
 
-25
-00:02:08.820 --> 00:02:14.500
+26
+00:02:06.500 --> 00:02:12.140
 In 1786, the course materials say, he was
 the first to use graduated and labelled
 
-26
-00:02:14.500 --> 00:02:20.360
+27
+00:02:12.140 --> 00:02:17.940
 axes, grid lines, titles, annotations, and
 colour to highlight differences.
 
-27
-00:02:21.640 --> 00:02:26.740
+28
+00:02:18.880 --> 00:02:23.960
 And in 1801, they add, Playfair was also
 the first to create the pie chart.
 
-28
-00:02:28.590 --> 00:02:30.170
+29
+00:02:25.810 --> 00:02:27.370
 This is not Playfair's chart:
 
-29
-00:02:30.770 --> 00:02:34.270
+30
+00:02:27.910 --> 00:02:31.250
 it is a reconstruction in his style, with
 invented data.
 
-30
-00:02:34.270 --> 00:02:40.090
+31
+00:02:31.910 --> 00:02:36.710
 The exports of an imaginary country, from
 1700 to 1780.
 
-31
-00:02:40.710 --> 00:02:45.530
+32
+00:02:37.270 --> 00:02:41.850
 Look at the elements that, in the course
 materials, Playfair used first:
 
-32
-00:02:46.390 --> 00:02:53.310
+33
+00:02:42.730 --> 00:02:49.130
 an axis with graduated and labelled values, grid
 lines, a title, and an annotation
 
-33
-00:02:53.310 --> 00:02:57.260
+34
+00:02:49.130 --> 00:02:52.570
 on a value. These elements may look
 obvious today.
 
-34
-00:02:58.740 --> 00:03:04.460
+35
+00:02:53.410 --> 00:02:58.950
 In the same materials, they have a date,
 1786, and a name, William Playfair.
 
-35
-00:03:06.260 --> 00:03:13.380
+36
+00:03:00.750 --> 00:03:06.230
 In 1855, John Snow's map shows the
 location of deaths from cholera in central
 
-36
-00:03:13.380 --> 00:03:20.340
+37
+00:03:06.230 --> 00:03:12.310
 London. In 1858, Florence Nightingale's
 rose chart shows the deaths in the British
 
-37
-00:03:20.340 --> 00:03:22.320
+38
+00:03:12.310 --> 00:03:13.870
 Army during the Crimean War.
 
-38
-00:03:22.890 --> 00:03:30.170
+39
+00:03:14.440 --> 00:03:20.460
 In 1869, Charles Minard's chart shows the
 diminishing number of men in Napoleon's
 
-39
-00:03:30.170 --> 00:03:35.690
+40
+00:03:20.460 --> 00:03:24.820
 1812 Russian campaign. In 1914, Willard C.
 
-40
-00:03:35.970 --> 00:03:40.610
+41
+00:03:24.960 --> 00:03:29.240
 Brinton publishes a heatmap in Graphic
 Methods for Presenting Facts.
 
-41
-00:03:41.390 --> 00:03:47.630
-In 1924, Otto Neurath develops Isotype, a
-method to communicate statistical
-
 42
-00:03:47.630 --> 00:03:51.090
-information to the public in a pictorial
-way.
+00:03:30.030 --> 00:03:36.730
+From 1925, in Vienna, Otto Neurath develops a
+method, later called Isotype, to
 
 43
-00:03:51.910 --> 00:03:59.730
+00:03:36.730 --> 00:03:41.110
+communicate statistical information to the
+public in a pictorial way.
+
+44
+00:03:41.870 --> 00:03:49.170
 In 1969, J. W. Tukey shapes the field of data
 analysis, and introduces the box plot.
 
-44
-00:04:00.340 --> 00:04:03.860
+45
+00:03:49.770 --> 00:03:52.930
 Notice, in our reading, the two uses of
 the previous pill:
 
-45
-00:04:03.860 --> 00:04:08.340
+46
+00:03:52.930 --> 00:03:57.530
 Neurath communicates to the public, Tukey
 analyses data.
 
-46
-00:04:10.200 --> 00:04:13.140
+47
+00:03:59.400 --> 00:04:01.448
 Now place a chart in this history
 yourself.
 
-47
-00:04:14.100 --> 00:04:15.860
+48
+00:04:02.240 --> 00:04:04.080
 Here is a chart with invented data:
 
-48
-00:04:16.580 --> 00:04:21.320
+49
+00:04:04.740 --> 00:04:10.240
 the land of four imaginary regions, North,
 South, East and West.
 
-49
-00:04:21.950 --> 00:04:24.890
+50
+00:04:10.900 --> 00:04:13.900
 It is a pie chart: the parts of a whole.
 
-50
-00:04:26.030 --> 00:04:28.220
+51
+00:04:13.900 --> 00:04:16.090
 Which entry of the timeline does it come
 from?
 
-51
-00:04:28.790 --> 00:04:31.130
-Pause the video and look back at the
-tables.
-
 52
-00:04:31.820 --> 00:04:37.700
+00:04:16.420 --> 00:04:18.610
+Pause the video and look back at the
+timeline.
+
+53
+00:04:29.210 --> 00:04:34.610
 The course materials place the first pie
 chart in 1801, with William Playfair:
 
-53
-00:04:38.300 --> 00:04:41.380
+54
+00:04:35.210 --> 00:04:38.090
 it showed the land holdings of various
 nations and empires.
 
-54
-00:04:43.500 --> 00:04:45.920
+55
+00:04:40.110 --> 00:04:42.690
 A second one, again with invented data:
 
-55
-00:04:46.520 --> 00:04:52.320
+56
+00:04:43.230 --> 00:04:49.310
 the exam grades of three imaginary classes,
 each drawn as a box with two lines.
 
-56
-00:04:53.010 --> 00:04:57.110
+57
+00:04:50.020 --> 00:04:54.300
 It is a box plot: you will learn to read
 it in a later pill on chart types.
 
-57
-00:04:58.090 --> 00:05:00.280
+58
+00:04:55.200 --> 00:04:57.390
 Which entry of the timeline does it come
 from?
 
-58
-00:05:00.520 --> 00:05:03.640
+59
+00:04:57.890 --> 00:05:00.330
 The course materials place it in 1969:
 
-59
-00:05:04.760 --> 00:05:09.500
+60
+00:05:00.330 --> 00:05:05.410
 J. W. Tukey shaped the field of data
 analysis with graphical innovations,
 
-60
-00:05:09.500 --> 00:05:11.740
+61
+00:05:05.410 --> 00:05:07.570
 introducing the box plot.
 
-61
-00:05:13.590 --> 00:05:16.161
+62
+00:05:09.440 --> 00:05:12.011
 So, to place a chart in the history of the
 discipline:
 
-62
-00:05:16.990 --> 00:05:23.000
+63
+00:05:12.960 --> 00:05:19.410
 first, name its form. Is it a pie chart, a
 box plot, a map, a heatmap?
 
-63
-00:05:23.350 --> 00:05:25.990
+64
+00:05:19.760 --> 00:05:22.440
 Second, find the entry in the timeline.
 
-64
-00:05:27.370 --> 00:05:29.430
+65
+00:05:23.740 --> 00:05:25.740
 Third, say it with its source:
 
-65
-00:05:30.210 --> 00:05:35.130
-these dates and firsts are statements of
+66
+00:05:26.740 --> 00:05:31.540
+most of these dates and firsts are statements of
 the course materials, so you say:
 
-66
-00:05:35.570 --> 00:05:38.590
+67
+00:05:31.960 --> 00:05:34.700
 the course materials place it in that
 year.
 
-67
-00:05:39.190 --> 00:05:42.870
+68
+00:05:35.320 --> 00:05:39.400
 In the next pill you move from history to
 the start of every chart:
 
-68
-00:05:43.410 --> 00:05:45.110
+69
+00:05:39.820 --> 00:05:41.840
 hypotheses and variables.

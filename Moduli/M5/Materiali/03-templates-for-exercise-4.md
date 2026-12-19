@@ -24,7 +24,7 @@ Keep the original file untouched, and a copy of the dataset before each irrevers
 
 ## 3. Limits of your data
 
-Write down potential biases, inaccuracies, changes of method and what is missing (pills M5.07 and M5.08).
+Write down potential biases, inaccuracies, changes of method and what is missing (pills M5.07 and M5.08). If you filled missing values with estimates, say how many, in which column and with which method.
 
 -
 -
