@@ -7,7 +7,12 @@
 <style>
   * { box-sizing: border-box; }
   html, body { height: 100%; margin: 0; }
-  body { font: 14px/1.45 system-ui, sans-serif; color: #1f2328; display: grid; grid-template-columns: var(--left, 28%) 6px 1fr; }
+  body { font: 14px/1.45 system-ui, sans-serif; color: #1f2328; display: grid; --lw: var(--left, 28%); --sp: 6px; --rw: 320px; grid-template-columns: var(--lw) var(--sp) minmax(0, 1fr) var(--rw); }
+  body.noL { --lw: 42px; --sp: 1px; } body.noR { --rw: 42px; } body.noL #split { pointer-events: none; }
+  body.noL #left > :not(.tg), body.noR #form > :not(.tg) { display: none; }
+  body.noL #left, body.noR #form { padding-left: 6px; padding-right: 6px; }
+  button.tg { padding: 5px 6px; line-height: 0; color: #57606a; } button.tg:hover { background: #eaeef2; }
+  #tg-l { float: right; margin-left: 8px; } #tg-r { justify-self: end; } body.noL #tg-l { float: none; margin: 0; }
   #split { cursor: col-resize; background: #d0d7de; } #split:hover, #split.drag { background: #0969da; }
   body.dragging, body.dragging * { user-select: none; } body.dragging iframe, body.dragging video { pointer-events: none; }
   #left { overflow: auto; padding: 12px 14px; min-width: 0; }
@@ -30,11 +35,12 @@
   #preview video { background: #000; }
   #preview .md { width: 100%; height: 100%; overflow: auto; background: #fff; padding: 16px 22px; }
   #preview .empty { color: #8b949e; }
-  #form { flex: 0 0 auto; border-top: 1px solid #d0d7de; padding: 10px 12px; display: grid; gap: 6px; background: #f6f8fa; }
-  #form .row { display: flex; gap: 6px; }
+  #form { border-left: 1px solid #d0d7de; padding: 12px; display: flex; flex-direction: column; align-items: stretch; gap: 8px; background: #f6f8fa; height: 100vh; overflow: auto; min-width: 0; }
+  #form .tg { align-self: flex-end; }
+  #form .row { display: flex; flex-wrap: wrap; gap: 6px; }
   #form input, #form select, #form textarea { font: inherit; padding: 5px 8px; border: 1px solid #d0d7de; border-radius: 6px; background: #fff; }
-  #title { flex: 1; } #time { width: 110px; }
-  #text { width: 100%; height: 110px; resize: vertical; }
+  #title { flex: 1 1 100%; min-width: 0; } #time { flex: 1; min-width: 0; } #kind { flex: 1 1 100%; min-width: 0; }
+  #text { width: 100%; flex: 1 1 auto; min-height: 120px; max-height: 50vh; resize: vertical; }
   button { font: inherit; padding: 5px 12px; border-radius: 6px; border: 1px solid #d0d7de; background: #fff; cursor: pointer; }
   #publish { background: #1f883d; color: #fff; border-color: #1f883d; font-weight: 600; }
   #publish:disabled { opacity: .5; cursor: default; }
@@ -44,6 +50,7 @@
 </head>
 <body>
 <div id="left">
+  <button class="tg" id="tg-l" type="button" aria-expanded="true" aria-label="Chiudi l'elenco dei contenuti" title="Chiudi l'elenco dei contenuti" data-w="l'elenco dei contenuti"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="11" rx="2"/><line x1="6" y1="2.5" x2="6" y2="13.5"/></svg></button>
   <h1>Data Visualization 2026-27 · contenuti per gli studenti</h1>
   <input id="filter" placeholder="Filtra (es. M3, licence, slides)">
   <div id="tree"></div>
@@ -51,7 +58,9 @@
 <div id="split" title="Trascina per cambiare le larghezze; doppio clic: posizione iniziale"></div>
 <div id="right">
   <div id="preview"><span class="empty">Scegli un elemento a sinistra.</span></div>
-  <div id="form">
+</div>
+<div id="form">
+    <button class="tg" id="tg-r" type="button" aria-expanded="true" aria-label="Chiudi i commenti" title="Chiudi i commenti" data-w="i commenti"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="11" rx="2"/><line x1="10" y1="2.5" x2="10" y2="13.5"/></svg></button>
     <div class="row">
       <input id="title" placeholder="Titolo dell'issue" disabled>
       <input id="time" placeholder="mm:ss o pagina" disabled>
@@ -67,7 +76,6 @@
       <button id="publish" style="margin-left:auto" disabled>Pubblica issue</button>
     </div>
   </div>
-</div>
 <script>
 // Versione statica (docente, 2026-12-04): nessun server. Dati in viewer-data.js (window.DV), generato da
 // produzione/tools/repo_test.py. I file si aprono con percorsi relativi, anche da file://.
@@ -82,13 +90,19 @@ const store = {
 const fileUrl = p => p.split("/").map(encodeURIComponent).join("/");
 const fmt = s => { s = Math.floor(s); return String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); };
 
+// Barre laterali richiudibili (docente, 2026-12-20): all'apertura della pagina sono sempre aperte tutte e due.
+[["#tg-l", "noL"], ["#tg-r", "noR"]].forEach(([b, c]) => $(b).onclick = () => {
+  const off = document.body.classList.toggle(c), t = (off ? "Apri " : "Chiudi ") + $(b).dataset.w;
+  $(b).title = t; $(b).setAttribute("aria-label", t); $(b).setAttribute("aria-expanded", String(!off));
+});
+
 // divisore trascinabile
 (() => {
   const sp = $("#split"), root = document.documentElement;
   const w = store.get("split"); if (w) root.style.setProperty("--left", w + "px");
   sp.onmousedown = e => {
     e.preventDefault(); sp.classList.add("drag"); document.body.classList.add("dragging");
-    const mv = ev => { const x = Math.min(Math.max(ev.clientX, 200), window.innerWidth - 300); root.style.setProperty("--left", x + "px"); store.set("split", x); };
+    const mv = ev => { const x = Math.min(Math.max(ev.clientX, 200), Math.max(200, window.innerWidth - $("#form").offsetWidth - 300)); root.style.setProperty("--left", x + "px"); store.set("split", x); };
     const up = () => { sp.classList.remove("drag"); document.body.classList.remove("dragging"); removeEventListener("mousemove", mv); removeEventListener("mouseup", up); };
     addEventListener("mousemove", mv); addEventListener("mouseup", up);
   };
