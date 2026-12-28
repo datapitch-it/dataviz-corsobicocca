@@ -2,7 +2,7 @@
 
 These are questions that students have asked about the course, with the answer of the instructor. Each answer points to the rule it comes from: if the FAQ and the course rules ever differ, the course rules apply. If you have a question that is not here, write to the instructor (andrea.mauro@unimib.it).
 
-Last update: 18 December 2026.
+Last update: 28 December 2026.
 
 ## 1. Using AI
 
@@ -48,7 +48,7 @@ Yes. Your draft already has all the sections of the course template, with their 
 The points below are the ones the course rules and the template check most often. Most of them are also in the checklist at the end of the template («Before you export your PDF»).
 
 1. Send your draft early: the feedback comes within seven days, and the deadline for your project work is the date of the exam session.
-2. Check that the link to your repository opens, from a browser where you are not logged in.
+2. Check that the link to your repository opens, from a browser where you are not logged in. If your repository is private, invite [@nelsonmau](https://github.com/nelsonmau) on GitHub: in this case the link does not open without a login.
 3. For each source, state its licence and give the link to the terms of use you checked.
 4. Choose a Creative Commons licence for your work that is compatible with the licence of your data.
 5. Do the mandatory exercises and link the evidence of each one from the Exercises section.
