@@ -36,6 +36,20 @@ Yes. Each row of the Generative AI Usage appendix links to the full conversation
 You write a plan at the start: your personal statement (Exercise 1, mandatory). It lists the AI tools you plan to use and for which tasks, with the level that the Learning Agreement gives to each task. What you really do with AI, you declare in the Generative AI Usage appendix of your project work. If the Learning Agreement is updated after the students' comments, the statement you have already written stays valid: update it only if you want to use AI in a way that the updated text treats differently.
 
 
+### 1.5 Does using AI lower my grade?
+
+No. Nothing in this course says that using AI lowers your grade, and the instructor does not intend to penalise it. Working without AI carries no penalty either: the choice is yours.
+
+In this course the use of AI is regulated by the Learning Agreement on the use of AI:
+
+- you may use generative AI at any stage of your project work, including writing the text, if you declare every use;
+- each task has a level: Encouraged, Allowed or Restricted. A Restricted use is allowed but not advised: you follow its conditions and explain why you chose to use AI;
+- before you start, you write your personal statement (Exercise 1, mandatory). In your project work, you declare what you really did in the Generative AI Usage appendix, which is mandatory even if you used no AI;
+- you are responsible for the content, and you must be able to explain and justify every part of your work, including the parts produced with AI.
+
+If you use AI, the assessment considers how you design your prompts and how you evaluate the answers. If you use AI and do not declare it, and this is detected, the project is failed.
+
+
 ## 2. Draft and pre-assessment
 
 ### 2.1 Must my draft already follow the whole project template?
