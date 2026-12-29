@@ -2,7 +2,7 @@
 
 These are questions that students have asked about the course, with the answer of the instructor. Each answer points to the rule it comes from: if the FAQ and the course rules ever differ, the course rules apply. If you have a question that is not here, write to the instructor (andrea.mauro@unimib.it).
 
-Last update: 28 December 2026.
+Last update: 29 December 2026.
 
 ## 1. Using AI
 
@@ -112,6 +112,18 @@ Yes, you need one. Scraping is a way of collecting data: it does not give you th
 Yes, if the licence of the original data allows reuse. Find the original source and check its licence and terms of use: a licence added by the person who republished the data is not enough. In your PDF, cite the original author and link both the original source and the copy.
 
 A suggestion for everyone: you are working in a university, for study and not for commercial purposes. Check whether the source has specific conditions for academic or educational use. If you find them, link them in your PDF and respect their limits, for example on publishing the data in your repository.
+
+
+### 4.4 My dataset has sensitive information about individual people. Do I have to upload it to my repository?
+
+No. If each row describes a person and the data are sensitive, for example about health, do not upload the original dataset or your cleaned version, even if the dataset is public and your repository is private. Keep these in your repository instead:
+
+- the link to the original dataset and the steps to download it;
+- its licence and the terms of use you checked, with their links;
+- the code or the steps of your cleaning and transformations, complete enough to repeat your work from the original file;
+- the aggregated data behind your charts.
+
+In your charts and tables, check that no one can be recognised, for example in very small groups. In section 3 «Sources and licences» of your PDF, write that the individual data are not in the repository and why. The rule is in the Course rules, section 3.
 
 
 ## 5. Exam sessions

@@ -223,7 +223,7 @@ download button to watch it. The slides of a module are on the Â«(whole module)Â
 
 | Item | Open | Feedback |
 |---|---|---|
-| 01-Start-here: course-rules-pubblicata-20261220 | [page text](Pagina/01-Start-here/course-rules-pubblicata-20261220.html) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-Start-here%3A%20course-rules-pubblicata-20261220%5D%20) |
+| 01-Start-here: course-rules-pubblicata-20261229 | [page text](Pagina/01-Start-here/course-rules-pubblicata-20261229.html) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-Start-here%3A%20course-rules-pubblicata-20261229%5D%20) |
 | 01-Start-here: faq | [reading](Pagina/01-Start-here/faq.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B01-Start-here%3A%20faq%5D%20) |
 | 03-Exercises: 00-how-the-exercises-work | [reading](Pagina/03-Exercises/00-how-the-exercises-work.md) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-Exercises%3A%2000-how-the-exercises-work%5D%20) |
 | 03-Exercises: 01-example | [slides](Pagina/03-Exercises/01-example.pdf) | [Report an issue](https://github.com/datapitch-it/dataviz-corsobicocca/issues/new?template=feedback.yml&title=%5B03-Exercises%3A%2001-example%5D%20) |
